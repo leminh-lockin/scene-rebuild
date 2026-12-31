@@ -1,0 +1,1407 @@
+{
+  "version": 1,
+  "blend": "outputs/production/classroom_v16.blend",
+  "scene": "production/scenes/classroom",
+  "match": "ids",
+  "camera": "InputCamera",
+  "median_depth_m": 5.873957633972168,
+  "pivot": [
+    -1.5684772210047697,
+    5.660496623400377,
+    1.2488203711521244
+  ],
+  "outdoor": false,
+  "removed": [],
+  "photo_crops_allowed": true,
+  "settings": {
+    "threads": 6,
+    "render_samples": 32,
+    "evaluated_triangles": 498084,
+    "ray_resolution": [
+      320,
+      180
+    ],
+    "render_resolution": [
+      480,
+      270
+    ],
+    "alpha_cutouts": {
+      "rule": "Alpha < 0.5 passes through for constant or directly UV-mapped Principled alpha. Other transparency graphs are treated as opaque.",
+      "supported_materials": [],
+      "unsupported_materials": [
+        "Clear sash glass"
+      ]
+    },
+    "images_outside_library": [
+      "Alphabet Long print",
+      "Alphabet Short print",
+      "Chalk pigment on slate",
+      "Classwork left 1",
+      "Classwork left 2",
+      "Classwork left 3",
+      "Classwork left 4",
+      "Classwork left 5",
+      "Classwork left 6",
+      "Classwork right 1",
+      "Classwork right 2",
+      "Classwork right 3",
+      "Classwork right 4",
+      "Classwork right 5",
+      "Classwork right 6",
+      "Classwork right 7",
+      "Classwork right 8",
+      "Classwork right 9",
+      "Map print",
+      "Number Board 1 print"
+    ]
+  },
+  "survival": 0.9215686274509803,
+  "outline": 0.7724083710416404,
+  "outline_large": 0.8048268312026231,
+  "depth_order": 0.97175,
+  "depth_order_pairs": {
+    "total": 20000,
+    "correct": 19435
+  },
+  "colour": 6.016194820404053,
+  "holes": 0.0,
+  "closed": 1.0,
+  "closed_failures": {},
+  "architecture": {
+    "listed": 9,
+    "surviving": 9,
+    "survival": 1.0,
+    "mesh_groups": [
+      "floor",
+      "ceiling",
+      "wall_left",
+      "wall_back",
+      "wall_right",
+      "window_1",
+      "window_2",
+      "window_3",
+      "door",
+      "Bevelled stone sill.003",
+      "Window head casing.003",
+      "Deep window casing.006",
+      "Deep window casing.007",
+      "Glazing.003",
+      "Sash stile or glazing bar.015",
+      "Sash stile or glazing bar.016",
+      "Sash stile or glazing bar.017",
+      "Sash stile or glazing bar.018",
+      "Sash stile or glazing bar.019",
+      "Horizontal sash rail.012",
+      "Horizontal sash rail.013",
+      "Horizontal sash rail.014",
+      "Horizontal sash rail.015",
+      "Lip on the overlapping meeting rail.003",
+      "Sash lift.006",
+      "Sash lift.007"
+    ]
+  },
+  "objects": [
+    {
+      "id": "lamp_front_left",
+      "name": "hanging ceiling lamp, front left",
+      "kind": "prop",
+      "area": 0.0042632378472222225,
+      "matched_object": "lamp_front_left",
+      "survives": true,
+      "outline_iou": 0.8555133079847909,
+      "unoccluded_iou": 0.870722433460076,
+      "colour_delta_e76": 5.424565315246582,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "lamp_front_right",
+      "name": "hanging ceiling lamp, front right",
+      "kind": "prop",
+      "area": 0.005131293402777778,
+      "matched_object": "lamp_front_right",
+      "survives": true,
+      "outline_iou": 0.8803680981595092,
+      "unoccluded_iou": 0.8803680981595092,
+      "colour_delta_e76": 3.893857717514038,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "lamp_back_left",
+      "name": "hanging ceiling lamp, back left",
+      "kind": "prop",
+      "area": 0.001998697916666667,
+      "matched_object": "lamp_back_left",
+      "survives": true,
+      "outline_iou": 0.7984496124031008,
+      "unoccluded_iou": 0.7984496124031008,
+      "colour_delta_e76": 6.838088512420654,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "lamp_back_right",
+      "name": "hanging ceiling lamp, back right",
+      "kind": "prop",
+      "area": 0.002269965277777778,
+      "matched_object": "lamp_back_right",
+      "survives": true,
+      "outline_iou": 0.8283582089552238,
+      "unoccluded_iou": 0.8507462686567164,
+      "colour_delta_e76": 5.212643146514893,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "desk_chair_r1",
+      "name": "tablet-arm desk-chair, right column 1",
+      "kind": "furniture",
+      "area": 0.05971028645833333,
+      "matched_object": "desk_chair_r1",
+      "survives": true,
+      "outline_iou": 0.9753511034680424,
+      "unoccluded_iou": 0.9753511034680424,
+      "colour_delta_e76": 9.479142189025879,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "desk_chair_r2",
+      "name": "tablet-arm desk-chair, right column 2",
+      "kind": "furniture",
+      "area": 0.029453125,
+      "matched_object": "desk_chair_r2",
+      "survives": true,
+      "outline_iou": 0.954779622209502,
+      "unoccluded_iou": 0.4638487208008899,
+      "colour_delta_e76": 9.601347923278809,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "desk_chair_r3",
+      "name": "tablet-arm desk-chair, right column 3",
+      "kind": "furniture",
+      "area": 0.007622612847222222,
+      "matched_object": "desk_chair_r3",
+      "survives": true,
+      "outline_iou": 0.9287305122494433,
+      "unoccluded_iou": 0.2525617842073538,
+      "colour_delta_e76": 7.126697540283203,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "desk_chair_r4",
+      "name": "tablet-arm desk-chair, right column 4",
+      "kind": "furniture",
+      "area": 0.0026356336805555556,
+      "matched_object": "desk_chair_r4",
+      "survives": false,
+      "outline_iou": 0.993103448275862,
+      "unoccluded_iou": 0.14860681114551083,
+      "colour_delta_e76": 7.22971248626709,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "desk_chair_r5",
+      "name": "tablet-arm desk-chair, right column 5",
+      "kind": "furniture",
+      "area": 0.002612847222222222,
+      "matched_object": "desk_chair_r5",
+      "survives": false,
+      "outline_iou": 0.9451219512195121,
+      "unoccluded_iou": 0.20933333333333334,
+      "colour_delta_e76": 3.8915209770202637,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "desk_chair_left_front",
+      "name": "tablet-arm desk-chair, left edge front (tablet and legs)",
+      "kind": "furniture",
+      "area": 0.03039279513888889,
+      "matched_object": "desk_chair_left_front",
+      "survives": true,
+      "outline_iou": 0.771399798590131,
+      "unoccluded_iou": 0.771399798590131,
+      "colour_delta_e76": 8.019087791442871,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "desk_chair_m1",
+      "name": "tablet-arm desk-chair, middle column 1",
+      "kind": "furniture",
+      "area": 0.04495334201388889,
+      "matched_object": "desk_chair_m1",
+      "survives": true,
+      "outline_iou": 0.6918340894361633,
+      "unoccluded_iou": 0.6419058893163658,
+      "colour_delta_e76": 5.4366302490234375,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "desk_chair_m2",
+      "name": "tablet-arm desk-chair, middle column 2",
+      "kind": "furniture",
+      "area": 0.022674696180555554,
+      "matched_object": "desk_chair_m2",
+      "survives": true,
+      "outline_iou": 0.5876229034123771,
+      "unoccluded_iou": 0.5500261917234154,
+      "colour_delta_e76": 8.729768753051758,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "desk_chair_m3",
+      "name": "tablet-arm desk-chair, middle column 3",
+      "kind": "furniture",
+      "area": 0.010125868055555556,
+      "matched_object": "desk_chair_m3",
+      "survives": true,
+      "outline_iou": 0.4738219895287958,
+      "unoccluded_iou": 0.37055837563451777,
+      "colour_delta_e76": 6.0239949226379395,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "desk_chair_m4",
+      "name": "tablet-arm desk-chair, middle column 4",
+      "kind": "furniture",
+      "area": 0.0054177517361111115,
+      "matched_object": "desk_chair_m4",
+      "survives": true,
+      "outline_iou": 0.5306603773584906,
+      "unoccluded_iou": 0.44166666666666665,
+      "colour_delta_e76": 6.021669864654541,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "desk_chair_l_edge",
+      "name": "tablet-arm desk-chair, arm only, at the left frame edge",
+      "kind": "furniture",
+      "area": 0.0010026041666666666,
+      "matched_object": "desk_chair_l_edge",
+      "survives": true,
+      "outline_iou": 0.819672131147541,
+      "unoccluded_iou": 0.819672131147541,
+      "colour_delta_e76": 3.8441007137298584,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "desk_chair_l1",
+      "name": "tablet-arm desk-chair, left row 1",
+      "kind": "furniture",
+      "area": 0.011831597222222223,
+      "matched_object": "desk_chair_l1",
+      "survives": true,
+      "outline_iou": 0.6417177914110429,
+      "unoccluded_iou": 0.43402225755166934,
+      "colour_delta_e76": 4.621589660644531,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "desk_chair_l2",
+      "name": "tablet-arm desk-chair, left row 2",
+      "kind": "furniture",
+      "area": 0.006434461805555555,
+      "matched_object": "desk_chair_l2",
+      "survives": true,
+      "outline_iou": 0.5264270613107822,
+      "unoccluded_iou": 0.4450084602368866,
+      "colour_delta_e76": 6.851443290710449,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "desk_chair_l3",
+      "name": "tablet-arm desk-chair, left row 3",
+      "kind": "furniture",
+      "area": 0.0018424479166666667,
+      "matched_object": "desk_chair_l3",
+      "survives": false,
+      "outline_iou": 0.7357142857142858,
+      "unoccluded_iou": 0.21325051759834368,
+      "colour_delta_e76": 4.171270847320557,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "desk_chair_l5",
+      "name": "tablet-arm desk-chair, far left",
+      "kind": "furniture",
+      "area": 0.0014594184027777778,
+      "matched_object": "desk_chair_l5",
+      "survives": false,
+      "outline_iou": 0.5606060606060606,
+      "unoccluded_iou": 0.1766109785202864,
+      "colour_delta_e76": 6.190720558166504,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "desk_chair_l4",
+      "name": "tablet-arm desk-chair, left row 4",
+      "kind": "furniture",
+      "area": 0.003208550347222222,
+      "matched_object": "desk_chair_l4",
+      "survives": true,
+      "outline_iou": 0.5923076923076923,
+      "unoccluded_iou": 0.29359430604982206,
+      "colour_delta_e76": 4.629295349121094,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "chair_back_corner",
+      "name": "brown wooden chair at the back left",
+      "kind": "furniture",
+      "area": 0.0019520399305555556,
+      "matched_object": "chair_back_corner",
+      "survives": true,
+      "outline_iou": 0.6390977443609023,
+      "unoccluded_iou": 0.3974358974358974,
+      "colour_delta_e76": 4.796178340911865,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "books_desk",
+      "name": "books on the teacher's desk",
+      "kind": "prop",
+      "area": 0.0007790798611111111,
+      "matched_object": "books_desk",
+      "survives": true,
+      "outline_iou": 0.7037037037037037,
+      "unoccluded_iou": 0.7037037037037037,
+      "colour_delta_e76": 5.3226752281188965,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "boxes_desk",
+      "name": "small white boxes on the teacher's desk",
+      "kind": "prop",
+      "area": 0.0004296875,
+      "matched_object": "boxes_desk",
+      "survives": true,
+      "outline_iou": 0.7333333333333333,
+      "unoccluded_iou": 0.7333333333333333,
+      "colour_delta_e76": 9.937789916992188,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "teacher_desk",
+      "name": "wooden teacher's desk",
+      "kind": "furniture",
+      "area": 0.014959852430555556,
+      "matched_object": "teacher_desk",
+      "survives": true,
+      "outline_iou": 0.9169363538295577,
+      "unoccluded_iou": 0.38461538461538464,
+      "colour_delta_e76": 7.029025554656982,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "teacher_chair",
+      "name": "teacher's chair behind the desk",
+      "kind": "furniture",
+      "area": 0.001408420138888889,
+      "matched_object": "teacher_chair",
+      "survives": true,
+      "outline_iou": 0.8,
+      "unoccluded_iou": 0.26053639846743293,
+      "colour_delta_e76": 4.545907497406006,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "coat_bag",
+      "name": "brown leather satchel on the coat stand",
+      "kind": "prop",
+      "area": 0.0011306423611111111,
+      "matched_object": "coat_bag",
+      "survives": true,
+      "outline_iou": 0.6794871794871795,
+      "unoccluded_iou": 0.6708860759493671,
+      "colour_delta_e76": 2.8250365257263184,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "coat",
+      "name": "brown coat on the coat stand",
+      "kind": "prop",
+      "area": 0.001967230902777778,
+      "matched_object": "coat",
+      "survives": true,
+      "outline_iou": 0.8253968253968254,
+      "unoccluded_iou": 0.8203125,
+      "colour_delta_e76": 5.622882843017578,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "coat_stand",
+      "name": "dark wooden coat stand",
+      "kind": "furniture",
+      "area": 0.0012000868055555556,
+      "matched_object": "coat_stand",
+      "survives": true,
+      "outline_iou": 0.6710526315789473,
+      "unoccluded_iou": 0.38686131386861317,
+      "colour_delta_e76": 4.514119625091553,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "clock",
+      "name": "round wall clock",
+      "kind": "prop",
+      "area": 0.0017371961805555556,
+      "matched_object": "clock",
+      "survives": true,
+      "outline_iou": 0.8557692307692307,
+      "unoccluded_iou": 0.8557692307692307,
+      "colour_delta_e76": 6.9704179763793945,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "number_board_1",
+      "name": "number board 1-5",
+      "kind": "flat",
+      "area": 0.0013118489583333333,
+      "matched_object": "number_board_1",
+      "survives": true,
+      "outline_iou": 1.0,
+      "unoccluded_iou": 1.0,
+      "colour_delta_e76": 4.897060871124268,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "number_board_2",
+      "name": "number board 6-10",
+      "kind": "flat",
+      "area": 0.0014073350694444443,
+      "matched_object": "number_board_2",
+      "survives": true,
+      "outline_iou": 1.0,
+      "unoccluded_iou": 0.96,
+      "colour_delta_e76": 3.051374912261963,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "alphabet_short",
+      "name": "alphabet strip Aa Bb",
+      "kind": "flat",
+      "area": 0.0013444010416666667,
+      "matched_object": "alphabet_short",
+      "survives": true,
+      "outline_iou": 1.0,
+      "unoccluded_iou": 1.0,
+      "colour_delta_e76": 3.694002628326416,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "alphabet_long",
+      "name": "alphabet strip Cc to Zz",
+      "kind": "flat",
+      "area": 0.013602430555555555,
+      "matched_object": "alphabet_long",
+      "survives": true,
+      "outline_iou": 0.9758269720101781,
+      "unoccluded_iou": 0.9758269720101781,
+      "colour_delta_e76": 3.6974234580993652,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "screen_roll",
+      "name": "rolled-up projector screen above the blackboard",
+      "kind": "prop",
+      "area": 0.004686414930555555,
+      "matched_object": "screen_roll",
+      "survives": true,
+      "outline_iou": 0.7769516728624535,
+      "unoccluded_iou": 0.7769516728624535,
+      "colour_delta_e76": 5.583806991577148,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "blackboard",
+      "name": "framed blackboard with chalk writing",
+      "kind": "flat",
+      "area": 0.047626953125,
+      "matched_object": "blackboard",
+      "survives": true,
+      "outline_iou": 0.9688605803255484,
+      "unoccluded_iou": 0.9359018070235254,
+      "colour_delta_e76": 3.496983528137207,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "cork_board_right",
+      "name": "cork board with papers, right",
+      "kind": "flat",
+      "area": 0.02183810763888889,
+      "matched_object": "cork_board_right",
+      "survives": true,
+      "outline_iou": 0.962336664104535,
+      "unoccluded_iou": 0.9692780337941628,
+      "colour_delta_e76": 4.916780471801758,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "cork_board_left",
+      "name": "cork board with papers, left wall",
+      "kind": "flat",
+      "area": 0.014150390625,
+      "matched_object": "cork_board_left",
+      "survives": true,
+      "outline_iou": 0.982078853046595,
+      "unoccluded_iou": 0.9681978798586572,
+      "colour_delta_e76": 6.469248294830322,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "map",
+      "name": "wall map of Europe",
+      "kind": "flat",
+      "area": 0.013914930555555555,
+      "matched_object": "map",
+      "survives": true,
+      "outline_iou": 0.8791208791208791,
+      "unoccluded_iou": 0.9500609013398295,
+      "colour_delta_e76": 3.643293619155884,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "light_switch",
+      "name": "light switch beside the door",
+      "kind": "prop",
+      "area": 0.00040581597222222223,
+      "matched_object": "light_switch",
+      "survives": true,
+      "outline_iou": 1.0,
+      "unoccluded_iou": 1.0,
+      "colour_delta_e76": 4.029880523681641,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "door",
+      "name": "open door with frame and transom",
+      "kind": "architecture",
+      "area": 0.03088107638888889,
+      "matched_object": "door",
+      "survives": true,
+      "outline_iou": 0.8589613034623218,
+      "unoccluded_iou": 0.28125,
+      "colour_delta_e76": 5.4172234535217285,
+      "closed": null,
+      "closed_failures": []
+    },
+    {
+      "id": "vent_front",
+      "name": "round ceiling vent",
+      "kind": "prop",
+      "area": 0.002939453125,
+      "matched_object": "vent_front",
+      "survives": true,
+      "outline_iou": 0.8045977011494253,
+      "unoccluded_iou": 0.8938547486033519,
+      "colour_delta_e76": 3.7005982398986816,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "vent_right",
+      "name": "ceiling vent, right",
+      "kind": "prop",
+      "area": 0.0007845052083333333,
+      "matched_object": "vent_right",
+      "survives": true,
+      "outline_iou": 0.6274509803921569,
+      "unoccluded_iou": 0.6,
+      "colour_delta_e76": 5.3743438720703125,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "vent_back",
+      "name": "ceiling vent, back left",
+      "kind": "prop",
+      "area": 0.00044379340277777776,
+      "matched_object": "vent_back",
+      "survives": true,
+      "outline_iou": 0.5161290322580645,
+      "unoccluded_iou": 0.7222222222222222,
+      "colour_delta_e76": 1.8892126083374023,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "pipes_left",
+      "name": "ceiling pipes over the left wall",
+      "kind": "prop",
+      "area": 0.005672743055555556,
+      "matched_object": "pipes_left",
+      "survives": true,
+      "outline_iou": 0.6200980392156863,
+      "unoccluded_iou": 0.561965811965812,
+      "colour_delta_e76": 4.175750732421875,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "pipes_back",
+      "name": "ceiling pipes at the back left corner",
+      "kind": "prop",
+      "area": 0.0013140190972222223,
+      "matched_object": "pipes_back",
+      "survives": true,
+      "outline_iou": 0.5,
+      "unoccluded_iou": 0.6588235294117647,
+      "colour_delta_e76": 7.788294315338135,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "pipes_right",
+      "name": "ceiling pipes by the windows",
+      "kind": "prop",
+      "area": 0.006023220486111111,
+      "matched_object": "pipes_right",
+      "survives": true,
+      "outline_iou": 0.6436170212765957,
+      "unoccluded_iou": 0.6888297872340425,
+      "colour_delta_e76": 4.193765640258789,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "radiator_pipe",
+      "name": "radiator supply pipe at bottom right",
+      "kind": "prop",
+      "area": 0.0009353298611111111,
+      "matched_object": "radiator_pipe",
+      "survives": true,
+      "outline_iou": 0.6481481481481481,
+      "unoccluded_iou": 0.6851851851851852,
+      "colour_delta_e76": 5.275631904602051,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "radiator_far",
+      "name": "cast iron radiator, far",
+      "kind": "furniture",
+      "area": 0.005822482638888889,
+      "matched_object": "radiator_far",
+      "survives": true,
+      "outline_iou": 0.7441253263707572,
+      "unoccluded_iou": 0.46266471449487556,
+      "colour_delta_e76": 3.3491287231445312,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "radiator_near",
+      "name": "cast iron radiator, near",
+      "kind": "furniture",
+      "area": 0.02917209201388889,
+      "matched_object": "radiator_near",
+      "survives": true,
+      "outline_iou": 0.9004006868918145,
+      "unoccluded_iou": 0.8477211796246649,
+      "colour_delta_e76": 3.7057912349700928,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "blind_1",
+      "name": "venetian blind, far window",
+      "kind": "prop",
+      "area": 0.007607421875,
+      "matched_object": "blind_1",
+      "survives": true,
+      "outline_iou": 0.6459143968871596,
+      "unoccluded_iou": 0.7105263157894737,
+      "colour_delta_e76": 7.131024360656738,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "blind_2",
+      "name": "venetian blind, middle window",
+      "kind": "prop",
+      "area": 0.022800564236111112,
+      "matched_object": "blind_2",
+      "survives": true,
+      "outline_iou": 0.75390625,
+      "unoccluded_iou": 0.7559562137797811,
+      "colour_delta_e76": 10.28207778930664,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "blind_3",
+      "name": "venetian blind, near window",
+      "kind": "prop",
+      "area": 0.017503255208333332,
+      "matched_object": "blind_3",
+      "survives": true,
+      "outline_iou": 0.8747826086956522,
+      "unoccluded_iou": 0.8686006825938567,
+      "colour_delta_e76": 7.490925312042236,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "window_1",
+      "name": "tall window, far",
+      "kind": "architecture",
+      "area": 0.00607421875,
+      "matched_object": "window_1",
+      "survives": true,
+      "outline_iou": 0.5987525987525988,
+      "unoccluded_iou": 0.31548117154811717,
+      "colour_delta_e76": 9.596214294433594,
+      "closed": null,
+      "closed_failures": []
+    },
+    {
+      "id": "window_2",
+      "name": "tall window, middle",
+      "kind": "architecture",
+      "area": 0.013756510416666666,
+      "matched_object": "window_2",
+      "survives": true,
+      "outline_iou": 0.5534465534465535,
+      "unoccluded_iou": 0.25985915492957745,
+      "colour_delta_e76": 9.04702377319336,
+      "closed": null,
+      "closed_failures": []
+    },
+    {
+      "id": "window_3",
+      "name": "tall window, near",
+      "kind": "architecture",
+      "area": 0.016861979166666666,
+      "matched_object": "window_3",
+      "survives": true,
+      "outline_iou": 0.7557932263814616,
+      "unoccluded_iou": 0.44434094084769443,
+      "colour_delta_e76": 8.800969123840332,
+      "closed": null,
+      "closed_failures": []
+    },
+    {
+      "id": "ceiling",
+      "name": "plaster ceiling with beam and cornice",
+      "kind": "architecture",
+      "area": 0.1420779079861111,
+      "matched_object": "ceiling",
+      "survives": true,
+      "outline_iou": 0.8788671519563239,
+      "unoccluded_iou": 0.7941665851032593,
+      "colour_delta_e76": 5.108810901641846,
+      "closed": null,
+      "closed_failures": []
+    },
+    {
+      "id": "wall_right",
+      "name": "window wall with panelling and pilasters",
+      "kind": "architecture",
+      "area": 0.03979600694444444,
+      "matched_object": "wall_right",
+      "survives": true,
+      "outline_iou": 0.6468309859154929,
+      "unoccluded_iou": 0.40032444124008654,
+      "colour_delta_e76": 6.42409086227417,
+      "closed": null,
+      "closed_failures": []
+    },
+    {
+      "id": "wall_left",
+      "name": "left wall with panelling",
+      "kind": "architecture",
+      "area": 0.067724609375,
+      "matched_object": "wall_left",
+      "survives": true,
+      "outline_iou": 0.8571775564731601,
+      "unoccluded_iou": 0.5752238805970149,
+      "colour_delta_e76": 3.5752274990081787,
+      "closed": null,
+      "closed_failures": []
+    },
+    {
+      "id": "wall_back",
+      "name": "back wall with pilaster and panelling",
+      "kind": "architecture",
+      "area": 0.10080946180555556,
+      "matched_object": "wall_back",
+      "survives": true,
+      "outline_iou": 0.8372652864708714,
+      "unoccluded_iou": 0.3278586042282337,
+      "colour_delta_e76": 5.313040733337402,
+      "closed": null,
+      "closed_failures": []
+    },
+    {
+      "id": "floor",
+      "name": "wooden plank floor",
+      "kind": "architecture",
+      "area": 0.07991319444444445,
+      "matched_object": "floor",
+      "survives": true,
+      "outline_iou": 0.6167247386759582,
+      "unoccluded_iou": 0.2896678966789668,
+      "colour_delta_e76": 6.802450656890869,
+      "closed": null,
+      "closed_failures": []
+    }
+  ],
+  "views": [
+    {
+      "name": "yaw_+00",
+      "kind": "orbit",
+      "yaw_deg": 0,
+      "cam_to_world": [
+        [
+          0.9636615514755249,
+          -0.007458879146724939,
+          -0.2670222222805023,
+          0.0
+        ],
+        [
+          0.26706743240356445,
+          0.005903973244130611,
+          0.9636597633361816,
+          0.0
+        ],
+        [
+          -0.005611329805105925,
+          -0.9999547600746155,
+          0.007681455463171005,
+          1.2036998271942139
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.0
+    },
+    {
+      "name": "yaw_-15",
+      "kind": "orbit",
+      "yaw_deg": -15,
+      "cam_to_world": [
+        [
+          0.9999477182046744,
+          -0.005676663285633871,
+          -0.008510160943445838,
+          -1.5184888961646843
+        ],
+        [
+          0.008553367764403907,
+          0.007633300212515865,
+          0.9999342897538219,
+          -0.21307503136962325
+        ],
+        [
+          -0.005611329805105925,
+          -0.9999547600746155,
+          0.007681455463171005,
+          1.2036998271942139
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.0
+    },
+    {
+      "name": "yaw_+15",
+      "kind": "orbit",
+      "yaw_deg": 15,
+      "cam_to_world": [
+        [
+          0.8617034425393294,
+          -0.008732784720347305,
+          -0.5073371604442292,
+          1.0460397524907137
+        ],
+        [
+          0.5073812928742218,
+          0.0037723002559349583,
+          0.8617134165702367,
+          1.2197336267267929
+        ],
+        [
+          -0.005611329805105925,
+          -0.9999547600746155,
+          0.007681455463171005,
+          1.209234672756157
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": {
+        "hit_distance_m": 5.424643516540527,
+        "pullback_m": 0.720546160797177,
+        "proposed_position": [
+          1.4115997655843726,
+          0.598828521841396,
+          1.2036998271942139
+        ]
+      },
+      "holes": 0.0
+    },
+    {
+      "name": "yaw_-30",
+      "kind": "orbit",
+      "yaw_deg": -30,
+      "cam_to_world": [
+        [
+          0.9680891004299124,
+          -0.0035075922027564903,
+          0.25058185379820064,
+          -3.0403844140576077
+        ],
+        [
+          -0.2505435947527922,
+          0.008842430386043204,
+          0.9680649467942846,
+          -0.025875861002771394
+        ],
+        [
+          -0.005611329805105925,
+          -0.9999547600746155,
+          0.007681455463171005,
+          1.2036998271942139
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.0
+    },
+    {
+      "name": "yaw_+30",
+      "kind": "orbit",
+      "yaw_deg": 30,
+      "cam_to_world": [
+        [
+          0.7010216680263479,
+          -0.0094115654468871,
+          -0.7130779095379809,
+          1.021410636432364
+        ],
+        [
+          0.7131179567227326,
+          0.0013835512393182664,
+          0.7010427245137822,
+          3.1143206666743026
+        ],
+        [
+          -0.005611329805105925,
+          -0.9999547600746155,
+          0.007681455463171005,
+          1.2209214430015898
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": {
+        "hit_distance_m": 3.823141574859619,
+        "pullback_m": 2.2419731677503907,
+        "proposed_position": [
+          2.620112209342768,
+          1.5426013600019983,
+          1.2036998271942139
+        ]
+      },
+      "holes": 0.0
+    },
+    {
+      "name": "yaw_-45",
+      "kind": "orbit",
+      "yaw_deg": -45,
+      "cam_to_world": [
+        [
+          0.8702568103037333,
+          -0.0010994845078314396,
+          0.49259712930959265,
+          -4.461971889185627
+        ],
+        [
+          -0.4925664253304525,
+          0.00944896354156883,
+          0.8702235775136824,
+          0.5488401970013115
+        ],
+        [
+          -0.005611329805105925,
+          -0.9999547600746155,
+          0.007681455463171005,
+          1.2036998271942139
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.0
+    },
+    {
+      "name": "yaw_+45",
+      "kind": "orbit",
+      "yaw_deg": 45,
+      "cam_to_world": [
+        [
+          0.4925664253304526,
+          -0.00944896354156883,
+          -0.8702235775136823,
+          0.9450511260106111
+        ],
+        [
+          0.8702568103037331,
+          -0.0010994845078314379,
+          0.49259712930959276,
+          4.237693340662645
+        ],
+        [
+          -0.005611329805105925,
+          -0.9999547600746155,
+          0.007681455463171005,
+          1.2266334771823502
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": {
+        "hit_distance_m": 3.040390729904175,
+        "pullback_m": 2.985586145745357,
+        "proposed_position": [
+          3.5431792053942956,
+          2.7670019552195186,
+          1.2036998271942139
+        ]
+      },
+      "holes": 0.0
+    },
+    {
+      "name": "walk_00",
+      "kind": "walk",
+      "yaw_deg": -30.0,
+      "cam_to_world": [
+        [
+          0.9680891004299124,
+          -0.0035075922027564903,
+          0.25058185379820064,
+          0.0
+        ],
+        [
+          -0.2505435947527922,
+          0.008842430386043204,
+          0.9680649467942846,
+          0.0
+        ],
+        [
+          -0.005611329805105925,
+          -0.9999547600746155,
+          0.007681455463171005,
+          1.2036998271942139
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.0
+    },
+    {
+      "name": "walk_01",
+      "kind": "walk",
+      "yaw_deg": -21.42857142857143,
+      "cam_to_world": [
+        [
+          0.9946179301755329,
+          -0.004786311159153463,
+          0.10350046805236124,
+          -0.10083067849316375
+        ],
+        [
+          -0.10345903641628915,
+          0.008220888253748577,
+          0.9945997485308881,
+          0.363889068647167
+        ],
+        [
+          -0.005611329805105925,
+          -0.9999547600746155,
+          0.007681455463171005,
+          1.2066004335915081
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.0
+    },
+    {
+      "name": "walk_02",
+      "kind": "walk",
+      "yaw_deg": -12.857142857142858,
+      "cam_to_world": [
+        [
+          0.9989286389176865,
+          -0.005958111833396052,
+          -0.045892947120392935,
+          -0.2016613569863275
+        ],
+        [
+          0.04593662583284269,
+          0.007415705062474116,
+          0.9989168354119218,
+          0.727778137294334
+        ],
+        [
+          -0.005611329805105925,
+          -0.9999547600746155,
+          0.007681455463171005,
+          1.2095010399888024
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.0
+    },
+    {
+      "name": "walk_03",
+      "kind": "walk",
+      "yaw_deg": -4.285714285714285,
+      "cam_to_world": [
+        [
+          0.9809249325463051,
+          -0.006996818134764005,
+          -0.19426118969028977,
+          -0.30249203547949133
+        ],
+        [
+          0.19430613976885786,
+          0.006444867274187719,
+          0.9809197708502346,
+          1.0916672059415014
+        ],
+        [
+          -0.005611329805105925,
+          -0.9999547600746155,
+          0.007681455463171005,
+          1.2124016463860967
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.0
+    },
+    {
+      "name": "walk_04",
+      "kind": "walk",
+      "yaw_deg": 4.285714285714285,
+      "cam_to_world": [
+        [
+          0.9410089841114962,
+          -0.007879227080895255,
+          -0.33828995828945835,
+          -0.403322713972655
+        ],
+        [
+          0.3383351756236674,
+          0.005330061800818553,
+          0.9410105795288808,
+          1.455556274588668
+        ],
+        [
+          -0.005611329805105925,
+          -0.9999547600746155,
+          0.007681455463171005,
+          1.2153022527833908
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.0
+    },
+    {
+      "name": "walk_05",
+      "kind": "walk",
+      "yaw_deg": 12.857142857142854,
+      "cam_to_world": [
+        [
+          0.8800724499421745,
+          -0.008585627114070122,
+          -0.47476188822776894,
+          -0.5041533924658188
+        ],
+        [
+          0.4748063627370921,
+          0.004096191554481095,
+          0.8800807668340258,
+          1.8194453432358353
+        ],
+        [
+          -0.005611329805105925,
+          -0.9999547600746155,
+          0.007681455463171005,
+          1.218202859180685
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.0
+    },
+    {
+      "name": "walk_06",
+      "kind": "walk",
+      "yaw_deg": 21.42857142857143,
+      "cam_to_world": [
+        [
+          0.7994765515170905,
+          -0.009100238424838394,
+          -0.6006284221034756,
+          -0.6049840709589827
+        ],
+        [
+          0.6006711603008664,
+          0.002770819157569314,
+          0.7994914040977882,
+          2.1833344118830027
+        ],
+        [
+          -0.005611329805105925,
+          -0.9999547600746155,
+          0.007681455463171005,
+          1.2211034655779793
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.0
+    },
+    {
+      "name": "walk_07",
+      "kind": "walk",
+      "yaw_deg": 30.0,
+      "cam_to_world": [
+        [
+          0.7010216680263479,
+          -0.0094115654468871,
+          -0.7130779095379809,
+          -0.7058147494521464
+        ],
+        [
+          0.7131179567227326,
+          0.0013835512393182664,
+          0.7010427245137822,
+          2.5472234805301697
+        ],
+        [
+          -0.005611329805105925,
+          -0.9999547600746155,
+          0.007681455463171005,
+          1.2240040719752736
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.0
+    }
+  ],
+  "elapsed_seconds": 32.022
+}

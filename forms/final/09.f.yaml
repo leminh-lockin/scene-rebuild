@@ -1,0 +1,386 @@
+camera: {height: 130, fov: 60, horizon: 425}
+layers: {near_end: 70, mid_end: 1100, far_end: 5000}
+ground:
+  kind: street
+  water: []
+  park: []
+districts:
+- x: [200, 480]
+  d: [260, 900]
+  tops: [355, 640]
+  family: block
+  family2: slab
+  density: 0.8
+  lit: 0.45
+  window: mixed
+  body: dark
+  neon: 0.4
+- x: [460, 700]
+  d: [300, 1000]
+  tops: [460, 800]
+  family: block
+  family2: podium
+  density: 0.9
+  lit: 0.5
+  window: warm
+  body: dark
+  neon: 0.6
+- x: [640, 860]
+  d: [300, 1000]
+  tops: [370, 860]
+  family: slab
+  family2: block
+  density: 0.85
+  lit: 0.5
+  window: mixed
+  body: dark
+  neon: 0.5
+- x: [190, 680]
+  d: [1100, 2200]
+  tops: [165, 400]
+  family: glass
+  family2: spire
+  density: 0.75
+  lit: 0.5
+  window: cool
+  body: glass
+  neon: 0.1
+- x: [180, 1000]
+  d: [2200, 5000]
+  tops: [250, 410]
+  family: slab
+  family2: spire
+  density: 0.95
+  lit: 0.55
+  window: cool
+  body: dark
+  neon: 0.1
+landmarks:
+- kind: cantilever
+  box: [673, 90, 1000, 537]
+  d: 520
+  body: concrete
+  window: warm
+  accent: '#ffc27a'
+  lean: 0
+  variant: 0
+  note: Huge inverted terraced megastructure on V-shaped legs, towers on its roof
+- kind: split_tower
+  box: [455, 0, 637, 515]
+  d: 900
+  body: glass
+  window: warm
+  accent: '#60ffff'
+  lean: 0
+  variant: 0
+  note: Faceted shard tower split by a glowing cyan light shaft, disc decks on sides
+- kind: frame_tower
+  box: [310, 125, 395, 385]
+  d: 1050
+  body: dark
+  window: warm
+  accent: '#ffd0a8'
+  lean: 0
+  variant: 0
+  note: Rectangular gate tower with large open centre and lit inner edge
+- kind: twist_tower
+  box: [269, 58, 323, 378]
+  d: 950
+  body: white
+  window: white
+  accent: '#e4eeff'
+  lean: 0
+  variant: 0
+  note: Twisted tower with narrow waist and white lattice skin
+- kind: shell_hall
+  box: [167, 547, 328, 640]
+  d: 150
+  body: glass
+  window: warm
+  accent: '#90ffff'
+  lean: 0
+  variant: 0
+  note: Curved glass vaulted sky train station
+- kind: spire_tower
+  box: [398, 74, 429, 390]
+  d: 1150
+  body: dark
+  window: cool
+  accent: '#ff3030'
+  lean: 0
+  variant: 0
+  note: Dark stepped tower with a sharp spire and red beacon
+- kind: tower
+  box: [337, 15, 373, 380]
+  d: 1400
+  body: glass
+  window: cool
+  accent: '#ff3030'
+  lean: 0
+  variant: 0
+  note: Tall flat-topped glass tower behind the gate tower
+- kind: spire_tower
+  box: [439, 157, 459, 390]
+  d: 1250
+  body: dark
+  window: cool
+  accent: '#ff3030'
+  lean: 0
+  variant: 1
+  note: Slim dark tower with antenna
+links:
+- kind: rail
+  points:
+  - [530, 1000]
+  - [400, 890]
+  - [290, 800]
+  - [232, 735]
+  - [232, 690]
+  - [252, 665]
+  d0: 45
+  d1: 130
+  width: 8
+  glow: '#b4c8ff'
+  train: true
+  piers: true
+- kind: footbridge
+  points:
+  - [205, 672]
+  - [260, 645]
+  - [310, 622]
+  - [355, 600]
+  d0: 85
+  d1: 190
+  width: 9
+  glow: '#ffd0a8'
+  train: false
+  piers: true
+- kind: tube
+  points:
+  - [207, 390]
+  - [300, 395]
+  - [390, 400]
+  - [478, 408]
+  d0: 650
+  d1: 800
+  width: 9
+  glow: '#60ffff'
+  train: false
+  piers: false
+- kind: road
+  points:
+  - [555, 1000]
+  - [553, 900]
+  - [550, 800]
+  - [548, 700]
+  - [546, 620]
+  d0: 330
+  d1: 900
+  width: 26
+  glow: '#ffb47a'
+  train: false
+  piers: false
+- kind: footbridge
+  points:
+  - [820, 910]
+  - [760, 850]
+  - [690, 790]
+  d0: 260
+  d1: 400
+  width: 12
+  glow: '#ffc27a'
+  train: false
+  piers: true
+- kind: footbridge
+  points:
+  - [480, 520]
+  - [580, 522]
+  - [700, 530]
+  - [850, 540]
+  d0: 850
+  d1: 750
+  width: 14
+  glow: '#ffd0a8'
+  train: false
+  piers: true
+- kind: footbridge
+  points:
+  - [500, 858]
+  - [535, 842]
+  - [565, 825]
+  d0: 400
+  d1: 450
+  width: 8
+  glow: '#ffc27a'
+  train: false
+  piers: false
+near:
+- kind: terrace
+  side: left
+  box: [0, 660, 215, 1000]
+  d: 14
+  light: warm
+  body: concrete
+  people: 34
+- kind: facade
+  side: left
+  box: [0, 0, 290, 690]
+  d: 25
+  light: warm
+  body: dark
+  people: 12
+- kind: corner
+  side: right
+  box: [805, 545, 1000, 1000]
+  d: 40
+  light: warm
+  body: dark
+  people: 6
+signs:
+- box: [115, 95, 149, 375]
+  d: 27
+  text: 蓬莱新城
+  dir: vertical
+  color: '#ffc8ff'
+  plate: none
+  host: near
+- box: [157, 195, 168, 445]
+  d: 29
+  text: 超高層都市圏 東亞統合特區
+  dir: vertical
+  color: '#ffc8ff'
+  plate: none
+  host: near
+- box: [112, 502, 169, 527]
+  d: 26
+  text: 南港ターミナル →
+  dir: horizontal
+  color: '#fff0e0'
+  plate: none
+  host: near
+- box: [113, 535, 155, 597]
+  d: 26
+  text: 高層連絡デッキ スカイトレイン 国際ビジネス区
+  dir: horizontal
+  color: '#fff0e0'
+  plate: none
+  host: near
+- box: [896, 655, 991, 740]
+  d: 38
+  text: 深港超級樞紐
+  dir: horizontal
+  color: '#ff6060'
+  plate: none
+  host: near
+- box: [937, 752, 992, 868]
+  d: 38
+  text: 跨境通道 空鐵換乘 全球創新中心
+  dir: horizontal
+  color: '#ffffff'
+  plate: none
+  host: near
+- box: [952, 160, 975, 305]
+  d: 500
+  text: 天河垂直都會
+  dir: vertical
+  color: '#d8f4ff'
+  plate: dark
+  host: tower
+- box: [933, 312, 957, 385]
+  d: 500
+  text: 居住區 商業區 教育區 醫療區
+  dir: horizontal
+  color: '#d8f4ff'
+  plate: dark
+  host: tower
+- box: [366, 490, 400, 660]
+  d: 270
+  text: 東海テックシティ
+  dir: vertical
+  color: '#c8ffff'
+  plate: dark
+  host: own
+- box: [366, 668, 401, 728]
+  d: 270
+  text: AI産業特区 バイオ医療 量子研究
+  dir: horizontal
+  color: '#c8ffff'
+  plate: dark
+  host: tower
+- box: [431, 570, 456, 715]
+  d: 310
+  text: 西九龍連合区
+  dir: vertical
+  color: '#ffc8c8'
+  plate: red
+  host: own
+- box: [740, 485, 763, 685]
+  d: 330
+  text: 한강초고층복합지구
+  dir: vertical
+  color: '#c8ffff'
+  plate: dark
+  host: own
+- box: [244, 368, 260, 530]
+  d: 450
+  text: ソウル江南メガゾーン
+  dir: vertical
+  color: '#90ffff'
+  plate: dark
+  host: own
+- box: [601, 660, 616, 775]
+  d: 340
+  text: 臨海新區
+  dir: vertical
+  color: '#60ffff'
+  plate: dark
+  host: own
+- box: [740, 912, 752, 1000]
+  d: 300
+  text: 聚能水虎
+  dir: vertical
+  color: '#ffc8c8'
+  plate: red
+  host: tower
+- box: [595, 872, 607, 970]
+  d: 320
+  text: 鐵路飯店
+  dir: vertical
+  color: '#ff6060'
+  plate: red
+  host: tower
+life: {people: 260, trees: 45, plants: 0.35, flyers: 0, boats: 0, airships: 0}
+look:
+  time: night
+  gain_windows: 1.3
+  gain_signs: 1.2
+  gain_street: 1.4
+  gain_accent: 1.3
+  gain_key: 0.5
+  gain_sky: 0.5
+  tint_windows: '#ffd0a8'
+  tint_street: '#ffb47a'
+  tint_key: '#9cbcff'
+  haze_start: 250
+  haze_dist: 2600
+  haze_power: 1.2
+  haze_gain: 0.8
+  mist: 0.6
+  mist_height: 90
+  canyon: 0.3
+  canyon_color: '#ffb47a'
+  haze_low: '#4a5a7c'
+  haze_high: '#1b2739'
+  sky_low: '#27355c'
+  sky_high: '#0a111c'
+  glow: 0.35
+  exposure: 0.0
+  contrast: 1.16
+  saturation: 0.95
+  shadow_tint: '#0c1226'
+  highlight_tint: '#ffe2c4'
+  grain: 0.012
+  vignette: 0.25
+  wet: 0.6
+  moon: null
+  key_dir: [-40, 45]

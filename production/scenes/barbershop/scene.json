@@ -1,0 +1,1647 @@
+{
+ "photo": "../../../inputs/barbershop.jpg",
+ "width": 1280,
+ "height": 536,
+ "removed": [],
+ "objects": [
+  {
+   "id": "tube_lamp",
+   "name": "brass and glass tube lamp on the ceiling",
+   "kind": "prop",
+   "bbox": [
+    741,
+    0,
+    1256,
+    57
+   ],
+   "mask": "masks/tube_lamp.png",
+   "area": 0.025240496735074627,
+   "asset": "tube_lamp"
+  },
+  {
+   "id": "lamp_hanging_front",
+   "name": "hanging stained-glass lamp, front",
+   "kind": "prop",
+   "bbox": [
+    258,
+    0,
+    348,
+    155
+   ],
+   "mask": "masks/lamp_hanging_front.png",
+   "area": 0.006611473880597015,
+   "asset": "stained_glass_lamp"
+  },
+  {
+   "id": "lamp_hanging_back",
+   "name": "hanging stained-glass lamp, back",
+   "kind": "prop",
+   "bbox": [
+    350,
+    117,
+    389,
+    194
+   ],
+   "mask": "masks/lamp_hanging_back.png",
+   "area": 0.0014954524253731343,
+   "asset": "stained_glass_lamp"
+  },
+  {
+   "id": "fan_ceiling",
+   "name": "black caged ceiling fan",
+   "kind": "prop",
+   "bbox": [
+    367,
+    63,
+    431,
+    127
+   ],
+   "mask": "masks/fan_ceiling.png",
+   "area": 0.0036089085820895524,
+   "asset": "fan_ceiling"
+  },
+  {
+   "id": "spotlight",
+   "name": "small ceiling spotlight",
+   "kind": "prop",
+   "bbox": [
+    420,
+    137,
+    445,
+    160
+   ],
+   "mask": "masks/spotlight.png",
+   "area": 0.0005232625932835821,
+   "asset": "spotlight"
+  },
+  {
+   "id": "barber_pole",
+   "name": "striped barber pole on the right wall",
+   "kind": "prop",
+   "bbox": [
+    939,
+    104,
+    971,
+    277
+   ],
+   "mask": "masks/barber_pole.png",
+   "area": 0.0042648087686567165,
+   "asset": "barber_pole"
+  },
+  {
+   "id": "barber_pole_small",
+   "name": "small barber pole on the back wall",
+   "kind": "prop",
+   "bbox": [
+    405,
+    179,
+    414,
+    251
+   ],
+   "mask": "masks/barber_pole_small.png",
+   "area": 0.0008439249067164179,
+   "asset": "barber_pole_small"
+  },
+  {
+   "id": "lamp_wall_right",
+   "name": "frosted globe wall lamp on the right",
+   "kind": "prop",
+   "bbox": [
+    1057,
+    139,
+    1142,
+    237
+   ],
+   "mask": "masks/lamp_wall_right.png",
+   "area": 0.005961403917910448,
+   "asset": "lamp_wall_right"
+  },
+  {
+   "id": "lamp_wall_mid",
+   "name": "globe wall lamp beside the picture board",
+   "kind": "prop",
+   "bbox": [
+    734,
+    186,
+    773,
+    235
+   ],
+   "mask": "masks/lamp_wall_mid.png",
+   "area": 0.0011937383395522387,
+   "asset": "lamp_wall_mid"
+  },
+  {
+   "id": "newspapers",
+   "name": "open newspaper and magazines on the counter",
+   "kind": "prop",
+   "bbox": [
+    989,
+    443,
+    1211,
+    529
+   ],
+   "mask": "masks/newspapers.png",
+   "area": 0.017500874533582088,
+   "asset": "newspapers"
+  },
+  {
+   "id": "cash_register",
+   "name": "ornate antique cash register",
+   "kind": "prop",
+   "bbox": [
+    1080,
+    303,
+    1280,
+    508
+   ],
+   "mask": "masks/cash_register.png",
+   "area": 0.04312033582089552,
+   "asset": "cash_register"
+  },
+  {
+   "id": "display_counter",
+   "name": "glass-topped wooden display counter",
+   "kind": "furniture",
+   "bbox": [
+    727,
+    440,
+    1280,
+    536
+   ],
+   "mask": "masks/display_counter.png",
+   "area": 0.03767636427238806,
+   "asset": "display_counter"
+  },
+  {
+   "id": "bottles_shelf_right",
+   "name": "bottles and jars on the small shelves",
+   "kind": "prop",
+   "bbox": [
+    1157,
+    158,
+    1190,
+    305
+   ],
+   "mask": "masks/bottles_shelf_right.png",
+   "area": 0.003767782182835821,
+   "asset": "bottles_shelf_right"
+  },
+  {
+   "id": "shelf_right",
+   "name": "small wooden wall shelves beside the cabinet",
+   "kind": "furniture",
+   "bbox": [
+    1147,
+    196,
+    1191,
+    303
+   ],
+   "mask": "masks/shelf_right.png",
+   "area": 0.002447236473880597,
+   "asset": "shelf_right"
+  },
+  {
+   "id": "bottles_cabinet_right",
+   "name": "bottles and tins in the right cabinet",
+   "kind": "prop",
+   "bbox": [
+    1228,
+    283,
+    1280,
+    376
+   ],
+   "mask": "masks/bottles_cabinet_right.png",
+   "area": 0.005086870335820896,
+   "asset": "bottles_cabinet_right"
+  },
+  {
+   "id": "cabinet_right",
+   "name": "tall wooden cabinet with arched top",
+   "kind": "furniture",
+   "bbox": [
+    1184,
+    93,
+    1280,
+    384
+   ],
+   "mask": "masks/cabinet_right.png",
+   "area": 0.026281191697761195,
+   "asset": "cabinet_right"
+  },
+  {
+   "id": "chair_brown",
+   "name": "brown upholstered armchair with wooden arms",
+   "kind": "furniture",
+   "bbox": [
+    809,
+    340,
+    956,
+    471
+   ],
+   "mask": "masks/chair_brown.png",
+   "area": 0.015380130597014926,
+   "asset": "chair_brown"
+  },
+  {
+   "id": "towel_right_1",
+   "name": "hand towel on the right wall, left",
+   "kind": "prop",
+   "bbox": [
+    822,
+    319,
+    843,
+    395
+   ],
+   "mask": "masks/towel_right_1.png",
+   "area": 0.0011660447761194029,
+   "asset": "wall_towel"
+  },
+  {
+   "id": "towel_right_2",
+   "name": "hand towel on the right wall, right",
+   "kind": "prop",
+   "bbox": [
+    851,
+    325,
+    881,
+    406
+   ],
+   "mask": "masks/towel_right_2.png",
+   "area": 0.0018044542910447762,
+   "asset": "wall_towel"
+  },
+  {
+   "id": "cart_items",
+   "name": "bottle and green box on the trolley",
+   "kind": "prop",
+   "bbox": [
+    723,
+    382,
+    799,
+    406
+   ],
+   "mask": "masks/cart_items.png",
+   "area": 0.0022271455223880597,
+   "asset": "cart_items"
+  },
+  {
+   "id": "trolley",
+   "name": "metal barber trolley with trays",
+   "kind": "furniture",
+   "bbox": [
+    684,
+    386,
+    815,
+    536
+   ],
+   "mask": "masks/trolley.png",
+   "area": 0.0192411963619403,
+   "asset": "trolley"
+  },
+  {
+   "id": "broom",
+   "name": "long-handled broom leaning on the wall",
+   "kind": "prop",
+   "bbox": [
+    771,
+    250,
+    805,
+    386
+   ],
+   "mask": "masks/broom.png",
+   "area": 0.0009634444962686567,
+   "asset": "broom"
+  },
+  {
+   "id": "statue",
+   "name": "golden cartoon figurine on the chest",
+   "kind": "prop",
+   "bbox": [
+    709,
+    240,
+    741,
+    291
+   ],
+   "mask": "masks/statue.png",
+   "area": 0.0014269472947761193,
+   "asset": "statue"
+  },
+  {
+   "id": "cup_chest",
+   "name": "white cup on the chest",
+   "kind": "prop",
+   "bbox": [
+    702,
+    275,
+    713,
+    288
+   ],
+   "mask": "masks/cup_chest.png",
+   "area": 0.000189482276119403,
+   "asset": "cup_chest"
+  },
+  {
+   "id": "chest_drawers",
+   "name": "wooden chest with many small drawers",
+   "kind": "furniture",
+   "bbox": [
+    682,
+    285,
+    759,
+    383
+   ],
+   "mask": "masks/chest_drawers.png",
+   "area": 0.009870569029850746,
+   "asset": "chest_drawers"
+  },
+  {
+   "id": "towel_rail",
+   "name": "white towel rail stand",
+   "kind": "furniture",
+   "bbox": [
+    666,
+    306,
+    685,
+    380
+   ],
+   "mask": "masks/towel_rail.png",
+   "area": 0.0008599580223880597,
+   "asset": "towel_rail"
+  },
+  {
+   "id": "radiator",
+   "name": "cast iron radiator",
+   "kind": "furniture",
+   "bbox": [
+    647,
+    286,
+    682,
+    369
+   ],
+   "mask": "masks/radiator.png",
+   "area": 0.003149778451492537,
+   "asset": "radiator"
+  },
+  {
+   "id": "shelf_books",
+   "name": "wall shelf with books and papers",
+   "kind": "prop",
+   "bbox": [
+    667,
+    215,
+    705,
+    273
+   ],
+   "mask": "masks/shelf_books.png",
+   "area": 0.002474930037313433,
+   "asset": "shelf_books"
+  },
+  {
+   "id": "frames_far_cluster",
+   "name": "cluster of small frames near the door",
+   "kind": "flat",
+   "bbox": [
+    662,
+    177,
+    714,
+    215
+   ],
+   "mask": "masks/frames_far_cluster.png",
+   "area": 0.0023510377798507463,
+   "asset": "frames_far_cluster"
+  },
+  {
+   "id": "poster_red_tall",
+   "name": "tall red poster",
+   "kind": "flat",
+   "bbox": [
+    714,
+    151,
+    728,
+    199
+   ],
+   "mask": "masks/poster_red_tall.png",
+   "area": 0.0009284631529850746,
+   "asset": "poster_red_tall"
+  },
+  {
+   "id": "sign_cream",
+   "name": "cream enamel sign",
+   "kind": "flat",
+   "bbox": [
+    728,
+    163,
+    747,
+    198
+   ],
+   "mask": "masks/sign_cream.png",
+   "area": 0.0008380946828358209,
+   "asset": "sign_cream"
+  },
+  {
+   "id": "frame_news_top",
+   "name": "framed news sheet, high",
+   "kind": "flat",
+   "bbox": [
+    746,
+    143,
+    765,
+    193
+   ],
+   "mask": "masks/frame_news_top.png",
+   "area": 0.0012374650186567165,
+   "asset": "frame_news_top"
+  },
+  {
+   "id": "frame_tiny",
+   "name": "tiny framed card",
+   "kind": "flat",
+   "bbox": [
+    764,
+    163,
+    773,
+    188
+   ],
+   "mask": "masks/frame_tiny.png",
+   "area": 0.00026964785447761196,
+   "asset": "frame_tiny"
+  },
+  {
+   "id": "frame_building",
+   "name": "framed photo of a building",
+   "kind": "flat",
+   "bbox": [
+    779,
+    141,
+    801,
+    186
+   ],
+   "mask": "masks/frame_building.png",
+   "area": 0.0012068563432835822,
+   "asset": "frame_building"
+  },
+  {
+   "id": "poster_tan",
+   "name": "tall tan certificate",
+   "kind": "flat",
+   "bbox": [
+    804,
+    113,
+    828,
+    177
+   ],
+   "mask": "masks/poster_tan.png",
+   "area": 0.001919601212686567,
+   "asset": "poster_tan"
+  },
+  {
+   "id": "portrait_small",
+   "name": "small black and white portrait",
+   "kind": "flat",
+   "bbox": [
+    831,
+    133,
+    848,
+    176
+   ],
+   "mask": "masks/portrait_small.png",
+   "area": 0.0010042560634328358,
+   "asset": "portrait_small"
+  },
+  {
+   "id": "photo_shop_1",
+   "name": "black and white shop photo, left",
+   "kind": "flat",
+   "bbox": [
+    852,
+    130,
+    881,
+    173
+   ],
+   "mask": "masks/photo_shop_1.png",
+   "area": 0.0016178871268656715,
+   "asset": "photo_shop_1"
+  },
+  {
+   "id": "photo_shop_2",
+   "name": "black and white shop photo, right",
+   "kind": "flat",
+   "bbox": [
+    889,
+    116,
+    921,
+    174
+   ],
+   "mask": "masks/photo_shop_2.png",
+   "area": 0.0025186567164179104,
+   "asset": "photo_shop_2"
+  },
+  {
+   "id": "frame_small_high",
+   "name": "small dark framed photo",
+   "kind": "flat",
+   "bbox": [
+    849,
+    96,
+    872,
+    134
+   ],
+   "mask": "masks/frame_small_high.png",
+   "area": 0.0010144589552238807,
+   "asset": "frame_small_high"
+  },
+  {
+   "id": "frame_moonlight_high",
+   "name": "framed Moonlight label, high",
+   "kind": "flat",
+   "bbox": [
+    872,
+    80,
+    911,
+    127
+   ],
+   "mask": "masks/frame_moonlight_high.png",
+   "area": 0.0020828474813432835,
+   "asset": "frame_moonlight_high"
+  },
+  {
+   "id": "frame_label_blue",
+   "name": "framed label by the barber pole",
+   "kind": "flat",
+   "bbox": [
+    935,
+    70,
+    971,
+    132
+   ],
+   "mask": "masks/frame_label_blue.png",
+   "area": 0.00224609375,
+   "asset": "frame_label_blue"
+  },
+  {
+   "id": "plaque_mustache",
+   "name": "wooden moustache plaque",
+   "kind": "flat",
+   "bbox": [
+    779,
+    192,
+    804,
+    218
+   ],
+   "mask": "masks/plaque_mustache.png",
+   "area": 0.0007550139925373134,
+   "asset": "plaque_mustache"
+  },
+  {
+   "id": "portrait_mid",
+   "name": "framed moustached portrait",
+   "kind": "flat",
+   "bbox": [
+    805,
+    180,
+    832,
+    231
+   ],
+   "mask": "masks/portrait_mid.png",
+   "area": 0.0018569263059701492,
+   "asset": "portrait_mid"
+  },
+  {
+   "id": "portrait_large",
+   "name": "large framed portrait",
+   "kind": "flat",
+   "bbox": [
+    834,
+    173,
+    876,
+    263
+   ],
+   "mask": "masks/portrait_large.png",
+   "area": 0.005016907649253732,
+   "asset": "portrait_large"
+  },
+  {
+   "id": "poster_shave",
+   "name": "framed shaving advertisement",
+   "kind": "flat",
+   "bbox": [
+    881,
+    173,
+    914,
+    236
+   ],
+   "mask": "masks/poster_shave.png",
+   "area": 0.002980701958955224,
+   "asset": "poster_shave"
+  },
+  {
+   "id": "picture_behind_pole",
+   "name": "framed picture behind the barber pole",
+   "kind": "flat",
+   "bbox": [
+    925,
+    141,
+    969,
+    222
+   ],
+   "mask": "masks/picture_behind_pole.png",
+   "area": 0.002912196828358209,
+   "asset": "picture_behind_pole"
+  },
+  {
+   "id": "frame_note",
+   "name": "small framed note",
+   "kind": "flat",
+   "bbox": [
+    780,
+    224,
+    801,
+    248
+   ],
+   "mask": "masks/frame_note.png",
+   "area": 0.0006733908582089552,
+   "asset": "frame_note"
+  },
+  {
+   "id": "frame_news_low",
+   "name": "framed newspaper cutting, lower left",
+   "kind": "flat",
+   "bbox": [
+    778,
+    251,
+    800,
+    298
+   ],
+   "mask": "masks/frame_news_low.png",
+   "area": 0.001068388526119403,
+   "asset": "frame_news_low"
+  },
+  {
+   "id": "frame_article",
+   "name": "framed magazine article",
+   "kind": "flat",
+   "bbox": [
+    801,
+    246,
+    832,
+    289
+   ],
+   "mask": "masks/frame_article.png",
+   "area": 0.0017855060634328359,
+   "asset": "frame_article"
+  },
+  {
+   "id": "frame_tall_mid",
+   "name": "framed drawing beside the chest",
+   "kind": "flat",
+   "bbox": [
+    760,
+    243,
+    778,
+    284
+   ],
+   "mask": "masks/frame_tall_mid.png",
+   "area": 0.001010086287313433,
+   "asset": "frame_tall_mid"
+  },
+  {
+   "id": "frames_by_lamp",
+   "name": "two small frames beside the picture board",
+   "kind": "flat",
+   "bbox": [
+    702,
+    232,
+    715,
+    275
+   ],
+   "mask": "masks/frames_by_lamp.png",
+   "area": 0.0006005130597014926,
+   "asset": "frames_by_lamp"
+  },
+  {
+   "id": "picture_board",
+   "name": "large framed board behind the wall lamp",
+   "kind": "flat",
+   "bbox": [
+    715,
+    194,
+    761,
+    263
+   ],
+   "mask": "masks/picture_board.png",
+   "area": 0.0029296875,
+   "asset": "picture_board"
+  },
+  {
+   "id": "photo_low_1",
+   "name": "small photo above the towels, left",
+   "kind": "flat",
+   "bbox": [
+    833,
+    266,
+    858,
+    306
+   ],
+   "mask": "masks/photo_low_1.png",
+   "area": 0.0013467817164179105,
+   "asset": "photo_low_1"
+  },
+  {
+   "id": "photo_low_2",
+   "name": "small photo above the towels, right",
+   "kind": "flat",
+   "bbox": [
+    858,
+    271,
+    879,
+    308
+   ],
+   "mask": "masks/photo_low_2.png",
+   "area": 0.0010713036380597014,
+   "asset": "photo_low_2"
+  },
+  {
+   "id": "photo_bus",
+   "name": "framed photo of a vehicle",
+   "kind": "flat",
+   "bbox": [
+    879,
+    243,
+    914,
+    291
+   ],
+   "mask": "masks/photo_bus.png",
+   "area": 0.002371443563432836,
+   "asset": "photo_bus"
+  },
+  {
+   "id": "frame_newspaper",
+   "name": "framed newspaper page",
+   "kind": "flat",
+   "bbox": [
+    918,
+    228,
+    954,
+    285
+   ],
+   "mask": "masks/frame_newspaper.png",
+   "area": 0.001837978078358209,
+   "asset": "frame_newspaper"
+  },
+  {
+   "id": "frame_moonlight_low",
+   "name": "framed Moonlight label, low",
+   "kind": "flat",
+   "bbox": [
+    920,
+    285,
+    965,
+    330
+   ],
+   "mask": "masks/frame_moonlight_low.png",
+   "area": 0.0025667560634328357,
+   "asset": "frame_moonlight_low"
+  },
+  {
+   "id": "caricatures",
+   "name": "framed set of four caricatures",
+   "kind": "flat",
+   "bbox": [
+    971,
+    124,
+    1068,
+    269
+   ],
+   "mask": "masks/caricatures.png",
+   "area": 0.01849930037313433,
+   "asset": "caricatures"
+  },
+  {
+   "id": "portrait_writer",
+   "name": "framed photo of a man with glasses",
+   "kind": "flat",
+   "bbox": [
+    972,
+    58,
+    1022,
+    136
+   ],
+   "mask": "masks/portrait_writer.png",
+   "area": 0.00486386427238806,
+   "asset": "portrait_writer"
+  },
+  {
+   "id": "plaque_brown",
+   "name": "brown engraved plaque",
+   "kind": "flat",
+   "bbox": [
+    1027,
+    58,
+    1067,
+    123
+   ],
+   "mask": "masks/plaque_brown.png",
+   "area": 0.0030419193097014924,
+   "asset": "plaque_brown"
+  },
+  {
+   "id": "poster_teal",
+   "name": "teal framed poster",
+   "kind": "flat",
+   "bbox": [
+    1073,
+    47,
+    1128,
+    144
+   ],
+   "mask": "masks/poster_teal.png",
+   "area": 0.007076434235074627,
+   "asset": "poster_teal"
+  },
+  {
+   "id": "frame_blue_1948",
+   "name": "blue framed print dated 1948",
+   "kind": "flat",
+   "bbox": [
+    1174,
+    40,
+    1246,
+    83
+   ],
+   "mask": "masks/frame_blue_1948.png",
+   "area": 0.00255801072761194,
+   "asset": "frame_blue_1948"
+  },
+  {
+   "id": "painting_landscape",
+   "name": "framed landscape painting",
+   "kind": "flat",
+   "bbox": [
+    1165,
+    81,
+    1248,
+    146
+   ],
+   "mask": "masks/painting_landscape.png",
+   "area": 0.0046466884328358205,
+   "asset": "painting_landscape"
+  },
+  {
+   "id": "frame_edge",
+   "name": "frame at the top right edge",
+   "kind": "flat",
+   "bbox": [
+    1267,
+    0,
+    1280,
+    83
+   ],
+   "mask": "masks/frame_edge.png",
+   "area": 0.0015552122201492537,
+   "asset": "frame_edge"
+  },
+  {
+   "id": "photo_ship",
+   "name": "framed photo of a ship",
+   "kind": "flat",
+   "bbox": [
+    982,
+    276,
+    1068,
+    341
+   ],
+   "mask": "masks/photo_ship.png",
+   "area": 0.006628964552238806,
+   "asset": "photo_ship"
+  },
+  {
+   "id": "sign_witloff",
+   "name": "framed Witloff sign",
+   "kind": "flat",
+   "bbox": [
+    1086,
+    244,
+    1148,
+    305
+   ],
+   "mask": "masks/sign_witloff.png",
+   "area": 0.005317164179104478,
+   "asset": "sign_witloff"
+  },
+  {
+   "id": "frames_over_window",
+   "name": "row of small frames above the window",
+   "kind": "flat",
+   "bbox": [
+    423,
+    164,
+    534,
+    184
+   ],
+   "mask": "masks/frames_over_window.png",
+   "area": 0.0029879897388059703,
+   "asset": "frames_over_window"
+  },
+  {
+   "id": "frames_back_left",
+   "name": "frames on the back wall left of the window",
+   "kind": "flat",
+   "bbox": [
+    364,
+    182,
+    405,
+    277
+   ],
+   "mask": "masks/frames_back_left.png",
+   "area": 0.004377040578358209,
+   "asset": "frames_back_left"
+  },
+  {
+   "id": "sign_closed",
+   "name": "Closed sign in the window",
+   "kind": "flat",
+   "bbox": [
+    516,
+    242,
+    540,
+    258
+   ],
+   "mask": "masks/sign_closed.png",
+   "area": 0.0005597014925373135,
+   "asset": "sign_closed"
+  },
+  {
+   "id": "window",
+   "name": "window with venetian blind",
+   "kind": "architecture",
+   "bbox": [
+    411,
+    182,
+    549,
+    279
+   ],
+   "mask": "masks/window.png",
+   "area": 0.018000816231343284,
+   "asset": "window"
+  },
+  {
+   "id": "frame_moonlight_left",
+   "name": "framed Moonlight label by the front lamp",
+   "kind": "flat",
+   "bbox": [
+    288,
+    155,
+    338,
+    186
+   ],
+   "mask": "masks/frame_moonlight_left.png",
+   "area": 0.002259211753731343,
+   "asset": "frame_moonlight_left"
+  },
+  {
+   "id": "certificate_left",
+   "name": "framed certificate on the left wall",
+   "kind": "flat",
+   "bbox": [
+    315,
+    203,
+    345,
+    239
+   ],
+   "mask": "masks/certificate_left.png",
+   "area": 0.001574160447761194,
+   "asset": "certificate_left"
+  },
+  {
+   "id": "frame_small_left",
+   "name": "small frame on the left wall",
+   "kind": "flat",
+   "bbox": [
+    322,
+    251,
+    346,
+    279
+   ],
+   "mask": "masks/frame_small_left.png",
+   "area": 0.0009794776119402984,
+   "asset": "frame_small_left"
+  },
+  {
+   "id": "towel_left",
+   "name": "white towel hanging at the end of the counter",
+   "kind": "prop",
+   "bbox": [
+    367,
+    303,
+    388,
+    380
+   ],
+   "mask": "masks/towel_left.png",
+   "area": 0.0013336637126865672,
+   "asset": "towel_left"
+  },
+  {
+   "id": "side_table",
+   "name": "round wooden side table",
+   "kind": "furniture",
+   "bbox": [
+    489,
+    330,
+    525,
+    379
+   ],
+   "mask": "masks/side_table.png",
+   "area": 0.0008453824626865671,
+   "asset": "side_table"
+  },
+  {
+   "id": "barber_chair_1",
+   "name": "red barber chair, front",
+   "kind": "furniture",
+   "bbox": [
+    361,
+    336,
+    515,
+    536
+   ],
+   "mask": "masks/barber_chair_1.png",
+   "area": 0.019529792444029852,
+   "asset": "barber_chair"
+  },
+  {
+   "id": "barber_chair_2",
+   "name": "red barber chair, middle",
+   "kind": "furniture",
+   "bbox": [
+    389,
+    304,
+    493,
+    463
+   ],
+   "mask": "masks/barber_chair_2.png",
+   "area": 0.008601037779850747,
+   "asset": "barber_chair"
+  },
+  {
+   "id": "barber_chair_3",
+   "name": "red barber chair, back",
+   "kind": "furniture",
+   "bbox": [
+    402,
+    288,
+    481,
+    387
+   ],
+   "mask": "masks/barber_chair_3.png",
+   "area": 0.003655550373134328,
+   "asset": "barber_chair"
+  },
+  {
+   "id": "armchair_waiting",
+   "name": "peach waiting armchair with wooden arms",
+   "kind": "furniture",
+   "bbox": [
+    372,
+    322,
+    442,
+    398
+   ],
+   "mask": "masks/armchair_waiting.png",
+   "area": 0.0027664412313432836,
+   "asset": "armchair_waiting"
+  },
+  {
+   "id": "sofa",
+   "name": "peach leather sofa",
+   "kind": "furniture",
+   "bbox": [
+    381,
+    286,
+    562,
+    359
+   ],
+   "mask": "masks/sofa.png",
+   "area": 0.012158931902985075,
+   "asset": "sofa"
+  },
+  {
+   "id": "bowls",
+   "name": "stacked striped bowls",
+   "kind": "prop",
+   "bbox": [
+    62,
+    438,
+    129,
+    474
+   ],
+   "mask": "masks/bowls.png",
+   "area": 0.002523029384328358,
+   "asset": "bowls"
+  },
+  {
+   "id": "hand_mirror",
+   "name": "wooden hand mirror",
+   "kind": "prop",
+   "bbox": [
+    125,
+    435,
+    228,
+    476
+   ],
+   "mask": "masks/hand_mirror.png",
+   "area": 0.002687733208955224,
+   "asset": "hand_mirror"
+  },
+  {
+   "id": "tins_counter",
+   "name": "tins and small boxes on the counter",
+   "kind": "prop",
+   "bbox": [
+    124,
+    420,
+    163,
+    454
+   ],
+   "mask": "masks/tins_counter.png",
+   "area": 0.0014036263992537313,
+   "asset": "tins_counter"
+  },
+  {
+   "id": "soaps_counter",
+   "name": "soap boxes on the counter",
+   "kind": "prop",
+   "bbox": [
+    150,
+    412,
+    190,
+    430
+   ],
+   "mask": "masks/soaps_counter.png",
+   "area": 0.0005655317164179104,
+   "asset": "soaps_counter"
+  },
+  {
+   "id": "leaflets",
+   "name": "papers on the counter",
+   "kind": "prop",
+   "bbox": [
+    192,
+    388,
+    279,
+    408
+   ],
+   "mask": "masks/leaflets.png",
+   "area": 0.0013861357276119402,
+   "asset": "leaflets"
+  },
+  {
+   "id": "shaving_dish",
+   "name": "tray with shaving things",
+   "kind": "prop",
+   "bbox": [
+    226,
+    361,
+    278,
+    387
+   ],
+   "mask": "masks/shaving_dish.png",
+   "area": 0.0011733325559701493,
+   "asset": "shaving_dish"
+  },
+  {
+   "id": "tin_green",
+   "name": "green-lidded tin",
+   "kind": "prop",
+   "bbox": [
+    178,
+    381,
+    206,
+    403
+   ],
+   "mask": "masks/tin_green.png",
+   "area": 0.0007404384328358208,
+   "asset": "tin_green"
+  },
+  {
+   "id": "soaps_far",
+   "name": "soaps at the far end of the counter",
+   "kind": "prop",
+   "bbox": [
+    293,
+    319,
+    323,
+    332
+   ],
+   "mask": "masks/soaps_far.png",
+   "area": 0.00043872434701492535,
+   "asset": "soaps_far"
+  },
+  {
+   "id": "plates_stack",
+   "name": "stack of small dishes",
+   "kind": "prop",
+   "bbox": [
+    331,
+    308,
+    354,
+    325
+   ],
+   "mask": "masks/plates_stack.png",
+   "area": 0.0004911963619402985,
+   "asset": "plates_stack"
+  },
+  {
+   "id": "jar_large",
+   "name": "tall glass jar of dark liquid",
+   "kind": "prop",
+   "bbox": [
+    314,
+    283,
+    330,
+    324
+   ],
+   "mask": "masks/jar_large.png",
+   "area": 0.0008687033582089552,
+   "asset": "jar_large"
+  },
+  {
+   "id": "bottles_shelf_far",
+   "name": "bottles and glassware on the far shelf",
+   "kind": "prop",
+   "bbox": [
+    232,
+    283,
+    314,
+    339
+   ],
+   "mask": "masks/bottles_shelf_far.png",
+   "area": 0.00390625,
+   "asset": "bottles_shelf_far"
+  },
+  {
+   "id": "bottles_shelf_near",
+   "name": "bottles and tins on the near shelf",
+   "kind": "prop",
+   "bbox": [
+    83,
+    341,
+    186,
+    423
+   ],
+   "mask": "masks/bottles_shelf_near.png",
+   "area": 0.008602495335820895,
+   "asset": "bottles_shelf_near"
+  },
+  {
+   "id": "bottle_shelf_mid",
+   "name": "brown bottle on the shelf",
+   "kind": "prop",
+   "bbox": [
+    214,
+    327,
+    224,
+    366
+   ],
+   "mask": "masks/bottle_shelf_mid.png",
+   "area": 0.000482451026119403,
+   "asset": "bottle_shelf_mid"
+  },
+  {
+   "id": "bottles_cabinet_1",
+   "name": "bottles in the near wall cabinet",
+   "kind": "prop",
+   "bbox": [
+    122,
+    187,
+    158,
+    244
+   ],
+   "mask": "masks/bottles_cabinet_1.png",
+   "area": 0.0019327192164179103,
+   "asset": "bottles_cabinet_1"
+  },
+  {
+   "id": "bowls_cabinet",
+   "name": "bowls in the near wall cabinet",
+   "kind": "prop",
+   "bbox": [
+    125,
+    282,
+    162,
+    326
+   ],
+   "mask": "masks/bowls_cabinet.png",
+   "area": 0.0021498950559701493,
+   "asset": "bowls_cabinet"
+  },
+  {
+   "id": "jars_cabinet",
+   "name": "white jars in a wall cabinet",
+   "kind": "prop",
+   "bbox": [
+    269,
+    212,
+    281,
+    237
+   ],
+   "mask": "masks/jars_cabinet.png",
+   "area": 0.0004037430037313433,
+   "asset": "jars_cabinet"
+  },
+  {
+   "id": "boxes_cabinet",
+   "name": "boxes on the open cabinet shelves",
+   "kind": "prop",
+   "bbox": [
+    76,
+    237,
+    120,
+    330
+   ],
+   "mask": "masks/boxes_cabinet.png",
+   "area": 0.0011820778917910448,
+   "asset": "boxes_cabinet"
+  },
+  {
+   "id": "globe",
+   "name": "small globe on top of the cabinets",
+   "kind": "prop",
+   "bbox": [
+    192,
+    142,
+    225,
+    175
+   ],
+   "mask": "masks/globe.png",
+   "area": 0.0012316347947761194,
+   "asset": "globe"
+  },
+  {
+   "id": "mirror_left_near",
+   "name": "mirror under the near cabinets",
+   "kind": "furniture",
+   "bbox": [
+    82,
+    317,
+    137,
+    372
+   ],
+   "mask": "masks/mirror_left_near.png",
+   "area": 0.0020362056902985073,
+   "asset": "mirror_left_near"
+  },
+  {
+   "id": "mirror_left_far",
+   "name": "mirror under the far cabinets",
+   "kind": "furniture",
+   "bbox": [
+    232,
+    286,
+    313,
+    359
+   ],
+   "mask": "masks/mirror_left_far.png",
+   "area": 0.002066814365671642,
+   "asset": "mirror_left_far"
+  },
+  {
+   "id": "cabinet_left_1",
+   "name": "near wooden wall cabinet with drawers",
+   "kind": "furniture",
+   "bbox": [
+    0,
+    150,
+    183,
+    456
+   ],
+   "mask": "masks/cabinet_left_1.png",
+   "area": 0.05785476912313433,
+   "asset": "cabinet_left_1"
+  },
+  {
+   "id": "cabinet_left_2",
+   "name": "second wooden wall cabinet",
+   "kind": "furniture",
+   "bbox": [
+    183,
+    175,
+    234,
+    364
+   ],
+   "mask": "masks/cabinet_left_2.png",
+   "area": 0.01222889458955224,
+   "asset": "wall_cabinet"
+  },
+  {
+   "id": "cabinet_left_3",
+   "name": "third wooden wall cabinet",
+   "kind": "furniture",
+   "bbox": [
+    233,
+    188,
+    291,
+    292
+   ],
+   "mask": "masks/cabinet_left_3.png",
+   "area": 0.007825618003731343,
+   "asset": "wall_cabinet"
+  },
+  {
+   "id": "cabinet_left_4",
+   "name": "far wooden wall cabinet",
+   "kind": "furniture",
+   "bbox": [
+    289,
+    197,
+    315,
+    291
+   ],
+   "mask": "masks/cabinet_left_4.png",
+   "area": 0.003107509328358209,
+   "asset": "wall_cabinet"
+  },
+  {
+   "id": "cabinet_crown",
+   "name": "shaped wooden crest over the wall cabinets",
+   "kind": "furniture",
+   "bbox": [
+    0,
+    111,
+    290,
+    197
+   ],
+   "mask": "masks/cabinet_crown.png",
+   "area": 0.009149078824626867,
+   "asset": "cabinet_crown"
+  },
+  {
+   "id": "barber_counter",
+   "name": "long marble-topped barber counter with drawers",
+   "kind": "furniture",
+   "bbox": [
+    0,
+    314,
+    369,
+    536
+   ],
+   "mask": "masks/barber_counter.png",
+   "area": 0.06466155550373134,
+   "asset": "barber_counter"
+  },
+  {
+   "id": "doormat",
+   "name": "dark ribbed floor mat",
+   "kind": "flat",
+   "bbox": [
+    318,
+    492,
+    373,
+    536
+   ],
+   "mask": "masks/doormat.png",
+   "area": 0.002623600746268657,
+   "asset": "doormat"
+  },
+  {
+   "id": "floor_inlay_near",
+   "name": "patterned tile panel under the front chair",
+   "kind": "flat",
+   "bbox": [
+    347,
+    457,
+    554,
+    528
+   ],
+   "mask": "masks/floor_inlay_near.png",
+   "area": 0.005261777052238806,
+   "asset": "floor_inlay"
+  },
+  {
+   "id": "floor_inlay_far",
+   "name": "patterned tile panel under the back chairs",
+   "kind": "flat",
+   "bbox": [
+    357,
+    410,
+    525,
+    463
+   ],
+   "mask": "masks/floor_inlay_far.png",
+   "area": 0.0028917910447761193,
+   "asset": "floor_inlay"
+  },
+  {
+   "id": "door",
+   "name": "panelled front door",
+   "kind": "architecture",
+   "bbox": [
+    565,
+    190,
+    636,
+    346
+   ],
+   "mask": "masks/door.png",
+   "area": 0.016040403451492536,
+   "asset": "door"
+  },
+  {
+   "id": "pillar_left",
+   "name": "green and tiled pillar",
+   "kind": "architecture",
+   "bbox": [
+    344,
+    118,
+    370,
+    322
+   ],
+   "mask": "masks/pillar_left.png",
+   "area": 0.005805445429104478,
+   "asset": "pillar_left"
+  },
+  {
+   "id": "ceiling_pipe",
+   "name": "white pipe along the top of the right wall",
+   "kind": "architecture",
+   "bbox": [
+    636,
+    31,
+    1004,
+    169
+   ],
+   "mask": "masks/ceiling_pipe.png",
+   "area": 0.009259853078358209,
+   "asset": "ceiling_pipe"
+  },
+  {
+   "id": "ceiling",
+   "name": "beamed ceiling and cornice",
+   "kind": "architecture",
+   "bbox": [
+    108,
+    0,
+    973,
+    164
+   ],
+   "mask": "masks/ceiling.png",
+   "area": 0.12410943330223881,
+   "asset": "ceiling"
+  },
+  {
+   "id": "wall_tiled_left",
+   "name": "white tiled wall with blue band",
+   "kind": "architecture",
+   "bbox": [
+    0,
+    0,
+    346,
+    372
+   ],
+   "mask": "masks/wall_tiled_left.png",
+   "area": 0.045286263992537316,
+   "asset": "wall_tiled_left"
+  },
+  {
+   "id": "wall_back",
+   "name": "back wall with green panelling",
+   "kind": "architecture",
+   "bbox": [
+    362,
+    152,
+    641,
+    345
+   ],
+   "mask": "masks/wall_back.png",
+   "area": 0.015482159514925374,
+   "asset": "wall_back"
+  },
+  {
+   "id": "wall_right",
+   "name": "green panelled right wall",
+   "kind": "architecture",
+   "bbox": [
+    637,
+    0,
+    1280,
+    459
+   ],
+   "mask": "masks/wall_right.png",
+   "area": 0.10448635727611941,
+   "asset": "wall_right"
+  },
+  {
+   "id": "floor",
+   "name": "wooden plank floor",
+   "kind": "architecture",
+   "bbox": [
+    313,
+    345,
+    816,
+    536
+   ],
+   "mask": "masks/floor.png",
+   "area": 0.049293085354477614,
+   "asset": "floor"
+  }
+ ],
+ "photo_crops_allowed": true
+}

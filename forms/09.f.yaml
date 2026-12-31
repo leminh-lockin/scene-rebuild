@@ -1,0 +1,381 @@
+camera: {height: 130, fov: 60, horizon: 415}
+layers: {near_end: 70, mid_end: 1100, far_end: 5000}
+ground:
+  kind: street
+  water: []
+  park: []
+districts:
+- x: [200, 480]
+  d: [180, 800]
+  tops: [310, 800]
+  family: slab
+  family2: block
+  density: 0.75
+  lit: 0.45
+  window: mixed
+  body: dark
+  neon: 0.4
+- x: [440, 700]
+  d: [180, 750]
+  tops: [455, 860]
+  family: block
+  family2: slab
+  density: 0.9
+  lit: 0.5
+  window: warm
+  body: dark
+  neon: 0.65
+- x: [680, 1000]
+  d: [200, 850]
+  tops: [370, 880]
+  family: slab
+  family2: stepped
+  density: 0.8
+  lit: 0.45
+  window: warm
+  body: dark
+  neon: 0.45
+- x: [180, 700]
+  d: [900, 2000]
+  tops: [155, 400]
+  family: glass
+  family2: spire
+  density: 0.7
+  lit: 0.5
+  window: cool
+  body: dark
+  neon: 0.15
+- x: [0, 1000]
+  d: [2000, 5000]
+  tops: [250, 410]
+  family: slab
+  family2: spire
+  density: 0.95
+  lit: 0.55
+  window: cool
+  body: glass
+  neon: 0.1
+landmarks:
+- kind: cantilever
+  box: [672, 90, 1000, 537]
+  d: 420
+  body: concrete
+  window: warm
+  accent: '#ffc27a'
+  lean: 0
+  variant: 0
+  note: Huge terraced megastructure on V-shaped legs, small towers on its roof
+- kind: split_tower
+  box: [455, 0, 637, 512]
+  d: 700
+  body: glass
+  window: warm
+  accent: '#60ffff'
+  lean: 0
+  variant: 0
+  note: Faceted shard tower split by a cyan light beam, round garden decks
+- kind: frame_tower
+  box: [309, 125, 395, 385]
+  d: 900
+  body: dark
+  window: warm
+  accent: '#ffd9a8'
+  lean: 0
+  variant: 0
+  note: Square portal tower with lit inner edge and a cross bridge
+- kind: twist_tower
+  box: [269, 58, 323, 380]
+  d: 850
+  body: white
+  window: white
+  accent: '#ffe6c4'
+  lean: 0
+  variant: 0
+  note: Twisted tower with white cellular lattice skin, narrow waist
+- kind: shell_hall
+  box: [167, 545, 327, 640]
+  d: 140
+  body: glass
+  window: teal
+  accent: '#7fd8ff'
+  lean: 0
+  variant: 0
+  note: Curved ribbed glass sky train station on the elevated deck
+- kind: tower
+  box: [336, 16, 373, 190]
+  d: 1300
+  body: dark
+  window: cool
+  accent: '#ff4d5e'
+  lean: 0
+  variant: 0
+  note: Tall flat-topped skyscraper behind the frame tower
+- kind: spire_tower
+  box: [399, 74, 428, 400]
+  d: 1000
+  body: dark
+  window: cool
+  accent: '#ff4d5e'
+  lean: 0
+  variant: 0
+  note: Slim tower with a pointed crown and red beacon
+- kind: spire_tower
+  box: [707, 295, 772, 800]
+  d: 240
+  body: dark
+  window: warm
+  accent: '#b4c8ff'
+  lean: 0
+  variant: 1
+  note: Dark slab tower with thin masts carrying the Korean sign
+links:
+- kind: rail
+  points:
+  - [540, 1000]
+  - [420, 893]
+  - [335, 818]
+  - [257, 744]
+  - [227, 702]
+  - [250, 664]
+  d0: 45
+  d1: 130
+  width: 7
+  glow: '#ffd9a8'
+  train: true
+  piers: true
+- kind: footbridge
+  points:
+  - [195, 668]
+  - [250, 645]
+  - [310, 615]
+  - [355, 596]
+  d0: 75
+  d1: 170
+  width: 10
+  glow: '#ffd9a8'
+  train: false
+  piers: true
+- kind: tube
+  points:
+  - [207, 390]
+  - [300, 395]
+  - [390, 402]
+  - [478, 408]
+  d0: 550
+  d1: 650
+  width: 10
+  glow: '#60ffff'
+  train: false
+  piers: false
+- kind: road
+  points:
+  - [552, 1000]
+  - [553, 900]
+  - [548, 810]
+  - [545, 735]
+  d0: 210
+  d1: 420
+  width: 24
+  glow: '#ffc890'
+  train: false
+  piers: false
+- kind: footbridge
+  points:
+  - [820, 910]
+  - [755, 848]
+  - [688, 793]
+  d0: 190
+  d1: 290
+  width: 12
+  glow: '#ffc27a'
+  train: false
+  piers: true
+- kind: footbridge
+  points:
+  - [885, 540]
+  - [760, 528]
+  - [620, 522]
+  - [465, 518]
+  d0: 500
+  d1: 680
+  width: 14
+  glow: '#ffc27a'
+  train: false
+  piers: true
+- kind: footbridge
+  points:
+  - [502, 858]
+  - [540, 840]
+  - [572, 822]
+  d0: 270
+  d1: 310
+  width: 8
+  glow: '#ffc27a'
+  train: false
+  piers: false
+near:
+- kind: terrace
+  side: left
+  box: [0, 660, 213, 1000]
+  d: 15
+  light: warm
+  body: concrete
+  people: 32
+- kind: facade
+  side: left
+  box: [0, 0, 290, 690]
+  d: 30
+  light: warm
+  body: dark
+  people: 10
+- kind: corner
+  side: right
+  box: [808, 550, 1000, 1000]
+  d: 45
+  light: warm
+  body: dark
+  people: 6
+signs:
+- box: [116, 95, 149, 374]
+  d: 30
+  text: 蓬莱新城
+  dir: vertical
+  color: '#ffc8ff'
+  plate: none
+  host: near
+- box: [157, 195, 168, 443]
+  d: 31
+  text: 超高層都市圏 東亞統合特區
+  dir: vertical
+  color: '#ffc8ff'
+  plate: none
+  host: near
+- box: [112, 502, 169, 527]
+  d: 32
+  text: 南港ターミナル →
+  dir: horizontal
+  color: '#ffe6c4'
+  plate: none
+  host: near
+- box: [113, 535, 155, 596]
+  d: 32
+  text: 高層連絡デッキ スカイトレイン 国際ビジネス区
+  dir: horizontal
+  color: '#ffe6c4'
+  plate: none
+  host: near
+- box: [895, 652, 992, 742]
+  d: 45
+  text: 深港超級樞紐
+  dir: horizontal
+  color: '#ff6060'
+  plate: dark
+  host: near
+- box: [936, 738, 992, 868]
+  d: 45
+  text: 跨境通道 空鐵換乘 全球創新中心
+  dir: horizontal
+  color: '#ffffff'
+  plate: none
+  host: near
+- box: [950, 158, 976, 306]
+  d: 400
+  text: 天河垂直都會
+  dir: vertical
+  color: '#c8ffff'
+  plate: dark
+  host: tower
+- box: [932, 310, 958, 402]
+  d: 400
+  text: 居住區 商業區 教育區 醫療區 >>>
+  dir: horizontal
+  color: '#c8ffff'
+  plate: dark
+  host: tower
+- box: [374, 498, 392, 655]
+  d: 190
+  text: 東海テックシティ
+  dir: vertical
+  color: '#c8ffff'
+  plate: dark
+  host: own
+- box: [367, 668, 401, 757]
+  d: 190
+  text: AI産業特区 バイオ医療 量子研究 >>>
+  dir: horizontal
+  color: '#c8ffff'
+  plate: none
+  host: tower
+- box: [431, 570, 456, 716]
+  d: 230
+  text: 西九龍連合区
+  dir: vertical
+  color: '#ffc8c8'
+  plate: red
+  host: own
+- box: [744, 486, 761, 682]
+  d: 235
+  text: 한강초고층복합지구
+  dir: vertical
+  color: '#c8ffff'
+  plate: dark
+  host: tower
+- box: [245, 368, 259, 530]
+  d: 330
+  text: ソウル江南メガゾーン
+  dir: vertical
+  color: '#90ffff'
+  plate: dark
+  host: own
+- box: [601, 660, 615, 772]
+  d: 240
+  text: 臨海新區
+  dir: vertical
+  color: '#60ffff'
+  plate: dark
+  host: own
+- box: [595, 872, 606, 968]
+  d: 220
+  text: 最強商店区
+  dir: vertical
+  color: '#ff6060'
+  plate: red
+  host: tower
+- box: [740, 912, 752, 1000]
+  d: 190
+  text: 聚能水産
+  dir: vertical
+  color: '#ff6060'
+  plate: red
+  host: tower
+life: {people: 300, trees: 45, plants: 0.4, flyers: 0, boats: 0, airships: 0}
+look:
+  time: night
+  gain_windows: 1.2
+  gain_signs: 1.2
+  gain_street: 1.5
+  gain_accent: 1.2
+  gain_key: 0.5
+  gain_sky: 0.5
+  tint_windows: '#ffd9a8'
+  tint_street: '#ffbe7a'
+  tint_key: '#b4c8ff'
+  haze_start: 250
+  haze_dist: 2500
+  haze_power: 1.2
+  haze_gain: 0.8
+  haze_low: '#3a4a80'
+  haze_high: '#1c2440'
+  sky_low: '#27355c'
+  sky_high: '#070b1a'
+  glow: 0.35
+  exposure: 0.0
+  contrast: 1.15
+  saturation: 0.95
+  shadow_tint: '#0c1226'
+  highlight_tint: '#ffe6c4'
+  grain: 0.01
+  vignette: 0.25
+  wet: 0.5
+  moon: null
+  key_dir: [-30, 50]

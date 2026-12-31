@@ -1,0 +1,146 @@
+[
+  {
+    "index": 0,
+    "id": "pair22",
+    "prefer": "right",
+    "likeness": "right"
+  },
+  {
+    "index": 1,
+    "id": "pair10",
+    "prefer": "right",
+    "likeness": "right"
+  },
+  {
+    "index": 2,
+    "id": "pair19",
+    "prefer": "left",
+    "likeness": "left"
+  },
+  {
+    "index": 3,
+    "id": "pair14",
+    "prefer": "right",
+    "likeness": "right"
+  },
+  {
+    "index": 4,
+    "id": "pair01",
+    "prefer": "left",
+    "likeness": "left"
+  },
+  {
+    "index": 5,
+    "id": "pair09",
+    "prefer": "left",
+    "likeness": "left"
+  },
+  {
+    "index": 6,
+    "id": "pair05",
+    "prefer": "left",
+    "likeness": "left"
+  },
+  {
+    "index": 7,
+    "id": "pair20",
+    "prefer": "right",
+    "likeness": "right"
+  },
+  {
+    "index": 8,
+    "id": "pair18",
+    "prefer": "right",
+    "likeness": "right"
+  },
+  {
+    "index": 9,
+    "id": "pair15",
+    "prefer": "left",
+    "likeness": "left"
+  },
+  {
+    "index": 10,
+    "id": "pair24",
+    "prefer": "right",
+    "likeness": "right"
+  },
+  {
+    "index": 11,
+    "id": "pair16",
+    "prefer": "right",
+    "likeness": "right"
+  },
+  {
+    "index": 12,
+    "id": "pair11",
+    "prefer": "left",
+    "likeness": "left"
+  },
+  {
+    "index": 13,
+    "id": "pair07",
+    "prefer": "left",
+    "likeness": "right"
+  },
+  {
+    "index": 14,
+    "id": "pair17",
+    "prefer": "left",
+    "likeness": "left"
+  },
+  {
+    "index": 15,
+    "id": "pair08",
+    "prefer": "left",
+    "likeness": "left"
+  },
+  {
+    "index": 16,
+    "id": "pair03",
+    "prefer": "left",
+    "likeness": "left"
+  },
+  {
+    "index": 17,
+    "id": "pair12",
+    "prefer": "right",
+    "likeness": "right"
+  },
+  {
+    "index": 18,
+    "id": "pair21",
+    "prefer": "left",
+    "likeness": "right"
+  },
+  {
+    "index": 19,
+    "id": "pair23",
+    "prefer": "left",
+    "likeness": "left"
+  },
+  {
+    "index": 20,
+    "id": "pair04",
+    "prefer": "right",
+    "likeness": "right"
+  },
+  {
+    "index": 21,
+    "id": "pair06",
+    "prefer": "right",
+    "likeness": "right"
+  },
+  {
+    "index": 22,
+    "id": "pair02",
+    "prefer": "right",
+    "likeness": "right"
+  },
+  {
+    "index": 23,
+    "id": "pair13",
+    "prefer": "left",
+    "likeness": "left"
+  }
+]

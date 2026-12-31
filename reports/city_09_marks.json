@@ -1,0 +1,65 @@
+{
+ "outline": 0.4296854974245228,
+ "position": 0.0323935752501944,
+ "depth_order": 0.157,
+ "colour": 0.04108042147869383,
+ "brightness": 0.033942920141406735,
+ "style": 0.28146900863563973,
+ "scene": 0.16259523715507626,
+ "things": [
+  {
+   "name": "split tower",
+   "iou": 0.8169,
+   "role": "landmark:1"
+  },
+  {
+   "name": "cantilever building",
+   "iou": 0.6854,
+   "role": "landmark:0"
+  },
+  {
+   "name": "twist tower",
+   "iou": 0.6247,
+   "role": "landmark:3"
+  },
+  {
+   "name": "frame tower",
+   "iou": 0.6388,
+   "role": "landmark:2"
+  },
+  {
+   "name": "left terrace building",
+   "iou": 0.6483,
+   "role": "near:1"
+  },
+  {
+   "name": "lower right corner building",
+   "iou": 0.8646,
+   "role": "near:2"
+  },
+  {
+   "name": "train",
+   "iou": 0.529,
+   "role": "train"
+  },
+  {
+   "name": "tall sign tower",
+   "iou": 0.3463,
+   "role": "sign_host"
+  },
+  {
+   "name": "station tube",
+   "iou": 0.2092,
+   "role": "landmark:4"
+  },
+  {
+   "name": "Korean sign tower",
+   "iou": 0.34,
+   "role": "sign_host"
+  }
+ ],
+ "holes": null,
+ "gpu_peak_mb": null,
+ "seconds": null,
+ "paid_tokens": null
+}

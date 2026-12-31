@@ -1,0 +1,1008 @@
+{
+  "version": 1,
+  "blend": "outputs/bedroom.blend",
+  "scene": "production/scenes/bedroom",
+  "match": "iou",
+  "camera": "SourceCamera",
+  "median_depth_m": 1.6333271475399243,
+  "pivot": [
+    7.285577730547897e-10,
+    1.6048271872882518,
+    0.1983718744427646
+  ],
+  "outdoor": false,
+  "removed": [],
+  "settings": {
+    "threads": 6,
+    "render_samples": 32,
+    "evaluated_triangles": 878831,
+    "ray_resolution": [
+      320,
+      213
+    ],
+    "render_resolution": [
+      480,
+      320
+    ],
+    "alpha_cutouts": {
+      "rule": "Alpha < 0.5 passes through for constant or directly UV-mapped Principled alpha. Other transparency graphs are treated as opaque.",
+      "supported_materials": [],
+      "unsupported_materials": []
+    }
+  },
+  "survival": 0.047619047619047616,
+  "outline": 0.06519341257985516,
+  "outline_large": 0.10593929544226463,
+  "depth_order": 0.9863,
+  "depth_order_pairs": {
+    "total": 20000,
+    "correct": 19726
+  },
+  "colour": 0.9893922805786133,
+  "holes": 0.058714788732394364,
+  "closed": 0.0,
+  "closed_failures": {
+    "footboard": [
+      "no matched mesh"
+    ],
+    "duvet_left": [
+      "no matched mesh"
+    ],
+    "duvet_right": [
+      "no matched mesh"
+    ],
+    "pillow_lace": [
+      "no matched mesh"
+    ],
+    "pillow_left": [
+      "no matched mesh"
+    ],
+    "pillow_right": [
+      "no matched mesh"
+    ],
+    "mattress": [
+      "no matched mesh"
+    ],
+    "bed_frame": [
+      "no matched mesh"
+    ],
+    "bedside_lamp": [
+      "no matched mesh"
+    ],
+    "doily": [
+      "no matched mesh"
+    ],
+    "bedside_table": [
+      "no matched mesh"
+    ],
+    "table_left": [
+      "no matched mesh"
+    ],
+    "chair": [
+      "no matched mesh"
+    ],
+    "jug": [
+      "no matched mesh"
+    ],
+    "jug_mat": [
+      "no matched mesh"
+    ],
+    "glass_dish": [
+      "no matched mesh"
+    ],
+    "runner": [
+      "no matched mesh"
+    ],
+    "dresser": [
+      "no matched mesh"
+    ],
+    "mirror": [
+      "no matched mesh"
+    ],
+    "painting": [
+      "no matched mesh"
+    ],
+    "curtain": [
+      "object_002: mesh is not watertight",
+      "object_002 / source_baked: image-driven emission",
+      "object_002__inferred_1: mesh is not watertight",
+      "object_002__inferred_1 / source_baked: image-driven emission"
+    ]
+  },
+  "architecture": {
+    "listed": 5,
+    "surviving": 1,
+    "survival": 0.2,
+    "mesh_groups": [
+      "ground_01",
+      "wall_01",
+      "wall_02",
+      "wall_03",
+      "ceiling_01",
+      "background"
+    ]
+  },
+  "objects": [
+    {
+      "id": "footboard",
+      "name": "wooden footboard at foot of bed",
+      "kind": "furniture",
+      "area": 0.019701604630715124,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 0.3619508147239685,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "duvet_left",
+      "name": "white duvet on near side",
+      "kind": "furniture",
+      "area": 0.14325359026963658,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 0.17157861590385437,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "duvet_right",
+      "name": "white duvet on far side",
+      "kind": "furniture",
+      "area": 0.08141669109026964,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 0.7749012112617493,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "pillow_lace",
+      "name": "small lace-trimmed cushion",
+      "kind": "furniture",
+      "area": 0.007101773153575615,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 0.48404619097709656,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "pillow_left",
+      "name": "white pillow on near side",
+      "kind": "furniture",
+      "area": 0.02986701348182884,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 0.21438512206077576,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "pillow_right",
+      "name": "white pillow on far side",
+      "kind": "furniture",
+      "area": 0.015257730070339976,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 0.5949156284332275,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "mattress",
+      "name": "bed mattress and fitted white sheet",
+      "kind": "furniture",
+      "area": 0.02371959261430246,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 0.23525217175483704,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "bed_frame",
+      "name": "wooden bed frame with double panel headboard",
+      "kind": "furniture",
+      "area": 0.07902623094958969,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 0.2593960464000702,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "bedside_lamp",
+      "name": "bedside lamp with fluted brown shade",
+      "kind": "prop",
+      "area": 0.001918779308323564,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 3.709656000137329,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "doily",
+      "name": "white doily on nightstand",
+      "kind": "flat",
+      "area": 0.00031781213364595547,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 17.93309783935547,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "bedside_table",
+      "name": "wooden bedside table",
+      "kind": "furniture",
+      "area": 0.00451348182883939,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 21.85540008544922,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "table_left",
+      "name": "edge of second bedside table",
+      "kind": "furniture",
+      "area": 0.0024912075029308325,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 0.7378623485565186,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "chair",
+      "name": "wooden chair in front of dresser",
+      "kind": "furniture",
+      "area": 0.010927425263774913,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 4.708498001098633,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "jug",
+      "name": "glazed brown jug with handle",
+      "kind": "prop",
+      "area": 0.0028740474794841735,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 2.379882574081421,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "jug_mat",
+      "name": "small mat under jug",
+      "kind": "flat",
+      "area": 0.00014379396248534584,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 2.627502918243408,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "glass_dish",
+      "name": "small lidded glass dish",
+      "kind": "prop",
+      "area": 0.0004561107854630715,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 0.48056942224502563,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "runner",
+      "name": "white cloth on dresser",
+      "kind": "flat",
+      "area": 0.0027476553341148884,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 1.9061559438705444,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "dresser",
+      "name": "wooden dresser with drawers",
+      "kind": "furniture",
+      "area": 0.03543101553341149,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 11.042681694030762,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "mirror",
+      "name": "rectangular wood-framed mirror",
+      "kind": "prop",
+      "area": 0.03777201787807737,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 0.6867313385009766,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "painting",
+      "name": "religious painting in gilt frame",
+      "kind": "flat",
+      "area": 0.10244541324736225,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 1.059385061264038,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "curtain",
+      "name": "patterned curtain and pelmet",
+      "kind": "furniture",
+      "area": 0.024996336459554513,
+      "matched_object": "object_002",
+      "survives": true,
+      "outline_iou": 0.8259668508287292,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 1.2274067401885986,
+      "closed": false,
+      "closed_failures": [
+        "object_002: mesh is not watertight",
+        "object_002 / source_baked: image-driven emission",
+        "object_002__inferred_1: mesh is not watertight",
+        "object_002__inferred_1 / source_baked: image-driven emission"
+      ]
+    },
+    {
+      "id": "window",
+      "name": "bright window with sheer drape",
+      "kind": "architecture",
+      "area": 0.03125457942555686,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 0.29979029297828674,
+      "closed": null,
+      "closed_failures": []
+    },
+    {
+      "id": "ceiling",
+      "name": "white bedroom ceiling",
+      "kind": "architecture",
+      "area": 0.03312206916764361,
+      "matched_object": "ceiling_01",
+      "survives": true,
+      "outline_iou": 0.869061876247505,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 0.12858538329601288,
+      "closed": null,
+      "closed_failures": []
+    },
+    {
+      "id": "wall_bed",
+      "name": "plastered wall behind bed",
+      "kind": "architecture",
+      "area": 0.23220618405627197,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 0.24054034054279327,
+      "closed": null,
+      "closed_failures": []
+    },
+    {
+      "id": "wall_window",
+      "name": "window wall behind dresser",
+      "kind": "architecture",
+      "area": 0.0699928560961313,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 0.4202691316604614,
+      "closed": null,
+      "closed_failures": []
+    },
+    {
+      "id": "floor",
+      "name": "floor beside chair",
+      "kind": "architecture",
+      "area": 0.0004039053341148886,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 1.1831622123718262,
+      "closed": null,
+      "closed_failures": []
+    }
+  ],
+  "views": [
+    {
+      "name": "yaw_+00",
+      "kind": "orbit",
+      "yaw_deg": 0,
+      "cam_to_world": [
+        [
+          0.9999855160713196,
+          -0.00537865748628974,
+          4.460574687392693e-10,
+          0.0
+        ],
+        [
+          -0.001000397838652134,
+          -0.18599119782447815,
+          0.9825509786605835,
+          0.0
+        ],
+        [
+          -0.005284804385155439,
+          -0.9825366735458374,
+          -0.18599388003349304,
+          0.5021607279777527
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.0021566901408450706
+    },
+    {
+      "name": "yaw_-15",
+      "kind": "orbit",
+      "yaw_deg": -15,
+      "cam_to_world": [
+        [
+          0.9656529138749672,
+          -0.053333448395175766,
+          0.25430290649233783,
+          -0.41535984014368454
+        ],
+        [
+          -0.25978160649484816,
+          -0.17826160244656758,
+          0.9490713658184087,
+          0.0546831605442506
+        ],
+        [
+          -0.005284804385155439,
+          -0.9825366735458374,
+          -0.18599388003349304,
+          0.5021607279777527
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.03453638497652582
+    },
+    {
+      "name": "yaw_+15",
+      "kind": "orbit",
+      "yaw_deg": 15,
+      "cam_to_world": [
+        [
+          0.9661707579016123,
+          0.04294268004163517,
+          -0.254302905630621,
+          0.4153598401933345
+        ],
+        [
+          0.25784898627701247,
+          -0.18104580043563767,
+          0.9490713660493051,
+          0.05468316016712116
+        ],
+        [
+          -0.005284804385155439,
+          -0.9825366735458374,
+          -0.18599388003349304,
+          0.5021607279777527
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.02442781690140845
+    },
+    {
+      "name": "yaw_-30",
+      "kind": "orbit",
+      "yaw_deg": -30,
+      "cam_to_world": [
+        [
+          0.8655126614149288,
+          -0.09765365293362133,
+          0.4912754897165888,
+          -0.8024135935465175
+        ],
+        [
+          -0.5008591279778235,
+          -0.15838377345315025,
+          0.8509141078102985,
+          0.2150060747769773
+        ],
+        [
+          -0.005284804385155439,
+          -0.9825366735458374,
+          -0.18599388003349304,
+          0.5021607279777527
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.06368838028169015
+    },
+    {
+      "name": "yaw_+30",
+      "kind": "orbit",
+      "yaw_deg": 30,
+      "cam_to_world": [
+        [
+          0.8665130592535809,
+          0.0883375448908568,
+          -0.4912754889439946,
+          0.802413593741734
+        ],
+        [
+          0.49912638809349597,
+          -0.16376243093943998,
+          0.8509141082563559,
+          0.21500607404841965
+        ],
+        [
+          -0.005284804385155439,
+          -0.9825366735458374,
+          -0.18599388003349304,
+          0.5021607279777527
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.04438086854460094
+    },
+    {
+      "name": "yaw_-45",
+      "kind": "orbit",
+      "yaw_deg": -45,
+      "cam_to_world": [
+        [
+          0.7063891514067641,
+          -0.1353189224049324,
+          0.6947684601877875,
+          -1.1347841865506665
+        ],
+        [
+          -0.7078039275979546,
+          -0.12771235204046189,
+          0.6947684595569671,
+          0.4700430010393635
+        ],
+        [
+          -0.005284804385155439,
+          -0.9825366735458374,
+          -0.18599388003349304,
+          0.5021607279777527
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.1565287558685446
+    },
+    {
+      "name": "yaw_+45",
+      "kind": "orbit",
+      "yaw_deg": 45,
+      "cam_to_world": [
+        [
+          0.7078039275979547,
+          0.12771235204046186,
+          -0.694768459556967,
+          1.134784186977446
+        ],
+        [
+          0.706389151406764,
+          -0.13531892240493243,
+          0.6947684601877876,
+          0.4700430000090272
+        ],
+        [
+          -0.005284804385155439,
+          -0.9825366735458374,
+          -0.18599388003349304,
+          0.5021607279777527
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.0687206572769953
+    },
+    {
+      "name": "walk_00",
+      "kind": "walk",
+      "yaw_deg": -30.0,
+      "cam_to_world": [
+        [
+          0.8655126614149288,
+          -0.09765365293362133,
+          0.4912754897165888,
+          0.0
+        ],
+        [
+          -0.5008591279778235,
+          -0.15838377345315025,
+          0.8509141078102985,
+          0.0
+        ],
+        [
+          -0.005284804385155439,
+          -0.9825366735458374,
+          -0.18599388003349304,
+          0.5021607279777527
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.2605633802816901
+    },
+    {
+      "name": "walk_01",
+      "kind": "walk",
+      "yaw_deg": -21.42857142857143,
+      "cam_to_world": [
+        [
+          0.9304947795640713,
+          -0.07295706579326341,
+          0.3589661814512847,
+          4.6835856839236475e-11
+        ],
+        [
+          -0.36626697687925575,
+          -0.17116927929794065,
+          0.9146309125768458,
+          0.10316746203995902
+        ],
+        [
+          -0.005284804385155439,
+          -0.9825366735458374,
+          -0.18599388003349304,
+          0.48263144453621776
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.08477112676056338
+    },
+    {
+      "name": "walk_02",
+      "kind": "walk",
+      "yaw_deg": -12.857142857142858,
+      "cam_to_world": [
+        [
+          0.9746911819340903,
+          -0.0466307383610061,
+          0.21863816186611765,
+          9.367171367847295e-11
+        ],
+        [
+          -0.2234930267551654,
+          -0.1801311462919347,
+          0.957916374138513,
+          0.20633492407991805
+        ],
+        [
+          -0.005284804385155439,
+          -0.9825366735458374,
+          -0.18599388003349304,
+          0.4631021610946828
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.020818661971830986
+    },
+    {
+      "name": "walk_03",
+      "kind": "walk",
+      "yaw_deg": -4.285714285714285,
+      "cam_to_world": [
+        [
+          0.9971145939283959,
+          -0.019262757288739506,
+          0.07342612703354834,
+          1.4050757051770944e-10
+        ],
+        [
+          -0.07572661172447422,
+          -0.1850691811355259,
+          0.9798035668110847,
+          0.3095023861198771
+        ],
+        [
+          -0.005284804385155439,
+          -0.9825366735458374,
+          -0.18599388003349304,
+          0.44357287765314785
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.009683098591549295
+    },
+    {
+      "name": "walk_04",
+      "kind": "walk",
+      "yaw_deg": 4.285714285714285,
+      "cam_to_world": [
+        [
+          0.997264113576608,
+          0.008535521950609287,
+          -0.07342612614392793,
+          1.873434273569459e-10
+        ],
+        [
+          0.0737314106776827,
+          -0.18587307629016542,
+          0.9798035668777525,
+          0.4126698481598361
+        ],
+        [
+          -0.005284804385155439,
+          -0.9825366735458374,
+          -0.18599388003349304,
+          0.4240435942116129
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.01295481220657277
+    },
+    {
+      "name": "walk_05",
+      "kind": "walk",
+      "yaw_deg": 12.857142857142854,
+      "cam_to_world": [
+        [
+          0.9751364008568598,
+          0.03614313173410691,
+          -0.21863816099636982,
+          2.3417928419618236e-10
+        ],
+        [
+          0.22154239520278868,
+          -0.18252487406649534,
+          0.9579163743370274,
+          0.5158373101997952
+        ],
+        [
+          -0.005284804385155439,
+          -0.9825366735458374,
+          -0.18599388003349304,
+          0.40451431077007793
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.018368544600938966
+    },
+    {
+      "name": "walk_06",
+      "kind": "walk",
+      "yaw_deg": 21.42857142857143,
+      "cam_to_world": [
+        [
+          0.9312257523063655,
+          0.06294336367939193,
+          -0.35896618062083835,
+          2.810151410354189e-10
+        ],
+        [
+          0.36440448870685244,
+          -0.1750993677694548,
+          0.914630912902772,
+          0.6190047722397543
+        ],
+        [
+          -0.005284804385155439,
+          -0.9825366735458374,
+          -0.18599388003349304,
+          0.384985027328543
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.03937793427230047
+    },
+    {
+      "name": "walk_07",
+      "kind": "walk",
+      "yaw_deg": 30.0,
+      "cam_to_world": [
+        [
+          0.8665130592535809,
+          0.0883375448908568,
+          -0.4912754889439946,
+          3.2785099787465534e-10
+        ],
+        [
+          0.49912638809349597,
+          -0.16376243093943998,
+          0.8509141082563559,
+          0.7221722342797133
+        ],
+        [
+          -0.005284804385155439,
+          -0.9825366735458374,
+          -0.18599388003349304,
+          0.3654557438870081
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.03974471830985916
+    }
+  ],
+  "elapsed_seconds": 11.97
+}

@@ -1,0 +1,849 @@
+{
+ "photo": "../../../inputs/classroom.jpg",
+ "width": 1280,
+ "height": 720,
+ "removed": [],
+ "objects": [
+  {
+   "id": "lamp_front_left",
+   "name": "hanging ceiling lamp, front left",
+   "kind": "prop",
+   "bbox": [
+    121,
+    15,
+    216,
+    126
+   ],
+   "mask": "masks/lamp_front_left.png",
+   "area": 0.0042632378472222225,
+   "asset": "ceiling_lamp"
+  },
+  {
+   "id": "lamp_front_right",
+   "name": "hanging ceiling lamp, front right",
+   "kind": "prop",
+   "bbox": [
+    694,
+    0,
+    790,
+    84
+   ],
+   "mask": "masks/lamp_front_right.png",
+   "area": 0.005131293402777778,
+   "asset": "ceiling_lamp"
+  },
+  {
+   "id": "lamp_back_left",
+   "name": "hanging ceiling lamp, back left",
+   "kind": "prop",
+   "bbox": [
+    364,
+    127,
+    427,
+    202
+   ],
+   "mask": "masks/lamp_back_left.png",
+   "area": 0.001998697916666667,
+   "asset": "ceiling_lamp"
+  },
+  {
+   "id": "lamp_back_right",
+   "name": "hanging ceiling lamp, back right",
+   "kind": "prop",
+   "bbox": [
+    765,
+    98,
+    828,
+    183
+   ],
+   "mask": "masks/lamp_back_right.png",
+   "area": 0.002269965277777778,
+   "asset": "ceiling_lamp"
+  },
+  {
+   "id": "desk_chair_r1",
+   "name": "tablet-arm desk-chair, right column 1",
+   "kind": "furniture",
+   "bbox": [
+    624,
+    587,
+    1201,
+    720
+   ],
+   "mask": "masks/desk_chair_r1.png",
+   "area": 0.05971028645833333,
+   "asset": "desk_chair"
+  },
+  {
+   "id": "desk_chair_r2",
+   "name": "tablet-arm desk-chair, right column 2",
+   "kind": "furniture",
+   "bbox": [
+    816,
+    492,
+    1116,
+    626
+   ],
+   "mask": "masks/desk_chair_r2.png",
+   "area": 0.029453125,
+   "asset": "desk_chair"
+  },
+  {
+   "id": "desk_chair_r3",
+   "name": "tablet-arm desk-chair, right column 3",
+   "kind": "furniture",
+   "bbox": [
+    847,
+    452,
+    1035,
+    497
+   ],
+   "mask": "masks/desk_chair_r3.png",
+   "area": 0.007622612847222222,
+   "asset": "desk_chair"
+  },
+  {
+   "id": "desk_chair_r4",
+   "name": "tablet-arm desk-chair, right column 4",
+   "kind": "furniture",
+   "bbox": [
+    900,
+    431,
+    1016,
+    454
+   ],
+   "mask": "masks/desk_chair_r4.png",
+   "area": 0.0026356336805555556,
+   "asset": "desk_chair"
+  },
+  {
+   "id": "desk_chair_r5",
+   "name": "tablet-arm desk-chair, right column 5",
+   "kind": "furniture",
+   "bbox": [
+    856,
+    417,
+    946,
+    493
+   ],
+   "mask": "masks/desk_chair_r5.png",
+   "area": 0.002612847222222222,
+   "asset": "desk_chair"
+  },
+  {
+   "id": "desk_chair_left_front",
+   "name": "tablet-arm desk-chair, left edge front (tablet and legs)",
+   "kind": "furniture",
+   "bbox": [
+    0,
+    542,
+    275,
+    720
+   ],
+   "mask": "masks/desk_chair_left_front.png",
+   "area": 0.03039279513888889,
+   "asset": "desk_chair"
+  },
+  {
+   "id": "desk_chair_m1",
+   "name": "tablet-arm desk-chair, middle column 1",
+   "kind": "furniture",
+   "bbox": [
+    162,
+    474,
+    524,
+    720
+   ],
+   "mask": "masks/desk_chair_m1.png",
+   "area": 0.04495334201388889,
+   "asset": "desk_chair"
+  },
+  {
+   "id": "desk_chair_m2",
+   "name": "tablet-arm desk-chair, middle column 2",
+   "kind": "furniture",
+   "bbox": [
+    429,
+    443,
+    633,
+    720
+   ],
+   "mask": "masks/desk_chair_m2.png",
+   "area": 0.022674696180555554,
+   "asset": "desk_chair"
+  },
+  {
+   "id": "desk_chair_m3",
+   "name": "tablet-arm desk-chair, middle column 3",
+   "kind": "furniture",
+   "bbox": [
+    512,
+    425,
+    690,
+    679
+   ],
+   "mask": "masks/desk_chair_m3.png",
+   "area": 0.010125868055555556,
+   "asset": "desk_chair"
+  },
+  {
+   "id": "desk_chair_m4",
+   "name": "tablet-arm desk-chair, middle column 4",
+   "kind": "furniture",
+   "bbox": [
+    585,
+    415,
+    713,
+    641
+   ],
+   "mask": "masks/desk_chair_m4.png",
+   "area": 0.0054177517361111115,
+   "asset": "desk_chair"
+  },
+  {
+   "id": "desk_chair_l_edge",
+   "name": "tablet-arm desk-chair, arm only, at the left frame edge",
+   "kind": "furniture",
+   "bbox": [
+    0,
+    477,
+    52,
+    500
+   ],
+   "mask": "masks/desk_chair_l_edge.png",
+   "area": 0.0010026041666666666,
+   "asset": "desk_chair"
+  },
+  {
+   "id": "desk_chair_l1",
+   "name": "tablet-arm desk-chair, left row 1",
+   "kind": "furniture",
+   "bbox": [
+    0,
+    437,
+    252,
+    556
+   ],
+   "mask": "masks/desk_chair_l1.png",
+   "area": 0.011831597222222223,
+   "asset": "desk_chair"
+  },
+  {
+   "id": "desk_chair_l2",
+   "name": "tablet-arm desk-chair, left row 2",
+   "kind": "furniture",
+   "bbox": [
+    214,
+    410,
+    429,
+    497
+   ],
+   "mask": "masks/desk_chair_l2.png",
+   "area": 0.006434461805555555,
+   "asset": "desk_chair"
+  },
+  {
+   "id": "desk_chair_l3",
+   "name": "tablet-arm desk-chair, left row 3",
+   "kind": "furniture",
+   "bbox": [
+    159,
+    420,
+    215,
+    453
+   ],
+   "mask": "masks/desk_chair_l3.png",
+   "area": 0.0018424479166666667,
+   "asset": "desk_chair"
+  },
+  {
+   "id": "desk_chair_l5",
+   "name": "tablet-arm desk-chair, far left",
+   "kind": "furniture",
+   "bbox": [
+    0,
+    418,
+    151,
+    453
+   ],
+   "mask": "masks/desk_chair_l5.png",
+   "area": 0.0014594184027777778,
+   "asset": "desk_chair"
+  },
+  {
+   "id": "desk_chair_l4",
+   "name": "tablet-arm desk-chair, left row 4",
+   "kind": "furniture",
+   "bbox": [
+    96,
+    409,
+    264,
+    475
+   ],
+   "mask": "masks/desk_chair_l4.png",
+   "area": 0.003208550347222222,
+   "asset": "desk_chair"
+  },
+  {
+   "id": "chair_back_corner",
+   "name": "brown wooden chair at the back left",
+   "kind": "furniture",
+   "bbox": [
+    342,
+    391,
+    429,
+    484
+   ],
+   "mask": "masks/chair_back_corner.png",
+   "area": 0.0019520399305555556,
+   "asset": "chair_back_corner"
+  },
+  {
+   "id": "books_desk",
+   "name": "books on the teacher's desk",
+   "kind": "prop",
+   "bbox": [
+    741,
+    406,
+    805,
+    419
+   ],
+   "mask": "masks/books_desk.png",
+   "area": 0.0007790798611111111,
+   "asset": "books_desk"
+  },
+  {
+   "id": "boxes_desk",
+   "name": "small white boxes on the teacher's desk",
+   "kind": "prop",
+   "bbox": [
+    810,
+    400,
+    834,
+    421
+   ],
+   "mask": "masks/boxes_desk.png",
+   "area": 0.0004296875,
+   "asset": "boxes_desk"
+  },
+  {
+   "id": "teacher_desk",
+   "name": "wooden teacher's desk",
+   "kind": "furniture",
+   "bbox": [
+    727,
+    416,
+    980,
+    561
+   ],
+   "mask": "masks/teacher_desk.png",
+   "area": 0.014959852430555556,
+   "asset": "teacher_desk"
+  },
+  {
+   "id": "teacher_chair",
+   "name": "teacher's chair behind the desk",
+   "kind": "furniture",
+   "bbox": [
+    889,
+    397,
+    956,
+    418
+   ],
+   "mask": "masks/teacher_chair.png",
+   "area": 0.001408420138888889,
+   "asset": "teacher_chair"
+  },
+  {
+   "id": "coat_bag",
+   "name": "brown leather satchel on the coat stand",
+   "kind": "prop",
+   "bbox": [
+    481,
+    329,
+    521,
+    360
+   ],
+   "mask": "masks/coat_bag.png",
+   "area": 0.0011306423611111111,
+   "asset": "coat_bag"
+  },
+  {
+   "id": "coat",
+   "name": "brown coat on the coat stand",
+   "kind": "prop",
+   "bbox": [
+    461,
+    293,
+    490,
+    400
+   ],
+   "mask": "masks/coat.png",
+   "area": 0.001967230902777778,
+   "asset": "coat"
+  },
+  {
+   "id": "coat_stand",
+   "name": "dark wooden coat stand",
+   "kind": "furniture",
+   "bbox": [
+    487,
+    288,
+    499,
+    445
+   ],
+   "mask": "masks/coat_stand.png",
+   "area": 0.0012000868055555556,
+   "asset": "coat_stand"
+  },
+  {
+   "id": "clock",
+   "name": "round wall clock",
+   "kind": "prop",
+   "bbox": [
+    669,
+    165,
+    714,
+    210
+   ],
+   "mask": "masks/clock.png",
+   "area": 0.0017371961805555556,
+   "asset": "clock"
+  },
+  {
+   "id": "number_board_1",
+   "name": "number board 1-5",
+   "kind": "flat",
+   "bbox": [
+    604,
+    180,
+    657,
+    205
+   ],
+   "mask": "masks/number_board_1.png",
+   "area": 0.0013118489583333333,
+   "asset": "number_board_1"
+  },
+  {
+   "id": "number_board_2",
+   "name": "number board 6-10",
+   "kind": "flat",
+   "bbox": [
+    728,
+    175,
+    790,
+    198
+   ],
+   "mask": "masks/number_board_2.png",
+   "area": 0.0014073350694444443,
+   "asset": "number_board_2"
+  },
+  {
+   "id": "alphabet_short",
+   "name": "alphabet strip Aa Bb",
+   "kind": "flat",
+   "bbox": [
+    431,
+    219,
+    481,
+    245
+   ],
+   "mask": "masks/alphabet_short.png",
+   "area": 0.0013444010416666667,
+   "asset": "alphabet_strip"
+  },
+  {
+   "id": "alphabet_long",
+   "name": "alphabet strip Cc to Zz",
+   "kind": "flat",
+   "bbox": [
+    484,
+    200,
+    976,
+    245
+   ],
+   "mask": "masks/alphabet_long.png",
+   "area": 0.013602430555555555,
+   "asset": "alphabet_strip"
+  },
+  {
+   "id": "screen_roll",
+   "name": "rolled-up projector screen above the blackboard",
+   "kind": "prop",
+   "bbox": [
+    517,
+    240,
+    850,
+    263
+   ],
+   "mask": "masks/screen_roll.png",
+   "area": 0.004686414930555555,
+   "asset": "screen_roll"
+  },
+  {
+   "id": "blackboard",
+   "name": "framed blackboard with chalk writing",
+   "kind": "flat",
+   "bbox": [
+    540,
+    262,
+    833,
+    420
+   ],
+   "mask": "masks/blackboard.png",
+   "area": 0.047626953125,
+   "asset": "blackboard"
+  },
+  {
+   "id": "cork_board_right",
+   "name": "cork board with papers, right",
+   "kind": "flat",
+   "bbox": [
+    858,
+    240,
+    1034,
+    356
+   ],
+   "mask": "masks/cork_board_right.png",
+   "area": 0.02183810763888889,
+   "asset": "cork_board_right"
+  },
+  {
+   "id": "cork_board_left",
+   "name": "cork board with papers, left wall",
+   "kind": "flat",
+   "bbox": [
+    0,
+    195,
+    88,
+    352
+   ],
+   "mask": "masks/cork_board_left.png",
+   "area": 0.014150390625,
+   "asset": "cork_board_left"
+  },
+  {
+   "id": "map",
+   "name": "wall map of Europe",
+   "kind": "flat",
+   "bbox": [
+    326,
+    232,
+    433,
+    354
+   ],
+   "mask": "masks/map.png",
+   "area": 0.013914930555555555,
+   "asset": "map"
+  },
+  {
+   "id": "light_switch",
+   "name": "light switch beside the door",
+   "kind": "prop",
+   "bbox": [
+    113,
+    328,
+    135,
+    346
+   ],
+   "mask": "masks/light_switch.png",
+   "area": 0.00040581597222222223,
+   "asset": "light_switch"
+  },
+  {
+   "id": "door",
+   "name": "open door with frame and transom",
+   "kind": "architecture",
+   "bbox": [
+    150,
+    155,
+    263,
+    522
+   ],
+   "mask": "masks/door.png",
+   "area": 0.03088107638888889,
+   "asset": "door"
+  },
+  {
+   "id": "vent_front",
+   "name": "round ceiling vent",
+   "kind": "prop",
+   "bbox": [
+    474,
+    9,
+    573,
+    44
+   ],
+   "mask": "masks/vent_front.png",
+   "area": 0.002939453125,
+   "asset": "ceiling_vent"
+  },
+  {
+   "id": "vent_right",
+   "name": "ceiling vent, right",
+   "kind": "prop",
+   "bbox": [
+    879,
+    93,
+    940,
+    108
+   ],
+   "mask": "masks/vent_right.png",
+   "area": 0.0007845052083333333,
+   "asset": "ceiling_vent"
+  },
+  {
+   "id": "vent_back",
+   "name": "ceiling vent, back left",
+   "kind": "prop",
+   "bbox": [
+    355,
+    130,
+    394,
+    143
+   ],
+   "mask": "masks/vent_back.png",
+   "area": 0.00044379340277777776,
+   "asset": "ceiling_vent"
+  },
+  {
+   "id": "pipes_left",
+   "name": "ceiling pipes over the left wall",
+   "kind": "prop",
+   "bbox": [
+    0,
+    29,
+    295,
+    149
+   ],
+   "mask": "masks/pipes_left.png",
+   "area": 0.005672743055555556,
+   "asset": "pipes_left"
+  },
+  {
+   "id": "pipes_back",
+   "name": "ceiling pipes at the back left corner",
+   "kind": "prop",
+   "bbox": [
+    322,
+    134,
+    428,
+    178
+   ],
+   "mask": "masks/pipes_back.png",
+   "area": 0.0013140190972222223,
+   "asset": "pipes_back"
+  },
+  {
+   "id": "pipes_right",
+   "name": "ceiling pipes by the windows",
+   "kind": "prop",
+   "bbox": [
+    958,
+    0,
+    1028,
+    135
+   ],
+   "mask": "masks/pipes_right.png",
+   "area": 0.006023220486111111,
+   "asset": "pipes_right"
+  },
+  {
+   "id": "radiator_pipe",
+   "name": "radiator supply pipe at bottom right",
+   "kind": "prop",
+   "bbox": [
+    1204,
+    678,
+    1225,
+    720
+   ],
+   "mask": "masks/radiator_pipe.png",
+   "area": 0.0009353298611111111,
+   "asset": "radiator_pipe"
+  },
+  {
+   "id": "radiator_far",
+   "name": "cast iron radiator, far",
+   "kind": "furniture",
+   "bbox": [
+    1041,
+    434,
+    1109,
+    555
+   ],
+   "mask": "masks/radiator_far.png",
+   "area": 0.005822482638888889,
+   "asset": "radiator"
+  },
+  {
+   "id": "radiator_near",
+   "name": "cast iron radiator, near",
+   "kind": "furniture",
+   "bbox": [
+    1108,
+    464,
+    1241,
+    716
+   ],
+   "mask": "masks/radiator_near.png",
+   "area": 0.02917209201388889,
+   "asset": "radiator"
+  },
+  {
+   "id": "blind_1",
+   "name": "venetian blind, far window",
+   "kind": "prop",
+   "bbox": [
+    1048,
+    104,
+    1091,
+    293
+   ],
+   "mask": "masks/blind_1.png",
+   "area": 0.007607421875,
+   "asset": "venetian_blind"
+  },
+  {
+   "id": "blind_2",
+   "name": "venetian blind, middle window",
+   "kind": "prop",
+   "bbox": [
+    1098,
+    0,
+    1185,
+    319
+   ],
+   "mask": "masks/blind_2.png",
+   "area": 0.022800564236111112,
+   "asset": "venetian_blind"
+  },
+  {
+   "id": "blind_3",
+   "name": "venetian blind, near window",
+   "kind": "prop",
+   "bbox": [
+    1208,
+    0,
+    1280,
+    251
+   ],
+   "mask": "masks/blind_3.png",
+   "area": 0.017503255208333332,
+   "asset": "venetian_blind"
+  },
+  {
+   "id": "window_1",
+   "name": "tall window, far",
+   "kind": "architecture",
+   "bbox": [
+    1046,
+    101,
+    1092,
+    399
+   ],
+   "mask": "masks/window_1.png",
+   "area": 0.00607421875,
+   "asset": "window"
+  },
+  {
+   "id": "window_2",
+   "name": "tall window, middle",
+   "kind": "architecture",
+   "bbox": [
+    1097,
+    0,
+    1186,
+    410
+   ],
+   "mask": "masks/window_2.png",
+   "area": 0.013756510416666666,
+   "asset": "window"
+  },
+  {
+   "id": "window_3",
+   "name": "tall window, near",
+   "kind": "architecture",
+   "bbox": [
+    1204,
+    0,
+    1280,
+    430
+   ],
+   "mask": "masks/window_3.png",
+   "area": 0.016861979166666666,
+   "asset": "window"
+  },
+  {
+   "id": "ceiling",
+   "name": "plaster ceiling with beam and cornice",
+   "kind": "architecture",
+   "bbox": [
+    0,
+    0,
+    1132,
+    178
+   ],
+   "mask": "masks/ceiling.png",
+   "area": 0.1420779079861111,
+   "asset": "ceiling"
+  },
+  {
+   "id": "wall_right",
+   "name": "window wall with panelling and pilasters",
+   "kind": "architecture",
+   "bbox": [
+    1041,
+    0,
+    1280,
+    720
+   ],
+   "mask": "masks/wall_right.png",
+   "area": 0.03979600694444444,
+   "asset": "wall_right"
+  },
+  {
+   "id": "wall_left",
+   "name": "left wall with panelling",
+   "kind": "architecture",
+   "bbox": [
+    0,
+    63,
+    327,
+    548
+   ],
+   "mask": "masks/wall_left.png",
+   "area": 0.067724609375,
+   "asset": "wall_left"
+  },
+  {
+   "id": "wall_back",
+   "name": "back wall with pilaster and panelling",
+   "kind": "architecture",
+   "bbox": [
+    327,
+    136,
+    1043,
+    498
+   ],
+   "mask": "masks/wall_back.png",
+   "area": 0.10080946180555556,
+   "asset": "wall_back"
+  },
+  {
+   "id": "floor",
+   "name": "wooden plank floor",
+   "kind": "architecture",
+   "bbox": [
+    0,
+    480,
+    1164,
+    720
+   ],
+   "mask": "masks/floor.png",
+   "area": 0.07991319444444445,
+   "asset": "floor"
+  }
+ ],
+ "photo_crops_allowed": true
+}

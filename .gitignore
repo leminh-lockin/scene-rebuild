@@ -1,0 +1,51 @@
+.venv*/
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+.env.*
+*.pem
+*.key
+models/
+checkpoints/
+.cache/
+.night/
+results/
+runs/
+logs/
+outputs/
+.venv-comfy/
+inputs/*
+!inputs/.gitkeep
+# Photos with a clear licence (inputs/SOURCES.txt). inputs/concept/ stays private
+!inputs/SOURCES.txt
+!inputs/livingroom.jpg
+!inputs/bedroom.jpg
+!inputs/oldtown.jpg
+!inputs/barbershop.jpg
+!inputs/classroom.jpg
+*.blend1
+third_party/
+benchmarks/
+.night/
+showcase/*/_tmp*
+showcase/**/*.blend
+showcase/*/views/
+showcase/*/before_after*.png
+showcase/*/_walk*
+showcase/*/_records*
+
+# Local vote page and its answer key (rebuild: production.make_pairs, production.vote)
+/vote.html
+/key.json
+
+# Exam: forms, marks and pictures are kept; big arrays, scenes and logs can be rebuilt
+data/**/*.blend
+data/**/*.npz
+data/**/*.npy
+data/**/*.log
+
+# Over the 100 MB limit of GitHub: shared as a separate download
+/demo/*.blend
+/dist/
+/out/

@@ -1,0 +1,2160 @@
+{
+  "version": 1,
+  "blend": "outputs/production/barbershop_v62.blend",
+  "scene": "production/scenes/barbershop",
+  "match": "ids",
+  "camera": "InputCamera",
+  "median_depth_m": 3.857602596282959,
+  "pivot": [
+    1.1237555007557205,
+    3.6845401761682695,
+    1.4507742552570058
+  ],
+  "outdoor": false,
+  "removed": [],
+  "photo_crops_allowed": true,
+  "settings": {
+    "threads": 6,
+    "render_samples": 32,
+    "evaluated_triangles": 404432,
+    "ray_resolution": [
+      320,
+      134
+    ],
+    "render_resolution": [
+      480,
+      201
+    ],
+    "alpha_cutouts": {
+      "rule": "Alpha < 0.5 passes through for constant or directly UV-mapped Principled alpha. Other transparency graphs are treated as opaque.",
+      "supported_materials": [
+        "Thin cabinet glass"
+      ],
+      "unsupported_materials": [
+        "Cabinet pane"
+      ]
+    },
+    "images_outside_library": [
+      "caricatures Picture print",
+      "certificate_left Picture print",
+      "frame_article Picture print",
+      "frame_blue_1948 Picture print",
+      "frame_building Picture print",
+      "frame_edge Picture print",
+      "frame_label_blue Picture print",
+      "frame_moonlight_high Picture print",
+      "frame_moonlight_left Picture print",
+      "frame_moonlight_low Picture print",
+      "frame_news_low Picture print",
+      "frame_news_top Picture print",
+      "frame_newspaper Picture print",
+      "frame_note Picture print",
+      "frame_small_high Picture print",
+      "frame_small_left Picture print",
+      "frame_tall_mid Picture print",
+      "frame_tiny Picture print",
+      "frames_back_left Frame 0 print",
+      "frames_back_left Frame 1 print",
+      "frames_back_left Frame 2 print",
+      "frames_back_left Frame 3 print",
+      "frames_back_left Frame 4 print",
+      "frames_by_lamp Frame 0 print",
+      "frames_by_lamp Frame 1 print",
+      "frames_far_cluster Frame 0 print",
+      "frames_far_cluster Frame 1 print",
+      "frames_far_cluster Frame 2 print",
+      "frames_far_cluster Frame 3 print",
+      "frames_far_cluster Frame 4 print",
+      "frames_over_window Frame 0 print",
+      "frames_over_window Frame 1 print",
+      "frames_over_window Frame 2 print",
+      "frames_over_window Frame 3 print",
+      "frames_over_window Frame 4 print",
+      "painting_landscape Picture print",
+      "photo_bus Picture print",
+      "photo_low_1 Picture print",
+      "photo_low_2 Picture print",
+      "photo_ship Picture print",
+      "photo_shop_1 Picture print",
+      "photo_shop_2 Picture print",
+      "picture_behind_pole Picture print",
+      "picture_board Picture print",
+      "plaque_brown Picture print",
+      "portrait_large Picture print",
+      "portrait_mid Picture print",
+      "portrait_small Picture print",
+      "portrait_writer Picture print",
+      "poster_red_tall Picture print",
+      "poster_shave Picture print",
+      "poster_tan Picture print",
+      "poster_teal Picture print",
+      "sign_cream Picture print",
+      "sign_witloff Picture print"
+    ]
+  },
+  "survival": 0.9629629629629629,
+  "outline": 0.7261205244612485,
+  "outline_large": 0.7953635923334006,
+  "depth_order": 0.97975,
+  "depth_order_pairs": {
+    "total": 20000,
+    "correct": 19595
+  },
+  "colour": 6.719347953796387,
+  "holes": 0.0,
+  "closed": 1.0,
+  "closed_failures": {},
+  "architecture": {
+    "listed": 9,
+    "surviving": 7,
+    "survival": 0.7777777777777778,
+    "mesh_groups": [
+      "floor",
+      "wall_right",
+      "wall_back",
+      "wall_tiled_left",
+      "pillar_left",
+      "ceiling",
+      "ceiling_pipe",
+      "window",
+      "door"
+    ]
+  },
+  "objects": [
+    {
+      "id": "tube_lamp",
+      "name": "brass and glass tube lamp on the ceiling",
+      "kind": "prop",
+      "area": 0.025240496735074627,
+      "matched_object": "tube_lamp",
+      "survives": true,
+      "outline_iou": 0.8305355715427658,
+      "unoccluded_iou": 0.8305355715427658,
+      "colour_delta_e76": 14.313319206237793,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "lamp_hanging_front",
+      "name": "hanging stained-glass lamp, front",
+      "kind": "prop",
+      "area": 0.006611473880597015,
+      "matched_object": "lamp_hanging_front",
+      "survives": true,
+      "outline_iou": 0.7579250720461095,
+      "unoccluded_iou": 0.7579250720461095,
+      "colour_delta_e76": 10.527544021606445,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "lamp_hanging_back",
+      "name": "hanging stained-glass lamp, back",
+      "kind": "prop",
+      "area": 0.0014954524253731343,
+      "matched_object": "lamp_hanging_back",
+      "survives": true,
+      "outline_iou": 0.782051282051282,
+      "unoccluded_iou": 0.782051282051282,
+      "colour_delta_e76": 10.336739540100098,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "fan_ceiling",
+      "name": "black caged ceiling fan",
+      "kind": "prop",
+      "area": 0.0036089085820895524,
+      "matched_object": "fan_ceiling",
+      "survives": true,
+      "outline_iou": 0.5314285714285715,
+      "unoccluded_iou": 0.5166666666666667,
+      "colour_delta_e76": 3.483062744140625,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "spotlight",
+      "name": "small ceiling spotlight",
+      "kind": "prop",
+      "area": 0.0005232625932835821,
+      "matched_object": "spotlight",
+      "survives": true,
+      "outline_iou": 0.625,
+      "unoccluded_iou": 0.5555555555555556,
+      "colour_delta_e76": 6.043919086456299,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "barber_pole",
+      "name": "striped barber pole on the right wall",
+      "kind": "prop",
+      "area": 0.0042648087686567165,
+      "matched_object": "barber_pole",
+      "survives": true,
+      "outline_iou": 0.7931034482758621,
+      "unoccluded_iou": 0.7931034482758621,
+      "colour_delta_e76": 4.8346333503723145,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "barber_pole_small",
+      "name": "small barber pole on the back wall",
+      "kind": "prop",
+      "area": 0.0008439249067164179,
+      "matched_object": "barber_pole_small",
+      "survives": true,
+      "outline_iou": 0.7777777777777778,
+      "unoccluded_iou": 0.7777777777777778,
+      "colour_delta_e76": 6.802453994750977,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "lamp_wall_right",
+      "name": "frosted globe wall lamp on the right",
+      "kind": "prop",
+      "area": 0.005961403917910448,
+      "matched_object": "lamp_wall_right",
+      "survives": true,
+      "outline_iou": 0.7560137457044673,
+      "unoccluded_iou": 0.7560137457044673,
+      "colour_delta_e76": 3.801109790802002,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "lamp_wall_mid",
+      "name": "globe wall lamp beside the picture board",
+      "kind": "prop",
+      "area": 0.0011937383395522387,
+      "matched_object": "lamp_wall_mid",
+      "survives": true,
+      "outline_iou": 0.5245901639344263,
+      "unoccluded_iou": 0.5245901639344263,
+      "colour_delta_e76": 5.805948734283447,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "newspapers",
+      "name": "open newspaper and magazines on the counter",
+      "kind": "prop",
+      "area": 0.017500874533582088,
+      "matched_object": "newspapers",
+      "survives": true,
+      "outline_iou": 0.6986301369863014,
+      "unoccluded_iou": 0.8518971848225214,
+      "colour_delta_e76": 7.885605812072754,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "cash_register",
+      "name": "ornate antique cash register",
+      "kind": "prop",
+      "area": 0.04312033582089552,
+      "matched_object": "cash_register",
+      "survives": true,
+      "outline_iou": 0.822550831792976,
+      "unoccluded_iou": 0.8094588449295134,
+      "colour_delta_e76": 3.655834197998047,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "display_counter",
+      "name": "glass-topped wooden display counter",
+      "kind": "furniture",
+      "area": 0.03767636427238806,
+      "matched_object": "display_counter",
+      "survives": true,
+      "outline_iou": 0.8937749857224443,
+      "unoccluded_iou": 0.555935682517961,
+      "colour_delta_e76": 6.365243911743164,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "bottles_shelf_right",
+      "name": "bottles and jars on the small shelves",
+      "kind": "prop",
+      "area": 0.003767782182835821,
+      "matched_object": "bottles_shelf_right",
+      "survives": true,
+      "outline_iou": 0.8097826086956522,
+      "unoccluded_iou": 0.8097826086956522,
+      "colour_delta_e76": 7.272714614868164,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "shelf_right",
+      "name": "small wooden wall shelves beside the cabinet",
+      "kind": "furniture",
+      "area": 0.002447236473880597,
+      "matched_object": "shelf_right",
+      "survives": true,
+      "outline_iou": 0.6023391812865497,
+      "unoccluded_iou": 0.34915254237288135,
+      "colour_delta_e76": 9.327592849731445,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "bottles_cabinet_right",
+      "name": "bottles and tins in the right cabinet",
+      "kind": "prop",
+      "area": 0.005086870335820896,
+      "matched_object": "bottles_cabinet_right",
+      "survives": false,
+      "outline_iou": 0.1801470588235294,
+      "unoccluded_iou": 0.2088888888888889,
+      "colour_delta_e76": 5.829071998596191,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "cabinet_right",
+      "name": "tall wooden cabinet with arched top",
+      "kind": "furniture",
+      "area": 0.026281191697761195,
+      "matched_object": "cabinet_right",
+      "survives": true,
+      "outline_iou": 0.7435691318327974,
+      "unoccluded_iou": 0.43228039809606233,
+      "colour_delta_e76": 4.362736225128174,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "chair_brown",
+      "name": "brown upholstered armchair with wooden arms",
+      "kind": "furniture",
+      "area": 0.015380130597014926,
+      "matched_object": "chair_brown",
+      "survives": true,
+      "outline_iou": 0.7583798882681564,
+      "unoccluded_iou": 0.608604407135362,
+      "colour_delta_e76": 5.426697731018066,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "towel_right_1",
+      "name": "hand towel on the right wall, left",
+      "kind": "prop",
+      "area": 0.0011660447761194029,
+      "matched_object": "towel_right_1",
+      "survives": true,
+      "outline_iou": 0.5507246376811594,
+      "unoccluded_iou": 0.5428571428571428,
+      "colour_delta_e76": 4.583688259124756,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "towel_right_2",
+      "name": "hand towel on the right wall, right",
+      "kind": "prop",
+      "area": 0.0018044542910447762,
+      "matched_object": "towel_right_2",
+      "survives": true,
+      "outline_iou": 0.7142857142857143,
+      "unoccluded_iou": 0.6831683168316832,
+      "colour_delta_e76": 7.178643226623535,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "cart_items",
+      "name": "bottle and green box on the trolley",
+      "kind": "prop",
+      "area": 0.0022271455223880597,
+      "matched_object": "cart_items",
+      "survives": true,
+      "outline_iou": 0.6601941747572816,
+      "unoccluded_iou": 0.6756756756756757,
+      "colour_delta_e76": 6.3529157638549805,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "trolley",
+      "name": "metal barber trolley with trays",
+      "kind": "furniture",
+      "area": 0.0192411963619403,
+      "matched_object": "trolley",
+      "survives": true,
+      "outline_iou": 0.748753738783649,
+      "unoccluded_iou": 0.5998542274052479,
+      "colour_delta_e76": 5.490610122680664,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "broom",
+      "name": "long-handled broom leaning on the wall",
+      "kind": "prop",
+      "area": 0.0009634444962686567,
+      "matched_object": "broom",
+      "survives": true,
+      "outline_iou": 0.6744186046511628,
+      "unoccluded_iou": 0.39473684210526316,
+      "colour_delta_e76": 12.142318725585938,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "statue",
+      "name": "golden cartoon figurine on the chest",
+      "kind": "prop",
+      "area": 0.0014269472947761193,
+      "matched_object": "statue",
+      "survives": true,
+      "outline_iou": 0.6666666666666666,
+      "unoccluded_iou": 0.6619718309859155,
+      "colour_delta_e76": 6.796719551086426,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "cup_chest",
+      "name": "white cup on the chest",
+      "kind": "prop",
+      "area": 0.000189482276119403,
+      "matched_object": "cup_chest",
+      "survives": true,
+      "outline_iou": 0.5714285714285714,
+      "unoccluded_iou": 0.5714285714285714,
+      "colour_delta_e76": 16.065031051635742,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "chest_drawers",
+      "name": "wooden chest with many small drawers",
+      "kind": "furniture",
+      "area": 0.009870569029850746,
+      "matched_object": "chest_drawers",
+      "survives": true,
+      "outline_iou": 0.8860465116279069,
+      "unoccluded_iou": 0.8449781659388647,
+      "colour_delta_e76": 8.104819297790527,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "towel_rail",
+      "name": "white towel rail stand",
+      "kind": "furniture",
+      "area": 0.0008599580223880597,
+      "matched_object": "towel_rail",
+      "survives": true,
+      "outline_iou": 0.3142857142857143,
+      "unoccluded_iou": 0.3333333333333333,
+      "colour_delta_e76": 12.86135196685791,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "radiator",
+      "name": "cast iron radiator",
+      "kind": "furniture",
+      "area": 0.003149778451492537,
+      "matched_object": "radiator",
+      "survives": true,
+      "outline_iou": 0.5783132530120482,
+      "unoccluded_iou": 0.5323383084577115,
+      "colour_delta_e76": 15.280206680297852,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "shelf_books",
+      "name": "wall shelf with books and papers",
+      "kind": "prop",
+      "area": 0.002474930037313433,
+      "matched_object": "shelf_books",
+      "survives": true,
+      "outline_iou": 0.768,
+      "unoccluded_iou": 0.768,
+      "colour_delta_e76": 6.370344161987305,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "frames_far_cluster",
+      "name": "cluster of small frames near the door",
+      "kind": "flat",
+      "area": 0.0023510377798507463,
+      "matched_object": "frames_far_cluster",
+      "survives": true,
+      "outline_iou": 0.7592592592592593,
+      "unoccluded_iou": 0.7192982456140351,
+      "colour_delta_e76": 6.16524600982666,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "poster_red_tall",
+      "name": "tall red poster",
+      "kind": "flat",
+      "area": 0.0009284631529850746,
+      "matched_object": "poster_red_tall",
+      "survives": true,
+      "outline_iou": 0.9777777777777777,
+      "unoccluded_iou": 0.9777777777777777,
+      "colour_delta_e76": 4.372450351715088,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "sign_cream",
+      "name": "cream enamel sign",
+      "kind": "flat",
+      "area": 0.0008380946828358209,
+      "matched_object": "sign_cream",
+      "survives": true,
+      "outline_iou": 0.8857142857142857,
+      "unoccluded_iou": 0.8717948717948718,
+      "colour_delta_e76": 5.091259002685547,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "frame_news_top",
+      "name": "framed news sheet, high",
+      "kind": "flat",
+      "area": 0.0012374650186567165,
+      "matched_object": "frame_news_top",
+      "survives": true,
+      "outline_iou": 0.7692307692307693,
+      "unoccluded_iou": 0.7323943661971831,
+      "colour_delta_e76": 3.6965434551239014,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "frame_tiny",
+      "name": "tiny framed card",
+      "kind": "flat",
+      "area": 0.00026964785447761196,
+      "matched_object": "frame_tiny",
+      "survives": true,
+      "outline_iou": 0.6111111111111112,
+      "unoccluded_iou": 0.6111111111111112,
+      "colour_delta_e76": 3.794039487838745,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "frame_building",
+      "name": "framed photo of a building",
+      "kind": "flat",
+      "area": 0.0012068563432835822,
+      "matched_object": "frame_building",
+      "survives": true,
+      "outline_iou": 0.8095238095238095,
+      "unoccluded_iou": 0.8095238095238095,
+      "colour_delta_e76": 3.8813188076019287,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "poster_tan",
+      "name": "tall tan certificate",
+      "kind": "flat",
+      "area": 0.001919601212686567,
+      "matched_object": "poster_tan",
+      "survives": true,
+      "outline_iou": 0.9340659340659341,
+      "unoccluded_iou": 0.9340659340659341,
+      "colour_delta_e76": 3.0458860397338867,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "portrait_small",
+      "name": "small black and white portrait",
+      "kind": "flat",
+      "area": 0.0010042560634328358,
+      "matched_object": "portrait_small",
+      "survives": true,
+      "outline_iou": 0.9302325581395349,
+      "unoccluded_iou": 0.9302325581395349,
+      "colour_delta_e76": 5.575095176696777,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "photo_shop_1",
+      "name": "black and white shop photo, left",
+      "kind": "flat",
+      "area": 0.0016178871268656715,
+      "matched_object": "photo_shop_1",
+      "survives": true,
+      "outline_iou": 0.85,
+      "unoccluded_iou": 0.85,
+      "colour_delta_e76": 4.213229179382324,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "photo_shop_2",
+      "name": "black and white shop photo, right",
+      "kind": "flat",
+      "area": 0.0025186567164179104,
+      "matched_object": "photo_shop_2",
+      "survives": true,
+      "outline_iou": 0.8688524590163934,
+      "unoccluded_iou": 0.8688524590163934,
+      "colour_delta_e76": 4.242707252502441,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "frame_small_high",
+      "name": "small dark framed photo",
+      "kind": "flat",
+      "area": 0.0010144589552238807,
+      "matched_object": "frame_small_high",
+      "survives": true,
+      "outline_iou": 0.9183673469387755,
+      "unoccluded_iou": 0.9183673469387755,
+      "colour_delta_e76": 3.075756788253784,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "frame_moonlight_high",
+      "name": "framed Moonlight label, high",
+      "kind": "flat",
+      "area": 0.0020828474813432835,
+      "matched_object": "frame_moonlight_high",
+      "survives": true,
+      "outline_iou": 0.9157894736842105,
+      "unoccluded_iou": 0.90625,
+      "colour_delta_e76": 4.27321195602417,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "frame_label_blue",
+      "name": "framed label by the barber pole",
+      "kind": "flat",
+      "area": 0.00224609375,
+      "matched_object": "frame_label_blue",
+      "survives": true,
+      "outline_iou": 0.8018867924528302,
+      "unoccluded_iou": 0.7222222222222222,
+      "colour_delta_e76": 4.004656791687012,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "plaque_mustache",
+      "name": "wooden moustache plaque",
+      "kind": "flat",
+      "area": 0.0007550139925373134,
+      "matched_object": "plaque_mustache",
+      "survives": true,
+      "outline_iou": 0.8181818181818182,
+      "unoccluded_iou": 0.8181818181818182,
+      "colour_delta_e76": 8.531842231750488,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "portrait_mid",
+      "name": "framed moustached portrait",
+      "kind": "flat",
+      "area": 0.0018569263059701492,
+      "matched_object": "portrait_mid",
+      "survives": true,
+      "outline_iou": 0.9195402298850575,
+      "unoccluded_iou": 0.9195402298850575,
+      "colour_delta_e76": 3.9509756565093994,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "portrait_large",
+      "name": "large framed portrait",
+      "kind": "flat",
+      "area": 0.005016907649253732,
+      "matched_object": "portrait_large",
+      "survives": true,
+      "outline_iou": 0.92,
+      "unoccluded_iou": 0.92,
+      "colour_delta_e76": 4.05729341506958,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "poster_shave",
+      "name": "framed shaving advertisement",
+      "kind": "flat",
+      "area": 0.002980701958955224,
+      "matched_object": "poster_shave",
+      "survives": true,
+      "outline_iou": 0.8591549295774648,
+      "unoccluded_iou": 0.8591549295774648,
+      "colour_delta_e76": 4.9745049476623535,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "picture_behind_pole",
+      "name": "framed picture behind the barber pole",
+      "kind": "flat",
+      "area": 0.002912196828358209,
+      "matched_object": "picture_behind_pole",
+      "survives": true,
+      "outline_iou": 0.6666666666666666,
+      "unoccluded_iou": 0.4748858447488584,
+      "colour_delta_e76": 4.7257304191589355,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "frame_note",
+      "name": "small framed note",
+      "kind": "flat",
+      "area": 0.0006733908582089552,
+      "matched_object": "frame_note",
+      "survives": true,
+      "outline_iou": 0.8055555555555556,
+      "unoccluded_iou": 0.8055555555555556,
+      "colour_delta_e76": 3.331976890563965,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "frame_news_low",
+      "name": "framed newspaper cutting, lower left",
+      "kind": "flat",
+      "area": 0.001068388526119403,
+      "matched_object": "frame_news_low",
+      "survives": true,
+      "outline_iou": 0.8181818181818182,
+      "unoccluded_iou": 0.7419354838709677,
+      "colour_delta_e76": 4.879663944244385,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "frame_article",
+      "name": "framed magazine article",
+      "kind": "flat",
+      "area": 0.0017855060634328359,
+      "matched_object": "frame_article",
+      "survives": true,
+      "outline_iou": 0.9024390243902439,
+      "unoccluded_iou": 0.8823529411764706,
+      "colour_delta_e76": 3.503748893737793,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "frame_tall_mid",
+      "name": "framed drawing beside the chest",
+      "kind": "flat",
+      "area": 0.001010086287313433,
+      "matched_object": "frame_tall_mid",
+      "survives": true,
+      "outline_iou": 0.9047619047619048,
+      "unoccluded_iou": 0.7916666666666666,
+      "colour_delta_e76": 4.925045967102051,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "frames_by_lamp",
+      "name": "two small frames beside the picture board",
+      "kind": "flat",
+      "area": 0.0006005130597014926,
+      "matched_object": "frames_by_lamp",
+      "survives": true,
+      "outline_iou": 0.5526315789473685,
+      "unoccluded_iou": 0.5348837209302325,
+      "colour_delta_e76": 5.03611946105957,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "picture_board",
+      "name": "large framed board behind the wall lamp",
+      "kind": "flat",
+      "area": 0.0029296875,
+      "matched_object": "picture_board",
+      "survives": true,
+      "outline_iou": 0.8071428571428572,
+      "unoccluded_iou": 0.6276595744680851,
+      "colour_delta_e76": 6.444658279418945,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "photo_low_1",
+      "name": "small photo above the towels, left",
+      "kind": "flat",
+      "area": 0.0013467817164179105,
+      "matched_object": "photo_low_1",
+      "survives": true,
+      "outline_iou": 0.9464285714285714,
+      "unoccluded_iou": 0.828125,
+      "colour_delta_e76": 3.0953502655029297,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "photo_low_2",
+      "name": "small photo above the towels, right",
+      "kind": "flat",
+      "area": 0.0010713036380597014,
+      "matched_object": "photo_low_2",
+      "survives": true,
+      "outline_iou": 1.0,
+      "unoccluded_iou": 1.0,
+      "colour_delta_e76": 3.451467275619507,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "photo_bus",
+      "name": "framed photo of a vehicle",
+      "kind": "flat",
+      "area": 0.002371443563432836,
+      "matched_object": "photo_bus",
+      "survives": true,
+      "outline_iou": 0.8725490196078431,
+      "unoccluded_iou": 0.8725490196078431,
+      "colour_delta_e76": 2.954078435897827,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "frame_newspaper",
+      "name": "framed newspaper page",
+      "kind": "flat",
+      "area": 0.001837978078358209,
+      "matched_object": "frame_newspaper",
+      "survives": true,
+      "outline_iou": 0.8131868131868132,
+      "unoccluded_iou": 0.583941605839416,
+      "colour_delta_e76": 4.18733024597168,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "frame_moonlight_low",
+      "name": "framed Moonlight label, low",
+      "kind": "flat",
+      "area": 0.0025667560634328357,
+      "matched_object": "frame_moonlight_low",
+      "survives": true,
+      "outline_iou": 0.8135593220338984,
+      "unoccluded_iou": 0.8991596638655462,
+      "colour_delta_e76": 3.9145400524139404,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "caricatures",
+      "name": "framed set of four caricatures",
+      "kind": "flat",
+      "area": 0.01849930037313433,
+      "matched_object": "caricatures",
+      "survives": true,
+      "outline_iou": 0.9482758620689655,
+      "unoccluded_iou": 0.9254807692307693,
+      "colour_delta_e76": 2.7687535285949707,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "portrait_writer",
+      "name": "framed photo of a man with glasses",
+      "kind": "flat",
+      "area": 0.00486386427238806,
+      "matched_object": "portrait_writer",
+      "survives": true,
+      "outline_iou": 0.8942731277533039,
+      "unoccluded_iou": 0.8942731277533039,
+      "colour_delta_e76": 2.399570941925049,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "plaque_brown",
+      "name": "brown engraved plaque",
+      "kind": "flat",
+      "area": 0.0030419193097014924,
+      "matched_object": "plaque_brown",
+      "survives": true,
+      "outline_iou": 0.8865248226950354,
+      "unoccluded_iou": 0.8865248226950354,
+      "colour_delta_e76": 1.909502387046814,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "poster_teal",
+      "name": "teal framed poster",
+      "kind": "flat",
+      "area": 0.007076434235074627,
+      "matched_object": "poster_teal",
+      "survives": true,
+      "outline_iou": 0.9331306990881459,
+      "unoccluded_iou": 0.9331306990881459,
+      "colour_delta_e76": 3.775198459625244,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "frame_blue_1948",
+      "name": "blue framed print dated 1948",
+      "kind": "flat",
+      "area": 0.00255801072761194,
+      "matched_object": "frame_blue_1948",
+      "survives": true,
+      "outline_iou": 0.8095238095238095,
+      "unoccluded_iou": 0.7391304347826086,
+      "colour_delta_e76": 3.9730777740478516,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "painting_landscape",
+      "name": "framed landscape painting",
+      "kind": "flat",
+      "area": 0.0046466884328358205,
+      "matched_object": "painting_landscape",
+      "survives": true,
+      "outline_iou": 0.9282296650717703,
+      "unoccluded_iou": 0.7509578544061303,
+      "colour_delta_e76": 3.106287717819214,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "frame_edge",
+      "name": "frame at the top right edge",
+      "kind": "flat",
+      "area": 0.0015552122201492537,
+      "matched_object": "frame_edge",
+      "survives": true,
+      "outline_iou": 0.8026315789473685,
+      "unoccluded_iou": 0.8026315789473685,
+      "colour_delta_e76": 3.9496889114379883,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "photo_ship",
+      "name": "framed photo of a ship",
+      "kind": "flat",
+      "area": 0.006628964552238806,
+      "matched_object": "photo_ship",
+      "survives": true,
+      "outline_iou": 0.9486301369863014,
+      "unoccluded_iou": 0.9486301369863014,
+      "colour_delta_e76": 3.351161241531372,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "sign_witloff",
+      "name": "framed Witloff sign",
+      "kind": "flat",
+      "area": 0.005317164179104478,
+      "matched_object": "sign_witloff",
+      "survives": true,
+      "outline_iou": 0.9625,
+      "unoccluded_iou": 0.9094488188976378,
+      "colour_delta_e76": 5.030058860778809,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "frames_over_window",
+      "name": "row of small frames above the window",
+      "kind": "flat",
+      "area": 0.0029879897388059703,
+      "matched_object": "frames_over_window",
+      "survives": true,
+      "outline_iou": 0.7410071942446043,
+      "unoccluded_iou": 0.8057553956834532,
+      "colour_delta_e76": 5.434548854827881,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "frames_back_left",
+      "name": "frames on the back wall left of the window",
+      "kind": "flat",
+      "area": 0.004377040578358209,
+      "matched_object": "frames_back_left",
+      "survives": true,
+      "outline_iou": 0.5187165775401069,
+      "unoccluded_iou": 0.6421568627450981,
+      "colour_delta_e76": 5.885813236236572,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "sign_closed",
+      "name": "Closed sign in the window",
+      "kind": "flat",
+      "area": 0.0005597014925373135,
+      "matched_object": "sign_closed",
+      "survives": true,
+      "outline_iou": 0.75,
+      "unoccluded_iou": 0.75,
+      "colour_delta_e76": 7.746838569641113,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "window",
+      "name": "window with venetian blind",
+      "kind": "architecture",
+      "area": 0.018000816231343284,
+      "matched_object": "window",
+      "survives": true,
+      "outline_iou": 0.9378048780487804,
+      "unoccluded_iou": 0.9176610978520287,
+      "colour_delta_e76": 5.678872108459473,
+      "closed": null,
+      "closed_failures": []
+    },
+    {
+      "id": "frame_moonlight_left",
+      "name": "framed Moonlight label by the front lamp",
+      "kind": "flat",
+      "area": 0.002259211753731343,
+      "matched_object": "frame_moonlight_left",
+      "survives": true,
+      "outline_iou": 0.9882352941176471,
+      "unoccluded_iou": 0.9882352941176471,
+      "colour_delta_e76": 7.272642135620117,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "certificate_left",
+      "name": "framed certificate on the left wall",
+      "kind": "flat",
+      "area": 0.001574160447761194,
+      "matched_object": "certificate_left",
+      "survives": true,
+      "outline_iou": 1.0,
+      "unoccluded_iou": 1.0,
+      "colour_delta_e76": 3.2256805896759033,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "frame_small_left",
+      "name": "small frame on the left wall",
+      "kind": "flat",
+      "area": 0.0009794776119402984,
+      "matched_object": "frame_small_left",
+      "survives": true,
+      "outline_iou": 0.813953488372093,
+      "unoccluded_iou": 0.7954545454545454,
+      "colour_delta_e76": 3.4285976886749268,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "towel_left",
+      "name": "white towel hanging at the end of the counter",
+      "kind": "prop",
+      "area": 0.0013336637126865672,
+      "matched_object": "towel_left",
+      "survives": true,
+      "outline_iou": 0.7183098591549296,
+      "unoccluded_iou": 0.7183098591549296,
+      "colour_delta_e76": 10.710795402526855,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "side_table",
+      "name": "round wooden side table",
+      "kind": "furniture",
+      "area": 0.0008453824626865671,
+      "matched_object": "side_table",
+      "survives": true,
+      "outline_iou": 0.36585365853658536,
+      "unoccluded_iou": 0.3709677419354839,
+      "colour_delta_e76": 6.008577346801758,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "barber_chair_1",
+      "name": "red barber chair, front",
+      "kind": "furniture",
+      "area": 0.019529792444029852,
+      "matched_object": "barber_chair_1",
+      "survives": true,
+      "outline_iou": 0.760806916426513,
+      "unoccluded_iou": 0.760806916426513,
+      "colour_delta_e76": 12.066081047058105,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "barber_chair_2",
+      "name": "red barber chair, middle",
+      "kind": "furniture",
+      "area": 0.008601037779850747,
+      "matched_object": "barber_chair_2",
+      "survives": true,
+      "outline_iou": 0.5420743639921722,
+      "unoccluded_iou": 0.3490759753593429,
+      "colour_delta_e76": 13.613893508911133,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "barber_chair_3",
+      "name": "red barber chair, back",
+      "kind": "furniture",
+      "area": 0.003655550373134328,
+      "matched_object": "barber_chair_3",
+      "survives": true,
+      "outline_iou": 0.537117903930131,
+      "unoccluded_iou": 0.27454545454545454,
+      "colour_delta_e76": 13.07087230682373,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "armchair_waiting",
+      "name": "peach waiting armchair with wooden arms",
+      "kind": "furniture",
+      "area": 0.0027664412313432836,
+      "matched_object": "armchair_waiting",
+      "survives": true,
+      "outline_iou": 0.5524475524475524,
+      "unoccluded_iou": 0.3603238866396761,
+      "colour_delta_e76": 6.197141647338867,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "sofa",
+      "name": "peach leather sofa",
+      "kind": "furniture",
+      "area": 0.012158931902985075,
+      "matched_object": "sofa",
+      "survives": true,
+      "outline_iou": 0.7521367521367521,
+      "unoccluded_iou": 0.570771001150748,
+      "colour_delta_e76": 6.093960285186768,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "bowls",
+      "name": "stacked striped bowls",
+      "kind": "prop",
+      "area": 0.002523029384328358,
+      "matched_object": "bowls",
+      "survives": true,
+      "outline_iou": 0.4701492537313433,
+      "unoccluded_iou": 0.5220588235294118,
+      "colour_delta_e76": 7.809405326843262,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "hand_mirror",
+      "name": "wooden hand mirror",
+      "kind": "prop",
+      "area": 0.002687733208955224,
+      "matched_object": "hand_mirror",
+      "survives": true,
+      "outline_iou": 0.7338129496402878,
+      "unoccluded_iou": 0.6975308641975309,
+      "colour_delta_e76": 6.712503433227539,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "tins_counter",
+      "name": "tins and small boxes on the counter",
+      "kind": "prop",
+      "area": 0.0014036263992537313,
+      "matched_object": "tins_counter",
+      "survives": true,
+      "outline_iou": 0.5373134328358209,
+      "unoccluded_iou": 0.5294117647058824,
+      "colour_delta_e76": 7.56256628036499,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "soaps_counter",
+      "name": "soap boxes on the counter",
+      "kind": "prop",
+      "area": 0.0005655317164179104,
+      "matched_object": "soaps_counter",
+      "survives": true,
+      "outline_iou": 0.48717948717948717,
+      "unoccluded_iou": 0.48717948717948717,
+      "colour_delta_e76": 6.952123165130615,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "leaflets",
+      "name": "papers on the counter",
+      "kind": "prop",
+      "area": 0.0013861357276119402,
+      "matched_object": "leaflets",
+      "survives": true,
+      "outline_iou": 0.6268656716417911,
+      "unoccluded_iou": 0.8088235294117647,
+      "colour_delta_e76": 6.093664169311523,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "shaving_dish",
+      "name": "tray with shaving things",
+      "kind": "prop",
+      "area": 0.0011733325559701493,
+      "matched_object": "shaving_dish",
+      "survives": true,
+      "outline_iou": 0.625,
+      "unoccluded_iou": 0.625,
+      "colour_delta_e76": 6.46814489364624,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "tin_green",
+      "name": "green-lidded tin",
+      "kind": "prop",
+      "area": 0.0007404384328358208,
+      "matched_object": "tin_green",
+      "survives": true,
+      "outline_iou": 0.6111111111111112,
+      "unoccluded_iou": 0.6078431372549019,
+      "colour_delta_e76": 6.214050769805908,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "soaps_far",
+      "name": "soaps at the far end of the counter",
+      "kind": "prop",
+      "area": 0.00043872434701492535,
+      "matched_object": "soaps_far",
+      "survives": true,
+      "outline_iou": 0.5769230769230769,
+      "unoccluded_iou": 0.5172413793103449,
+      "colour_delta_e76": 9.194568634033203,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "plates_stack",
+      "name": "stack of small dishes",
+      "kind": "prop",
+      "area": 0.0004911963619402985,
+      "matched_object": "plates_stack",
+      "survives": true,
+      "outline_iou": 0.8636363636363636,
+      "unoccluded_iou": 0.8636363636363636,
+      "colour_delta_e76": 6.458444118499756,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "jar_large",
+      "name": "tall glass jar of dark liquid",
+      "kind": "prop",
+      "area": 0.0008687033582089552,
+      "matched_object": "jar_large",
+      "survives": true,
+      "outline_iou": 0.8888888888888888,
+      "unoccluded_iou": 0.8974358974358975,
+      "colour_delta_e76": 6.42448091506958,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "bottles_shelf_far",
+      "name": "bottles and glassware on the far shelf",
+      "kind": "prop",
+      "area": 0.00390625,
+      "matched_object": "bottles_shelf_far",
+      "survives": true,
+      "outline_iou": 0.65625,
+      "unoccluded_iou": 0.6530612244897959,
+      "colour_delta_e76": 10.765970230102539,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "bottles_shelf_near",
+      "name": "bottles and tins on the near shelf",
+      "kind": "prop",
+      "area": 0.008602495335820895,
+      "matched_object": "bottles_shelf_near",
+      "survives": true,
+      "outline_iou": 0.7458823529411764,
+      "unoccluded_iou": 0.7713625866050808,
+      "colour_delta_e76": 11.32673454284668,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "bottle_shelf_mid",
+      "name": "brown bottle on the shelf",
+      "kind": "prop",
+      "area": 0.000482451026119403,
+      "matched_object": "bottle_shelf_mid",
+      "survives": true,
+      "outline_iou": 0.75,
+      "unoccluded_iou": 0.75,
+      "colour_delta_e76": 6.4169111251831055,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "bottles_cabinet_1",
+      "name": "bottles in the near wall cabinet",
+      "kind": "prop",
+      "area": 0.0019327192164179103,
+      "matched_object": "bottles_cabinet_1",
+      "survives": true,
+      "outline_iou": 0.5905511811023622,
+      "unoccluded_iou": 0.5492957746478874,
+      "colour_delta_e76": 10.529885292053223,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "bowls_cabinet",
+      "name": "bowls in the near wall cabinet",
+      "kind": "prop",
+      "area": 0.0021498950559701493,
+      "matched_object": "bowls_cabinet",
+      "survives": true,
+      "outline_iou": 0.625,
+      "unoccluded_iou": 0.2862595419847328,
+      "colour_delta_e76": 10.592105865478516,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "jars_cabinet",
+      "name": "white jars in a wall cabinet",
+      "kind": "prop",
+      "area": 0.0004037430037313433,
+      "matched_object": "jars_cabinet",
+      "survives": true,
+      "outline_iou": 0.5882352941176471,
+      "unoccluded_iou": 0.4375,
+      "colour_delta_e76": 6.8139848709106445,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "boxes_cabinet",
+      "name": "boxes on the open cabinet shelves",
+      "kind": "prop",
+      "area": 0.0011820778917910448,
+      "matched_object": "boxes_cabinet",
+      "survives": true,
+      "outline_iou": 0.6024096385542169,
+      "unoccluded_iou": 0.2994011976047904,
+      "colour_delta_e76": 9.65616226196289,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "globe",
+      "name": "small globe on top of the cabinets",
+      "kind": "prop",
+      "area": 0.0012316347947761194,
+      "matched_object": "globe",
+      "survives": true,
+      "outline_iou": 0.5689655172413793,
+      "unoccluded_iou": 0.6923076923076923,
+      "colour_delta_e76": 8.267419815063477,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "mirror_left_near",
+      "name": "mirror under the near cabinets",
+      "kind": "furniture",
+      "area": 0.0020362056902985073,
+      "matched_object": "mirror_left_near",
+      "survives": true,
+      "outline_iou": 0.0,
+      "unoccluded_iou": 0.7913043478260869,
+      "colour_delta_e76": 24.87260627746582,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "mirror_left_far",
+      "name": "mirror under the far cabinets",
+      "kind": "furniture",
+      "area": 0.002066814365671642,
+      "matched_object": "mirror_left_far",
+      "survives": false,
+      "outline_iou": 0.09022556390977443,
+      "unoccluded_iou": 0.056782334384858045,
+      "colour_delta_e76": 9.63077163696289,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "cabinet_left_1",
+      "name": "near wooden wall cabinet with drawers",
+      "kind": "furniture",
+      "area": 0.05785476912313433,
+      "matched_object": "cabinet_left_1",
+      "survives": true,
+      "outline_iou": 0.7689228529839883,
+      "unoccluded_iou": 0.7485695052170986,
+      "colour_delta_e76": 7.0031046867370605,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "cabinet_left_2",
+      "name": "second wooden wall cabinet",
+      "kind": "furniture",
+      "area": 0.01222889458955224,
+      "matched_object": "cabinet_left_2",
+      "survives": true,
+      "outline_iou": 0.6818950930626058,
+      "unoccluded_iou": 0.3132102272727273,
+      "colour_delta_e76": 8.328666687011719,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "cabinet_left_3",
+      "name": "third wooden wall cabinet",
+      "kind": "furniture",
+      "area": 0.007825618003731343,
+      "matched_object": "cabinet_left_3",
+      "survives": true,
+      "outline_iou": 0.667621776504298,
+      "unoccluded_iou": 0.4393241167434716,
+      "colour_delta_e76": 6.123547554016113,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "cabinet_left_4",
+      "name": "far wooden wall cabinet",
+      "kind": "furniture",
+      "area": 0.003107509328358209,
+      "matched_object": "cabinet_left_4",
+      "survives": true,
+      "outline_iou": 0.7076023391812866,
+      "unoccluded_iou": 0.2827102803738318,
+      "colour_delta_e76": 3.7384073734283447,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "cabinet_crown",
+      "name": "shaped wooden crest over the wall cabinets",
+      "kind": "furniture",
+      "area": 0.009149078824626867,
+      "matched_object": "cabinet_crown",
+      "survives": true,
+      "outline_iou": 0.4521072796934866,
+      "unoccluded_iou": 0.32929782082324455,
+      "colour_delta_e76": 8.018216133117676,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "barber_counter",
+      "name": "long marble-topped barber counter with drawers",
+      "kind": "furniture",
+      "area": 0.06466155550373134,
+      "matched_object": "barber_counter",
+      "survives": true,
+      "outline_iou": 0.8370491803278689,
+      "unoccluded_iou": 0.6906976744186046,
+      "colour_delta_e76": 8.750284194946289,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "doormat",
+      "name": "dark ribbed floor mat",
+      "kind": "flat",
+      "area": 0.002623600746268657,
+      "matched_object": "doormat",
+      "survives": true,
+      "outline_iou": 0.8205128205128205,
+      "unoccluded_iou": 0.8549618320610687,
+      "colour_delta_e76": 11.266996383666992,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "floor_inlay_near",
+      "name": "patterned tile panel under the front chair",
+      "kind": "flat",
+      "area": 0.005261777052238806,
+      "matched_object": "floor_inlay_near",
+      "survives": false,
+      "outline_iou": 0.6586345381526104,
+      "unoccluded_iou": 0.24154589371980675,
+      "colour_delta_e76": 7.144693374633789,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "floor_inlay_far",
+      "name": "patterned tile panel under the back chairs",
+      "kind": "flat",
+      "area": 0.0028917910447761193,
+      "matched_object": "floor_inlay_far",
+      "survives": false,
+      "outline_iou": 0.30612244897959184,
+      "unoccluded_iou": 0.21470019342359767,
+      "colour_delta_e76": 13.313044548034668,
+      "closed": true,
+      "closed_failures": []
+    },
+    {
+      "id": "door",
+      "name": "panelled front door",
+      "kind": "architecture",
+      "area": 0.016040403451492536,
+      "matched_object": "door",
+      "survives": true,
+      "outline_iou": 0.8706030150753769,
+      "unoccluded_iou": 0.8640897755610972,
+      "colour_delta_e76": 6.048286437988281,
+      "closed": null,
+      "closed_failures": []
+    },
+    {
+      "id": "pillar_left",
+      "name": "green and tiled pillar",
+      "kind": "architecture",
+      "area": 0.005805445429104478,
+      "matched_object": "pillar_left",
+      "survives": true,
+      "outline_iou": 0.5843230403800475,
+      "unoccluded_iou": 0.4712430426716141,
+      "colour_delta_e76": 11.798995018005371,
+      "closed": null,
+      "closed_failures": []
+    },
+    {
+      "id": "ceiling_pipe",
+      "name": "white pipe along the top of the right wall",
+      "kind": "architecture",
+      "area": 0.009259853078358209,
+      "matched_object": "ceiling_pipe",
+      "survives": true,
+      "outline_iou": 0.5440313111545988,
+      "unoccluded_iou": 0.41739130434782606,
+      "colour_delta_e76": 5.635728359222412,
+      "closed": null,
+      "closed_failures": []
+    },
+    {
+      "id": "ceiling",
+      "name": "beamed ceiling and cornice",
+      "kind": "architecture",
+      "area": 0.12410943330223881,
+      "matched_object": "ceiling",
+      "survives": true,
+      "outline_iou": 0.9037199124726477,
+      "unoccluded_iou": 0.8119513322039119,
+      "colour_delta_e76": 5.230432510375977,
+      "closed": null,
+      "closed_failures": []
+    },
+    {
+      "id": "wall_tiled_left",
+      "name": "white tiled wall with blue band",
+      "kind": "architecture",
+      "area": 0.045286263992537316,
+      "matched_object": "wall_tiled_left",
+      "survives": false,
+      "outline_iou": 0.7649170031404217,
+      "unoccluded_iou": 0.1950852557673019,
+      "colour_delta_e76": 8.93928050994873,
+      "closed": null,
+      "closed_failures": []
+    },
+    {
+      "id": "wall_back",
+      "name": "back wall with green panelling",
+      "kind": "architecture",
+      "area": 0.015482159514925374,
+      "matched_object": "wall_back",
+      "survives": false,
+      "outline_iou": 0.5846354166666666,
+      "unoccluded_iou": 0.2078125,
+      "colour_delta_e76": 8.138290405273438,
+      "closed": null,
+      "closed_failures": []
+    },
+    {
+      "id": "wall_right",
+      "name": "green panelled right wall",
+      "kind": "architecture",
+      "area": 0.10448635727611941,
+      "matched_object": "wall_right",
+      "survives": true,
+      "outline_iou": 0.7733961153619776,
+      "unoccluded_iou": 0.25778596511427093,
+      "colour_delta_e76": 5.87733793258667,
+      "closed": null,
+      "closed_failures": []
+    },
+    {
+      "id": "floor",
+      "name": "wooden plank floor",
+      "kind": "architecture",
+      "area": 0.049293085354477614,
+      "matched_object": "floor",
+      "survives": true,
+      "outline_iou": 0.8269145639663568,
+      "unoccluded_iou": 0.28700947225981055,
+      "colour_delta_e76": 6.214306831359863,
+      "closed": null,
+      "closed_failures": []
+    }
+  ],
+  "views": [
+    {
+      "name": "yaw_+00",
+      "kind": "orbit",
+      "yaw_deg": 0,
+      "cam_to_world": [
+        [
+          0.956479012966156,
+          -0.016935378313064575,
+          0.29130929708480835,
+          0.0
+        ],
+        [
+          -0.2917976975440979,
+          -0.05066549777984619,
+          0.955137312412262,
+          0.0
+        ],
+        [
+          -0.0014162816805765033,
+          -0.9985721111297607,
+          -0.053402192890644073,
+          1.6567786931991577
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.0
+    },
+    {
+      "name": "yaw_-15",
+      "kind": "orbit",
+      "yaw_deg": -15,
+      "cam_to_world": [
+        [
+          0.8483649794860091,
+          -0.029471515045588544,
+          0.5285909006326608,
+          -0.9153381298963796
+        ],
+        [
+          -0.5294099169060325,
+          -0.04455591436390757,
+          0.8471954036103575,
+          0.41639698764196487
+        ],
+        [
+          -0.0014162816805765033,
+          -0.9985721111297607,
+          -0.053402192890644073,
+          1.6567786931991577
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.0
+    },
+    {
+      "name": "yaw_+15",
+      "kind": "orbit",
+      "yaw_deg": 15,
+      "cam_to_world": [
+        [
+          0.9994105823689643,
+          -0.0032451235355411903,
+          0.03417544635200148,
+          0.9919202101791105
+        ],
+        [
+          -0.03429994731302835,
+          -0.0533223112507822,
+          0.9979881918123108,
+          -0.16530166362663623
+        ],
+        [
+          -0.0014162816805765033,
+          -0.9985721111297607,
+          -0.053402192890644073,
+          1.6567786931991577
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.0
+    },
+    {
+      "name": "yaw_-30",
+      "kind": "orbit",
+      "yaw_deg": -30,
+      "cam_to_world": [
+        [
+          0.6824362746433077,
+          -0.039999216731737064,
+          0.729849907840163,
+          -1.1689013977428147
+        ],
+        [
+          -0.7309437253220749,
+          -0.035409919016198596,
+          0.6815185281090086,
+          1.54370536781866
+        ],
+        [
+          -0.0014162816805765033,
+          -0.9985721111297607,
+          -0.053402192890644073,
+          1.6185250608733845
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": {
+        "hit_distance_m": 3.3066024780273438,
+        "pullback_m": 0.7163305872660448,
+        "proposed_position": [
+          -1.6917153986253712,
+          1.0555125327200172,
+          1.6567786931991577
+        ]
+      },
+      "holes": 0.0
+    },
+    {
+      "name": "yaw_+30",
+      "kind": "orbit",
+      "yaw_deg": 30,
+      "cam_to_world": [
+        [
+          0.9742339721874056,
+          0.010666281048109117,
+          -0.22528740457209878,
+          1.992824777542898
+        ],
+        [
+          0.22553528764408104,
+          -0.05234529732926317,
+          0.9728278251938169,
+          -0.06824296803570329
+        ],
+        [
+          -0.0014162816805765033,
+          -0.9985721111297607,
+          -0.053402192890644073,
+          1.6567786931991577
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.0
+    },
+    {
+      "name": "yaw_-45",
+      "kind": "orbit",
+      "yaw_deg": -45,
+      "cam_to_world": [
+        [
+          0.47000066546293184,
+          -0.04780103789944876,
+          0.8813708499623589,
+          -1.1691426773448654
+        ],
+        [
+          -0.8826649267990374,
+          -0.02385079620519366,
+          0.46939729117964996,
+          2.463396692052669
+        ],
+        [
+          -0.0014162816805765033,
+          -0.9985721111297607,
+          -0.053402192890644073,
+          1.5897007762006474
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": {
+        "hit_distance_m": 2.7384355068206787,
+        "pullback_m": 1.2560892099123766,
+        "proposed_position": [
+          -2.2762229783471937,
+          1.8737919670254637,
+          1.6567786931991577
+        ]
+      },
+      "holes": 0.0
+    },
+    {
+      "name": "yaw_+45",
+      "kind": "orbit",
+      "yaw_deg": 45,
+      "cam_to_world": [
+        [
+          0.8826649267990374,
+          0.023850796205193654,
+          -0.4693972911796498,
+          2.9345037098985256
+        ],
+        [
+          0.4700006654629317,
+          -0.04780103789944877,
+          0.8813708499623589,
+          0.28456169706535483
+        ],
+        [
+          -0.0014162816805765033,
+          -0.9985721111297607,
+          -0.053402192890644073,
+          1.6567786931991577
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.0
+    },
+    {
+      "name": "walk_00",
+      "kind": "walk",
+      "yaw_deg": -30.0,
+      "cam_to_world": [
+        [
+          0.6824362746433077,
+          -0.039999216731737064,
+          0.729849907840163,
+          0.0
+        ],
+        [
+          -0.7309437253220749,
+          -0.035409919016198596,
+          0.6815185281090086,
+          0.0
+        ],
+        [
+          -0.0014162816805765033,
+          -0.9985721111297607,
+          -0.053402192890644073,
+          1.6567786931991577
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.0
+    },
+    {
+      "name": "walk_01",
+      "kind": "walk",
+      "yaw_deg": -21.42857142857143,
+      "cam_to_world": [
+        [
+          0.7837555345707978,
+          -0.034274883953912504,
+          0.620123021519505,
+          0.07224142504858203
+        ],
+        [
+          -0.621067838940636,
+          -0.04097599338432259,
+          0.7826850134707344,
+          0.23686329703938874
+        ],
+        [
+          -0.0014162816805765033,
+          -0.9985721111297607,
+          -0.053402192890644073,
+          1.6435355507600193
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.0
+    },
+    {
+      "name": "walk_02",
+      "kind": "walk",
+      "yaw_deg": -12.857142857142858,
+      "cam_to_world": [
+        [
+          0.867566990973011,
+          -0.02778490690609833,
+          0.4965436116205474,
+          0.14448285009716405
+        ],
+        [
+          -0.49731832332097337,
+          -0.04562673177103163,
+          0.8663676089795758,
+          0.4737265940787775
+        ],
+        [
+          -0.0014162816805765033,
+          -0.9985721111297607,
+          -0.053402192890644073,
+          1.630292408320881
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.0
+    },
+    {
+      "name": "walk_03",
+      "kind": "walk",
+      "yaw_deg": -4.285714285714285,
+      "cam_to_world": [
+        [
+          0.9319984344081844,
+          -0.02067426095117848,
+          0.3618722379516054,
+          0.21672427514574608
+        ],
+        [
+          -0.36245953815211146,
+          -0.04925824436588046,
+          0.9306969837331915,
+          0.7105898911181662
+        ],
+        [
+          -0.0014162816805765033,
+          -0.9985721111297607,
+          -0.053402192890644073,
+          1.6170492658817428
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.0
+    },
+    {
+      "name": "walk_04",
+      "kind": "walk",
+      "yaw_deg": 4.285714285714285,
+      "cam_to_world": [
+        [
+          0.9756105728997315,
+          -0.013101786169797128,
+          0.2191172364626973,
+          0.2889657001943281
+        ],
+        [
+          -0.2195040058472884,
+          -0.051789409178394086,
+          0.974236125800678,
+          0.947453188157555
+        ],
+        [
+          -0.0014162816805765033,
+          -0.9985721111297607,
+          -0.053402192890644073,
+          1.6038061234426044
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.0
+    },
+    {
+      "name": "walk_05",
+      "kind": "walk",
+      "yaw_deg": 12.857142857142854,
+      "cam_to_world": [
+        [
+          0.9974291833406407,
+          -0.005236639135432437,
+          0.0714675179915463,
+          0.3612071252429101
+        ],
+        [
+          -0.07164511677128788,
+          -0.05316368416928491,
+          0.9960124426945138,
+          1.1843164851969437
+        ],
+        [
+          -0.0014162816805765033,
+          -0.9985721111297607,
+          -0.053402192890644073,
+          1.590562981003466
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.0
+    },
+    {
+      "name": "walk_06",
+      "kind": "walk",
+      "yaw_deg": 21.42857142857143,
+      "cam_to_world": [
+        [
+          0.9969668740278304,
+          0.0027454857639321387,
+          -0.0777786667350176,
+          0.43344855029149215
+        ],
+        [
+          0.07781420582339171,
+          -0.05335037030617748,
+          0.9955394874795711,
+          1.4211797822363323
+        ],
+        [
+          -0.0014162816805765033,
+          -0.9985721111297607,
+          -0.053402192890644073,
+          1.5773198385643277
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.0
+    },
+    {
+      "name": "walk_07",
+      "kind": "walk",
+      "yaw_deg": 30.0,
+      "cam_to_world": [
+        [
+          0.9742339721874056,
+          0.010666281048109117,
+          -0.22528740457209878,
+          0.5056899753400743
+        ],
+        [
+          0.22553528764408104,
+          -0.05234529732926317,
+          0.9728278251938169,
+          1.6580430792757213
+        ],
+        [
+          -0.0014162816805765033,
+          -0.9985721111297607,
+          -0.053402192890644073,
+          1.5640766961251893
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.0
+    }
+  ],
+  "elapsed_seconds": 25.58
+}

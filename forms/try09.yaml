@@ -1,0 +1,105 @@
+camera:
+  height: 142
+  fov: 69
+  horizon: 388
+layers:
+  near_end: 120
+  mid_end: 820
+  far_end: 3500
+ground:
+  kind: street
+districts:
+  - x: [165, 835]
+    d: [165, 440]
+    tops: [390, 880]
+    family: slab
+    family2: stepped
+    density: 0.96
+    lit: 0.68
+    window: mixed
+    body: dark
+    neon: 0.9
+  - x: [165, 855]
+    d: [440, 900]
+    tops: [180, 652]
+    family: glass
+    family2: deco
+    density: 0.98
+    lit: 0.63
+    window: mixed
+    body: concrete
+    neon: 0.6
+  - x: [0, 1000]
+    d: [900, 1740]
+    tops: [98, 495]
+    family: glass
+    family2: spire
+    density: 0.96
+    lit: 0.47
+    window: cool
+    body: glass
+  - x: [0, 1000]
+    d: [1740, 3500]
+    tops: [88, 453]
+    family: deco
+    family2: slab
+    density: 1
+    lit: 0.55
+    window: cool
+    body: dark
+landmarks:
+  - kind: split_tower
+    box: [451, 0, 642, 553]
+    d: 720
+    body: glass
+    window: cool
+    accent: "#74e7ff"
+    variant: 2
+    note: Cyan spine between inclined silver wings
+  - kind: twist_tower
+    box: [268, 61, 323, 392]
+    d: 980
+    body: dark
+    window: warm
+    accent: "#ffe4b6"
+    lean: -4
+  - kind: frame_tower
+    box: [309, 121, 396, 395]
+    d: 1120
+    body: dark
+    accent: "#ffc686"
+  - kind: cantilever
+    box: [671, 70, 1000, 565]
+    d: 470
+    body: concrete
+    accent: "#ffbc78"
+    variant: 1
+links:
+  - kind: rail
+    points: [[550, 998], [387, 839], [279, 763], [227, 714], [252, 647]]
+    d0: 86
+    d1: 258
+    width: 11
+    glow: "#ffd5ad"
+    train: true
+    piers: true
+  - {kind: tube, points: [[167, 613], [236, 591], [317, 573], [359, 568]], d0: 115, d1: 345, width: 14, glow: "#77d1f1", piers: true}
+  - {kind: footbridge, points: [[179, 416], [364, 392], [495, 406], [724, 428]], d0: 630, d1: 1040, width: 13, glow: "#87ddf0"}
+  - {kind: road, points: [[643, 694], [718, 804], [855, 880]], d0: 465, d1: 240, width: 9, glow: "#ffd69c", piers: true}
+near:
+  - {kind: facade, side: left, box: [0, 0, 182, 713], d: 43, light: warm, body: dark}
+  - {kind: terrace, side: left, box: [0, 618, 214, 1000], d: 37, light: warm, body: dark, people: 34}
+  - {kind: corner, side: right, box: [823, 536, 1000, 1000], d: 52, light: warm, body: dark}
+signs:
+  - {box: [114, 92, 156, 375], d: 37, text: 蓬萊新城, dir: vertical, color: "#ffd6ed", plate: dark, host: near}
+  - {box: [112, 503, 171, 597], d: 33, text: 南港ターミナル, dir: horizontal, color: "#ffb68e", plate: dark, host: near}
+  - {box: [897, 648, 992, 838], d: 46, text: 深港超級樞紐, dir: horizontal, color: "#ff8259", plate: dark, host: near}
+  - {box: [369, 473, 399, 762], d: 299, text: 東海テックシティ, dir: vertical, color: "#a4f2ff", plate: dark, host: own}
+  - {box: [434, 577, 454, 712], d: 335, text: 西九龍連合区, dir: vertical, color: "#ff7760", plate: red, host: own}
+  - {box: [744, 488, 767, 748], d: 348, text: 한강초고층복합지구, dir: vertical, color: "#adf3ff", plate: dark, host: own}
+  - {box: [245, 379, 260, 533], d: 430, text: ソウル江南, dir: vertical, color: "#86dbff", host: tower}
+life:
+  people: 115
+  trees: 74
+  plants: 0.43
+  flyers: 14

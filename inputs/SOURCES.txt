@@ -1,0 +1,5 @@
+livingroom.jpg: "A standard living room in Accra" by Kwameghana, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:A_standard_living_room_in_Accra.jpg (resized to 1280 px)
+bedroom.jpg: "2023-07-30 Vogtsbauernhof Ortenauhaus 006" by Ahmet Düz, Dreiländer- & Oberrheinfotograf, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2023-07-30_Vogtsbauernhof_Ortenauhaus_006.jpg (resized to 1280 px)
+oldtown.jpg: "Rothenburg-ob-der-Tauber, calles 06" by LBM1948, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Rothenburg-ob-der-Tauber,_calles_06.jpg (resized to 1280 px)
+barbershop.jpg: our render of the Blender demo scene "Agent 327: Barbershop", Blender Foundation, CC BY, https://www.blender.org/download/demo-files/
+classroom.jpg: our render of the Blender demo scene "Classroom", CC0, https://www.blender.org/download/demo-files/

@@ -1,0 +1,764 @@
+{
+  "photo": "../../../inputs/livingroom.jpg",
+  "width": 1280,
+  "height": 852,
+  "removed": [],
+  "objects": [
+    {
+      "id": "sofa_orange",
+      "name": "orange leather sofa",
+      "kind": "furniture",
+      "bbox": [
+        16,
+        433,
+        595,
+        842
+      ],
+      "mask": "masks/sofa_orange.png",
+      "area": 0.12478359741784037,
+      "asset": "sofa_orange"
+    },
+    {
+      "id": "remote",
+      "name": "black TV remote",
+      "kind": "prop",
+      "bbox": [
+        986,
+        471,
+        1035,
+        485
+      ],
+      "mask": "masks/remote.png",
+      "area": 0.0004254694835680751,
+      "asset": "remote"
+    },
+    {
+      "id": "sofa_red",
+      "name": "red leather sofa",
+      "kind": "furniture",
+      "bbox": [
+        860,
+        374,
+        1220,
+        703
+      ],
+      "mask": "masks/sofa_red.png",
+      "area": 0.06701602846244131,
+      "asset": "sofa_red"
+    },
+    {
+      "id": "box_green",
+      "name": "green tissue box on armchair",
+      "kind": "prop",
+      "bbox": [
+        273,
+        417,
+        306,
+        439
+      ],
+      "mask": "masks/box_green.png",
+      "area": 0.0005575117370892019,
+      "asset": "box_green"
+    },
+    {
+      "id": "armchair_left",
+      "name": "brown leather armchair on left",
+      "kind": "furniture",
+      "bbox": [
+        177,
+        333,
+        399,
+        505
+      ],
+      "mask": "masks/armchair_left.png",
+      "area": 0.024778095657276997,
+      "asset": "armchair"
+    },
+    {
+      "id": "armchair_right",
+      "name": "brown leather armchair on right",
+      "kind": "furniture",
+      "bbox": [
+        387,
+        313,
+        569,
+        473
+      ],
+      "mask": "masks/armchair_right.png",
+      "area": 0.019032423708920186,
+      "asset": "armchair"
+    },
+    {
+      "id": "side_table",
+      "name": "low wooden table between armchairs",
+      "kind": "furniture",
+      "bbox": [
+        392,
+        420,
+        442,
+        476
+      ],
+      "mask": "masks/side_table.png",
+      "area": 0.0016477772887323943,
+      "asset": "side_table"
+    },
+    {
+      "id": "chair_white",
+      "name": "white slatted chair with metal frame",
+      "kind": "furniture",
+      "bbox": [
+        0,
+        404,
+        135,
+        594
+      ],
+      "mask": "masks/chair_white.png",
+      "area": 0.003554137323943662,
+      "asset": "chair_white"
+    },
+    {
+      "id": "stool",
+      "name": "square wooden footstool",
+      "kind": "furniture",
+      "bbox": [
+        535,
+        482,
+        671,
+        580
+      ],
+      "mask": "masks/stool.png",
+      "area": 0.006851525821596244,
+      "asset": "stool"
+    },
+    {
+      "id": "tube",
+      "name": "small tube beside books",
+      "kind": "prop",
+      "bbox": [
+        647,
+        419,
+        678,
+        434
+      ],
+      "mask": "masks/tube.png",
+      "area": 0.00026041666666666666,
+      "asset": "tube"
+    },
+    {
+      "id": "books_left",
+      "name": "books stacked on left of coffee table",
+      "kind": "prop",
+      "bbox": [
+        614,
+        396,
+        671,
+        435
+      ],
+      "mask": "masks/books_left.png",
+      "area": 0.0013369278169014084,
+      "asset": "books_left"
+    },
+    {
+      "id": "pen",
+      "name": "red pen on table",
+      "kind": "prop",
+      "bbox": [
+        710,
+        438,
+        725,
+        448
+      ],
+      "mask": "masks/pen.png",
+      "area": 8.802816901408451e-05,
+      "asset": "pen"
+    },
+    {
+      "id": "books_right",
+      "name": "books stacked on right of coffee table",
+      "kind": "prop",
+      "bbox": [
+        721,
+        416,
+        779,
+        453
+      ],
+      "mask": "masks/books_right.png",
+      "area": 0.0013781910211267605,
+      "asset": "books_right"
+    },
+    {
+      "id": "books_low_left",
+      "name": "magazines on lower shelf",
+      "kind": "prop",
+      "bbox": [
+        631,
+        472,
+        704,
+        504
+      ],
+      "mask": "masks/books_low_left.png",
+      "area": 0.001383692781690141,
+      "asset": "books_low_left"
+    },
+    {
+      "id": "books_low_right",
+      "name": "books on lower shelf",
+      "kind": "prop",
+      "bbox": [
+        699,
+        483,
+        770,
+        515
+      ],
+      "mask": "masks/books_low_right.png",
+      "area": 0.0010352479460093897,
+      "asset": "books_low_right"
+    },
+    {
+      "id": "coffee_table",
+      "name": "two-tier glass coffee table with gold and red legs",
+      "kind": "furniture",
+      "bbox": [
+        610,
+        420,
+        798,
+        542
+      ],
+      "mask": "masks/coffee_table.png",
+      "area": 0.008146273474178404,
+      "asset": "coffee_table"
+    },
+    {
+      "id": "rug",
+      "name": "brown and black patterned rug",
+      "kind": "flat",
+      "bbox": [
+        472,
+        467,
+        869,
+        591
+      ],
+      "mask": "masks/rug.png",
+      "area": 0.012930971244131456,
+      "asset": "rug"
+    },
+    {
+      "id": "mat",
+      "name": "striped mat beside rug",
+      "kind": "flat",
+      "bbox": [
+        764,
+        532,
+        872,
+        624
+      ],
+      "mask": "masks/mat.png",
+      "area": 0.004603139671361502,
+      "asset": "mat"
+    },
+    {
+      "id": "fan",
+      "name": "black pedestal fan",
+      "kind": "prop",
+      "bbox": [
+        557,
+        224,
+        634,
+        442
+      ],
+      "mask": "masks/fan.png",
+      "area": 0.005064370598591549,
+      "asset": "fan"
+    },
+    {
+      "id": "stereo",
+      "name": "black portable stereo",
+      "kind": "prop",
+      "bbox": [
+        598,
+        305,
+        650,
+        333
+      ],
+      "mask": "masks/stereo.png",
+      "area": 0.0008225132042253521,
+      "asset": "stereo"
+    },
+    {
+      "id": "stand_left",
+      "name": "black metal audio rack with glass shelves",
+      "kind": "furniture",
+      "bbox": [
+        574,
+        323,
+        673,
+        425
+      ],
+      "mask": "masks/stand_left.png",
+      "area": 0.002257555751173709,
+      "asset": "stand_left"
+    },
+    {
+      "id": "print",
+      "name": "large print behind audio rack",
+      "kind": "flat",
+      "bbox": [
+        602,
+        341,
+        653,
+        406
+      ],
+      "mask": "masks/print.png",
+      "area": 0.0012984154929577465,
+      "asset": "print"
+    },
+    {
+      "id": "tv",
+      "name": "wall-mounted flat screen TV",
+      "kind": "prop",
+      "bbox": [
+        768,
+        199,
+        902,
+        294
+      ],
+      "mask": "masks/tv.png",
+      "area": 0.01086506015258216,
+      "asset": "tv"
+    },
+    {
+      "id": "bottle",
+      "name": "red and white bottle",
+      "kind": "prop",
+      "bbox": [
+        782,
+        313,
+        798,
+        345
+      ],
+      "mask": "masks/bottle.png",
+      "area": 0.0003337734741784038,
+      "asset": "bottle"
+    },
+    {
+      "id": "flowers",
+      "name": "vase of orange flowers",
+      "kind": "plant",
+      "bbox": [
+        765,
+        288,
+        801,
+        337
+      ],
+      "mask": "masks/flowers.png",
+      "area": 0.0008105927230046948,
+      "asset": "flowers"
+    },
+    {
+      "id": "speaker_l",
+      "name": "left silver speaker",
+      "kind": "prop",
+      "bbox": [
+        780,
+        372,
+        800,
+        402
+      ],
+      "mask": "masks/speaker_l.png",
+      "area": 0.00046123092723004695,
+      "asset": "speaker"
+    },
+    {
+      "id": "speaker_r",
+      "name": "right silver speaker",
+      "kind": "prop",
+      "bbox": [
+        821,
+        377,
+        840,
+        406
+      ],
+      "mask": "masks/speaker_r.png",
+      "area": 0.0004593970070422535,
+      "asset": "speaker"
+    },
+    {
+      "id": "speaker_c",
+      "name": "horizontal centre speaker",
+      "kind": "prop",
+      "bbox": [
+        796,
+        387,
+        822,
+        405
+      ],
+      "mask": "masks/speaker_c.png",
+      "area": 0.00036495011737089204,
+      "asset": "speaker_c"
+    },
+    {
+      "id": "player",
+      "name": "silver disc player",
+      "kind": "prop",
+      "bbox": [
+        776,
+        401,
+        845,
+        420
+      ],
+      "mask": "masks/player.png",
+      "area": 0.0007225645539906103,
+      "asset": "player"
+    },
+    {
+      "id": "receiver",
+      "name": "black media receiver",
+      "kind": "prop",
+      "bbox": [
+        795,
+        422,
+        838,
+        444
+      ],
+      "mask": "masks/receiver.png",
+      "area": 0.0006611282276995305,
+      "asset": "receiver"
+    },
+    {
+      "id": "stand_tv",
+      "name": "glass TV stand with gold pillars",
+      "kind": "furniture",
+      "bbox": [
+        748,
+        332,
+        888,
+        460
+      ],
+      "mask": "masks/stand_tv.png",
+      "area": 0.007707049589201878,
+      "asset": "stand_tv"
+    },
+    {
+      "id": "subwoofer",
+      "name": "silver subwoofer",
+      "kind": "prop",
+      "bbox": [
+        880,
+        397,
+        941,
+        469
+      ],
+      "mask": "masks/subwoofer.png",
+      "area": 0.0029792033450704225,
+      "asset": "subwoofer"
+    },
+    {
+      "id": "box_red",
+      "name": "red and white box on floor",
+      "kind": "prop",
+      "bbox": [
+        919,
+        434,
+        958,
+        472
+      ],
+      "mask": "masks/box_red.png",
+      "area": 0.0011507849178403755,
+      "asset": "box_red"
+    },
+    {
+      "id": "photo_1",
+      "name": "framed portrait left of TV stand",
+      "kind": "flat",
+      "bbox": [
+        694,
+        372,
+        729,
+        419
+      ],
+      "mask": "masks/photo_1.png",
+      "area": 0.0011984668427230047,
+      "asset": "photo_frame"
+    },
+    {
+      "id": "photo_2",
+      "name": "framed portrait behind books",
+      "kind": "flat",
+      "bbox": [
+        735,
+        384,
+        754,
+        420
+      ],
+      "mask": "masks/photo_2.png",
+      "area": 0.00034752787558685447,
+      "asset": "photo_frame"
+    },
+    {
+      "id": "photo_3",
+      "name": "framed portrait by red sofa",
+      "kind": "flat",
+      "bbox": [
+        982,
+        417,
+        1010,
+        461
+      ],
+      "mask": "masks/photo_3.png",
+      "area": 0.0008280149647887324,
+      "asset": "photo_frame"
+    },
+    {
+      "id": "photo_4",
+      "name": "framed portrait by door",
+      "kind": "flat",
+      "bbox": [
+        1205,
+        447,
+        1230,
+        500
+      ],
+      "mask": "masks/photo_4.png",
+      "area": 0.0009646420187793427,
+      "asset": "photo_frame"
+    },
+    {
+      "id": "wall_clock",
+      "name": "square wall clock",
+      "kind": "prop",
+      "bbox": [
+        828,
+        35,
+        870,
+        86
+      ],
+      "mask": "masks/wall_clock.png",
+      "area": 0.0018045774647887324,
+      "asset": "wall_clock"
+    },
+    {
+      "id": "bulb",
+      "name": "hanging ceiling bulb and cord",
+      "kind": "prop",
+      "bbox": [
+        642,
+        0,
+        662,
+        71
+      ],
+      "mask": "masks/bulb.png",
+      "area": 0.000701474471830986,
+      "asset": "bulb"
+    },
+    {
+      "id": "curtain_left",
+      "name": "tied gold curtain on left",
+      "kind": "furniture",
+      "bbox": [
+        5,
+        0,
+        185,
+        461
+      ],
+      "mask": "masks/curtain_left.png",
+      "area": 0.02745286825117371,
+      "asset": "curtain_gold"
+    },
+    {
+      "id": "curtain_center",
+      "name": "tied gold curtain in middle",
+      "kind": "furniture",
+      "bbox": [
+        183,
+        0,
+        409,
+        379
+      ],
+      "mask": "masks/curtain_center.png",
+      "area": 0.024712074530516433,
+      "asset": "curtain_gold"
+    },
+    {
+      "id": "curtain_right",
+      "name": "tied gold curtain on right",
+      "kind": "furniture",
+      "bbox": [
+        417,
+        35,
+        547,
+        341
+      ],
+      "mask": "masks/curtain_right.png",
+      "area": 0.013443551936619719,
+      "asset": "curtain_gold"
+    },
+    {
+      "id": "window_left",
+      "name": "left louvered window and frame",
+      "kind": "architecture",
+      "bbox": [
+        0,
+        3,
+        216,
+        347
+      ],
+      "mask": "masks/window_left.png",
+      "area": 0.034883912852112675,
+      "asset": "window_louver"
+    },
+    {
+      "id": "window_center",
+      "name": "middle louvered window and frame",
+      "kind": "architecture",
+      "bbox": [
+        253,
+        88,
+        399,
+        322
+      ],
+      "mask": "masks/window_center.png",
+      "area": 0.01646768632629108,
+      "asset": "window_louver"
+    },
+    {
+      "id": "window_right",
+      "name": "right louvered window and frame",
+      "kind": "architecture",
+      "bbox": [
+        432,
+        81,
+        543,
+        305
+      ],
+      "mask": "masks/window_right.png",
+      "area": 0.01138956132629108,
+      "asset": "window_louver"
+    },
+    {
+      "id": "door_frame",
+      "name": "dark wood door and frame at right edge",
+      "kind": "architecture",
+      "bbox": [
+        1235,
+        96,
+        1280,
+        501
+      ],
+      "mask": "masks/door_frame.png",
+      "area": 0.008703785211267606,
+      "asset": "door_frame"
+    },
+    {
+      "id": "outlet_left",
+      "name": "wall outlet behind audio rack",
+      "kind": "prop",
+      "bbox": [
+        579,
+        339,
+        600,
+        356
+      ],
+      "mask": "masks/outlet_left.png",
+      "area": 0.0001668867370892019,
+      "asset": "outlet"
+    },
+    {
+      "id": "outlet_right",
+      "name": "wall outlet beside TV",
+      "kind": "prop",
+      "bbox": [
+        946,
+        367,
+        971,
+        384
+      ],
+      "mask": "masks/outlet_right.png",
+      "area": 0.0003080985915492958,
+      "asset": "outlet"
+    },
+    {
+      "id": "cord_tv",
+      "name": "cables hanging from TV",
+      "kind": "prop",
+      "bbox": [
+        819,
+        289,
+        900,
+        337
+      ],
+      "mask": "masks/cord_tv.png",
+      "area": 0.00041996772300469484,
+      "asset": "cord_tv"
+    },
+    {
+      "id": "cord_power",
+      "name": "power lead to wall outlet",
+      "kind": "prop",
+      "bbox": [
+        880,
+        377,
+        952,
+        400
+      ],
+      "mask": "masks/cord_power.png",
+      "area": 0.0002796728286384977,
+      "asset": "cord_power"
+    },
+    {
+      "id": "ceiling",
+      "name": "panelled ceiling",
+      "kind": "architecture",
+      "bbox": [
+        378,
+        0,
+        842,
+        41
+      ],
+      "mask": "masks/ceiling.png",
+      "area": 0.009220033744131455,
+      "asset": "ceiling"
+    },
+    {
+      "id": "wall_left",
+      "name": "window wall with skirting",
+      "kind": "architecture",
+      "bbox": [
+        0,
+        0,
+        620,
+        543
+      ],
+      "mask": "masks/wall_left.png",
+      "area": 0.07446174442488263,
+      "asset": "wall_left"
+    },
+    {
+      "id": "wall_tv",
+      "name": "TV wall with skirting",
+      "kind": "architecture",
+      "bbox": [
+        617,
+        0,
+        1280,
+        494
+      ],
+      "mask": "masks/wall_tv.png",
+      "area": 0.21277508802816902,
+      "asset": "wall_tv"
+    },
+    {
+      "id": "floor",
+      "name": "grey tiled floor",
+      "kind": "architecture",
+      "bbox": [
+        0,
+        408,
+        1280,
+        852
+      ],
+      "mask": "masks/floor.png",
+      "area": 0.24058098591549296,
+      "asset": "floor"
+    }
+  ]
+}

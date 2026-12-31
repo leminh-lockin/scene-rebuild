@@ -1,0 +1,1436 @@
+{
+  "version": 1,
+  "blend": "outputs/oldtown.blend",
+  "scene": "production/scenes/oldtown",
+  "match": "iou",
+  "camera": "SourceCamera",
+  "median_depth_m": 1.5135139529987915,
+  "pivot": [
+    -9.369266643848966e-11,
+    1.5085546131385814,
+    0.2642253497436903
+  ],
+  "outdoor": true,
+  "removed": [
+    {
+      "name": "person seated at left",
+      "why": "people are removed on purpose"
+    },
+    {
+      "name": "pedestrian in a green jacket",
+      "why": "people are removed on purpose"
+    },
+    {
+      "name": "pedestrian in a blue jacket",
+      "why": "people are removed on purpose"
+    },
+    {
+      "name": "pedestrian in red trousers",
+      "why": "people are removed on purpose"
+    },
+    {
+      "name": "pedestrian with a backpack",
+      "why": "people are removed on purpose"
+    },
+    {
+      "name": "group outside the distant shops",
+      "why": "people are removed on purpose"
+    },
+    {
+      "name": "two people under the striped awning",
+      "why": "people are removed on purpose"
+    },
+    {
+      "name": "people beside the gate",
+      "why": "people are removed on purpose"
+    },
+    {
+      "name": "pedestrian in centre of distant street",
+      "why": "people are removed on purpose"
+    },
+    {
+      "name": "people near the half-timbered house",
+      "why": "people are removed on purpose"
+    },
+    {
+      "name": "distant people through the archway",
+      "why": "people are removed on purpose"
+    },
+    {
+      "name": "partly hidden pedestrian by shops",
+      "why": "people are removed on purpose"
+    }
+  ],
+  "settings": {
+    "threads": 6,
+    "render_samples": 32,
+    "evaluated_triangles": 694360,
+    "ray_resolution": [
+      320,
+      212
+    ],
+    "render_resolution": [
+      480,
+      319
+    ],
+    "alpha_cutouts": {
+      "rule": "Alpha < 0.5 passes through for constant or directly UV-mapped Principled alpha. Other transparency graphs are treated as opaque.",
+      "supported_materials": [],
+      "unsupported_materials": []
+    }
+  },
+  "survival": 0.025,
+  "outline": 0.08951129634605155,
+  "outline_large": 0.31889295318115046,
+  "depth_order": 0.98555,
+  "depth_order_pairs": {
+    "total": 20000,
+    "correct": 19711
+  },
+  "colour": 1.4689552783966064,
+  "holes": 0.054940055031446534,
+  "closed": 0.0,
+  "closed_failures": {
+    "planter_1": [
+      "object_002: mesh is not watertight",
+      "object_002 / source_baked: image-driven emission",
+      "object_002__inferred_1: mesh is not watertight",
+      "object_002__inferred_1 / source_baked: image-driven emission"
+    ],
+    "planter_2": [
+      "no matched mesh"
+    ],
+    "planter_3": [
+      "no matched mesh"
+    ],
+    "planter_4": [
+      "no matched mesh"
+    ],
+    "planter_left": [
+      "no matched mesh"
+    ],
+    "bicycle": [
+      "no matched mesh"
+    ],
+    "cars": [
+      "no matched mesh"
+    ],
+    "cafe_far": [
+      "no matched mesh"
+    ],
+    "chairs_near": [
+      "no matched mesh"
+    ],
+    "chairs_mid": [
+      "no matched mesh"
+    ],
+    "chairs_far": [
+      "no matched mesh"
+    ],
+    "sunflowers": [
+      "no matched mesh"
+    ],
+    "rack_right": [
+      "no matched mesh"
+    ],
+    "rack_center": [
+      "no matched mesh"
+    ],
+    "rack_left": [
+      "no matched mesh"
+    ],
+    "awning_near": [
+      "no matched mesh"
+    ],
+    "awning_mid": [
+      "no matched mesh"
+    ],
+    "awning_far": [
+      "no matched mesh"
+    ],
+    "lamp_near": [
+      "no matched mesh"
+    ],
+    "lamp_main": [
+      "no matched mesh"
+    ],
+    "lamp_gate": [
+      "no matched mesh"
+    ],
+    "lamp_left": [
+      "no matched mesh"
+    ],
+    "lamps_far": [
+      "no matched mesh"
+    ],
+    "sculpture": [
+      "no matched mesh"
+    ],
+    "sign_near": [
+      "no matched mesh"
+    ],
+    "sign_red": [
+      "no matched mesh"
+    ],
+    "sign_yellow": [
+      "no matched mesh"
+    ],
+    "plaque": [
+      "no matched mesh"
+    ],
+    "sign_gray": [
+      "no matched mesh"
+    ],
+    "sign_black": [
+      "no matched mesh"
+    ],
+    "sign_gilt": [
+      "no matched mesh"
+    ],
+    "sign_crown": [
+      "no matched mesh"
+    ],
+    "road_sign": [
+      "no matched mesh"
+    ],
+    "sign_gate": [
+      "no matched mesh"
+    ],
+    "tower_clock": [
+      "no matched mesh"
+    ],
+    "flowers_high": [
+      "no matched mesh"
+    ],
+    "flowers_row": [
+      "no matched mesh"
+    ],
+    "flowers_mid": [
+      "no matched mesh"
+    ],
+    "flowers_low": [
+      "no matched mesh"
+    ],
+    "sky": [
+      "no matched mesh"
+    ]
+  },
+  "architecture": {
+    "listed": 7,
+    "surviving": 5,
+    "survival": 0.7142857142857143,
+    "mesh_groups": [
+      "ground_01",
+      "wall_01",
+      "building_01",
+      "building_02",
+      "building_03",
+      "building_04",
+      "building_05",
+      "building_06",
+      "background"
+    ]
+  },
+  "objects": [
+    {
+      "id": "planter_1",
+      "name": "smallest wooden planter with shrub",
+      "kind": "plant",
+      "area": 0.005503676470588235,
+      "matched_object": "object_002",
+      "survives": true,
+      "outline_iou": 0.6992084432717678,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 1.8501825332641602,
+      "closed": false,
+      "closed_failures": [
+        "object_002: mesh is not watertight",
+        "object_002 / source_baked: image-driven emission",
+        "object_002__inferred_1: mesh is not watertight",
+        "object_002__inferred_1 / source_baked: image-driven emission"
+      ]
+    },
+    {
+      "id": "planter_2",
+      "name": "second wooden planter with shrub",
+      "kind": "plant",
+      "area": 0.009243566176470588,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 1.8563965559005737,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "planter_3",
+      "name": "foreground wooden planter with shrub",
+      "kind": "plant",
+      "area": 0.019302389705882352,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 1.5267870426177979,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "planter_4",
+      "name": "right wooden planter with shrub",
+      "kind": "plant",
+      "area": 0.01982720588235294,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 1.3641746044158936,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "planter_left",
+      "name": "flower planter at left edge",
+      "kind": "plant",
+      "area": 0.0018354779411764706,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 4.734311580657959,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "bicycle",
+      "name": "parked bicycle with yellow wheel sign",
+      "kind": "prop",
+      "area": 0.00215625,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 4.579982280731201,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "cars",
+      "name": "parked cars visible through arch",
+      "kind": "prop",
+      "area": 0.00031801470588235293,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 18.94426155090332,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "cafe_far",
+      "name": "distant cafe furniture below white awning",
+      "kind": "furniture",
+      "area": 0.0005588235294117647,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 3.222892999649048,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "chairs_near",
+      "name": "near set of folded black iron cafe chairs and table",
+      "kind": "furniture",
+      "area": 0.006952205882352941,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 3.7520437240600586,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "chairs_mid",
+      "name": "middle set of black iron cafe chairs and table",
+      "kind": "furniture",
+      "area": 0.006979779411764706,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 3.186708450317383,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "chairs_far",
+      "name": "far set of black iron cafe chairs and table",
+      "kind": "furniture",
+      "area": 0.003188419117647059,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 3.5848162174224854,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "sunflowers",
+      "name": "row of flowers in shop window",
+      "kind": "plant",
+      "area": 0.001640625,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 3.430779218673706,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "rack_right",
+      "name": "souvenir display by arched window",
+      "kind": "prop",
+      "area": 0.002275735294117647,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 2.982125759124756,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "rack_center",
+      "name": "hanging shop display",
+      "kind": "prop",
+      "area": 0.00153125,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 1.6335967779159546,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "rack_left",
+      "name": "shop display at corner of yellow house",
+      "kind": "prop",
+      "area": 0.002119485294117647,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 3.374725341796875,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "awning_near",
+      "name": "red and white striped awning at right",
+      "kind": "furniture",
+      "area": 0.016900735294117647,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 3.3253889083862305,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "awning_mid",
+      "name": "red and white striped awning on yellow house",
+      "kind": "furniture",
+      "area": 0.007136948529411765,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 1.9996243715286255,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "awning_far",
+      "name": "white shop awning in distance",
+      "kind": "furniture",
+      "area": 0.0006047794117647058,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 3.0268142223358154,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "lamp_near",
+      "name": "lit wall lantern at right edge",
+      "kind": "prop",
+      "area": 0.0016102941176470587,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 1.9952800273895264,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "lamp_main",
+      "name": "iron wall lantern on scrolling bracket",
+      "kind": "prop",
+      "area": 0.002530330882352941,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 2.5146262645721436,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "lamp_gate",
+      "name": "small lamp by half-timbered house",
+      "kind": "prop",
+      "area": 9.00735294117647e-05,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 4.006332874298096,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "lamp_left",
+      "name": "lantern beside tower",
+      "kind": "prop",
+      "area": 0.0003511029411764706,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 8.62274169921875,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "lamps_far",
+      "name": "pair of wall lanterns down street",
+      "kind": "prop",
+      "area": 0.0007683823529411765,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 2.1541295051574707,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "sculpture",
+      "name": "carved wall figure above arches",
+      "kind": "prop",
+      "area": 0.001426470588235294,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 1.4378081560134888,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "sign_near",
+      "name": "ornamental shop sign above near awning",
+      "kind": "flat",
+      "area": 0.0033152573529411766,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 2.077815294265747,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "sign_red",
+      "name": "red shop sign above doorway",
+      "kind": "flat",
+      "area": 0.0014393382352941176,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 2.0652358531951904,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "sign_yellow",
+      "name": "yellow hanging shop sign and bracket",
+      "kind": "flat",
+      "area": 0.0015606617647058822,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 2.5684800148010254,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "plaque",
+      "name": "narrow plaque on yellow facade",
+      "kind": "flat",
+      "area": 0.0006066176470588236,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 0.5570789575576782,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "sign_gray",
+      "name": "brown sign on grey house",
+      "kind": "flat",
+      "area": 0.0003713235294117647,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 0.7966176271438599,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "sign_black",
+      "name": "black hanging sign in distance",
+      "kind": "flat",
+      "area": 0.0003602941176470588,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 3.6728410720825195,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "sign_gilt",
+      "name": "gilded wrought iron trade sign",
+      "kind": "prop",
+      "area": 0.0016957720588235295,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 2.8835766315460205,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "sign_crown",
+      "name": "small gold hanging sign",
+      "kind": "prop",
+      "area": 0.0006259191176470588,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 3.1959543228149414,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "road_sign",
+      "name": "no-stopping sign on left",
+      "kind": "flat",
+      "area": 0.0002858455882352941,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 1.7123085260391235,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "sign_gate",
+      "name": "small oval sign beside tower",
+      "kind": "flat",
+      "area": 0.00013419117647058823,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 3.2486519813537598,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "tower_clock",
+      "name": "clock on gate tower",
+      "kind": "flat",
+      "area": 0.0006341911764705882,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 2.661860466003418,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "flowers_high",
+      "name": "red window boxes on top storey",
+      "kind": "plant",
+      "area": 0.0006727941176470589,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 2.7173943519592285,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "flowers_row",
+      "name": "row of red window boxes on upper windows",
+      "kind": "plant",
+      "area": 0.0003115808823529412,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 3.413536787033081,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "flowers_mid",
+      "name": "red window boxes over lanterns",
+      "kind": "plant",
+      "area": 0.0003235294117647059,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 2.9414961338043213,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "flowers_low",
+      "name": "red window boxes at street level",
+      "kind": "plant",
+      "area": 0.0006314338235294118,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 3.1596996784210205,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "gate_tower",
+      "name": "stone gate tower with arch and red roof",
+      "kind": "architecture",
+      "area": 0.013763786764705882,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 2.564539909362793,
+      "closed": null,
+      "closed_failures": []
+    },
+    {
+      "id": "house_peach",
+      "name": "peach townhouse with arched shop windows",
+      "kind": "architecture",
+      "area": 0.3394742647058824,
+      "matched_object": "building_06",
+      "survives": true,
+      "outline_iou": 0.8439713441534787,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 0.8253293037414551,
+      "closed": null,
+      "closed_failures": []
+    },
+    {
+      "id": "house_yellow",
+      "name": "yellow gabled house with tiled roof and shopfront",
+      "kind": "architecture",
+      "area": 0.09316727941176471,
+      "matched_object": "building_05",
+      "survives": true,
+      "outline_iou": 0.7429438543247344,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 1.7478477954864502,
+      "closed": null,
+      "closed_failures": []
+    },
+    {
+      "id": "house_gray",
+      "name": "grey gabled house with red tiled roof",
+      "kind": "architecture",
+      "area": 0.024339154411764707,
+      "matched_object": "building_03",
+      "survives": true,
+      "outline_iou": 0.5169789227166276,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 1.7814412117004395,
+      "closed": null,
+      "closed_failures": []
+    },
+    {
+      "id": "house_left",
+      "name": "ochre house on left side of street",
+      "kind": "architecture",
+      "area": 0.042822610294117644,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 1.8462826013565063,
+      "closed": null,
+      "closed_failures": []
+    },
+    {
+      "id": "houses_far",
+      "name": "distant row of houses and half-timbered gable",
+      "kind": "architecture",
+      "area": 0.046957720588235295,
+      "matched_object": "wall_01",
+      "survives": true,
+      "outline_iou": 0.5251690458302029,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 2.4609832763671875,
+      "closed": null,
+      "closed_failures": []
+    },
+    {
+      "id": "sky",
+      "name": "overcast sky",
+      "kind": "flat",
+      "area": 0.13660753676470588,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 0.6707049608230591,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "ground",
+      "name": "cobblestone street and stone pavements",
+      "kind": "architecture",
+      "area": 0.1530110294117647,
+      "matched_object": "ground_01",
+      "survives": true,
+      "outline_iou": 0.878759317967612,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 1.4069914817810059,
+      "closed": null,
+      "closed_failures": []
+    }
+  ],
+  "views": [
+    {
+      "name": "yaw_+00",
+      "kind": "orbit",
+      "yaw_deg": 0,
+      "cam_to_world": [
+        [
+          0.9999972581863403,
+          0.002348216250538826,
+          -6.190406520723002e-11,
+          0.0
+        ],
+        [
+          -0.00018993984849657863,
+          0.08088666945695877,
+          0.9967232942581177,
+          0.0
+        ],
+        [
+          0.0023405218962579966,
+          -0.996720552444458,
+          0.08088689297437668,
+          0.14180190861225128
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.002063679245283019
+    },
+    {
+      "name": "yaw_-15",
+      "kind": "orbit",
+      "yaw_deg": -15,
+      "cam_to_world": [
+        [
+          0.9658740178502287,
+          0.023203213272480434,
+          0.25797097119153006,
+          -0.39044266446072273
+        ],
+        [
+          -0.25900180327403177,
+          0.07752275994332496,
+          0.9627607716038564,
+          0.05140275191626187
+        ],
+        [
+          0.0023405218962579966,
+          -0.996720552444458,
+          0.08088689297437668,
+          0.14180190861225128
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.007606132075471698
+    },
+    {
+      "name": "yaw_+15",
+      "kind": "orbit",
+      "yaw_deg": 15,
+      "cam_to_world": [
+        [
+          0.9659723379506584,
+          -0.018666807828266165,
+          -0.2579709713111195,
+          0.39044266445433773
+        ],
+        [
+          0.25863486766382326,
+          0.07873828611864232,
+          0.9627607715718125,
+          0.05140275196476085
+        ],
+        [
+          0.0023405218962579966,
+          -0.996720552444458,
+          0.08088689297437668,
+          0.14180190861225128
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.01801297169811321
+    },
+    {
+      "name": "yaw_-30",
+      "kind": "orbit",
+      "yaw_deg": -30,
+      "cam_to_world": [
+        [
+          0.8659280593799087,
+          0.042476949655025444,
+          0.4983616470754483,
+          -0.7542773065818431
+        ],
+        [
+          -0.5001631218271592,
+          0.06887580245197174,
+          0.8631876934021943,
+          0.20210799511751731
+        ],
+        [
+          0.0023405218962579966,
+          -0.996720552444458,
+          0.08088689297437668,
+          0.14180190861225128
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.007119693396226415
+    },
+    {
+      "name": "yaw_+30",
+      "kind": "orbit",
+      "yaw_deg": 30,
+      "cam_to_world": [
+        [
+          0.8661179992284053,
+          -0.03840971980193331,
+          -0.4983616471826693,
+          0.7542773065567381
+        ],
+        [
+          0.4998341363591811,
+          0.07122401870251056,
+          0.8631876933402902,
+          0.20210799521120992
+        ],
+        [
+          0.0023405218962579966,
+          -0.996720552444458,
+          0.08088689297437668,
+          0.14180190861225128
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.1777564858490566
+    },
+    {
+      "name": "yaw_-45",
+      "kind": "orbit",
+      "yaw_deg": -45,
+      "cam_to_world": [
+        [
+          0.7069705346766266,
+          0.05885595211505879,
+          0.7047898002927369,
+          -1.0667091967679814
+        ],
+        [
+          -0.7072391501864054,
+          0.055535072846161895,
+          0.7047898003802825,
+          0.44184541633179086
+        ],
+        [
+          0.0023405218962579966,
+          -0.996720552444458,
+          0.08088689297437668,
+          0.14180190861225128
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.010701650943396226
+    },
+    {
+      "name": "yaw_+45",
+      "kind": "orbit",
+      "yaw_deg": 45,
+      "cam_to_world": [
+        [
+          0.7072391501864055,
+          -0.05553507284616189,
+          -0.7047898003802824,
+          0.33506044736075985
+        ],
+        [
+          0.7069705346766265,
+          0.0588559521150588,
+          0.704789800292737,
+          1.173494165684129
+        ],
+        [
+          0.0023405218962579966,
+          -0.996720552444458,
+          0.08088689297437668,
+          0.22577133121046045
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": {
+        "hit_distance_m": 0.500426173210144,
+        "pullback_m": 1.0381090294396653,
+        "proposed_position": [
+          1.0667091967130977,
+          0.44184541646429243,
+          0.14180190861225128
+        ]
+      },
+      "holes": 0.3196491745283019
+    },
+    {
+      "name": "walk_00",
+      "kind": "walk",
+      "yaw_deg": -30.0,
+      "cam_to_world": [
+        [
+          0.8659280593799087,
+          0.042476949655025444,
+          0.4983616470754483,
+          0.0
+        ],
+        [
+          -0.5001631218271592,
+          0.06887580245197174,
+          0.8631876934021943,
+          0.0
+        ],
+        [
+          0.0023405218962579966,
+          -0.996720552444458,
+          0.08088689297437668,
+          0.14180190861225128
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.09848172169811321
+    },
+    {
+      "name": "walk_01",
+      "kind": "walk",
+      "yaw_deg": -21.42857142857143,
+      "cam_to_world": [
+        [
+          0.930801803543027,
+          0.03173711154075763,
+          0.36414390927648366,
+          -6.023099985331479e-12
+        ],
+        [
+          -0.3655168326881709,
+          0.0744373774823382,
+          0.9278235493096704,
+          0.09697851084462308
+        ],
+        [
+          0.0023405218962579966,
+          -0.996720552444458,
+          0.08088689297437668,
+          0.14967198697070094
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.01736438679245283
+    },
+    {
+      "name": "walk_02",
+      "kind": "walk",
+      "yaw_deg": -12.857142857142858,
+      "cam_to_world": [
+        [
+          0.9748829735186738,
+          0.020288318798667403,
+          0.2217917982739787,
+          -1.2046199970662957e-11
+        ],
+        [
+          -0.222705501505313,
+          0.07833614450381281,
+          0.9717333603078311,
+          0.19395702168924617
+        ],
+        [
+          0.0023405218962579966,
+          -0.996720552444458,
+          0.08088689297437668,
+          0.15754206532915058
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.0019752358490566038
+    },
+    {
+      "name": "walk_03",
+      "kind": "walk",
+      "yaw_deg": -4.285714285714285,
+      "cam_to_world": [
+        [
+          0.9971868688115336,
+          0.008386318540052562,
+          0.07448522499794723,
+          -1.8069299955994436e-11
+        ],
+        [
+          -0.07491929742858966,
+          0.08048501150365435,
+          0.9939362537777557,
+          0.2909355325338693
+        ],
+        [
+          0.0023405218962579966,
+          -0.996720552444458,
+          0.08088689297437668,
+          0.16541214368760024
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.006633254716981132
+    },
+    {
+      "name": "walk_04",
+      "kind": "walk",
+      "yaw_deg": 4.285714285714285,
+      "cam_to_world": [
+        [
+          0.9972152572568415,
+          -0.0037030182167728217,
+          -0.07448522512140916,
+          -2.4092399941325914e-11
+        ],
+        [
+          0.07454047995227606,
+          0.0808359763439822,
+          0.9939362537685036,
+          0.38791404337849233
+        ],
+        [
+          0.0023405218962579966,
+          -0.996720552444458,
+          0.08088689297437668,
+          0.17328222204604987
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.014077240566037735
+    },
+    {
+      "name": "walk_05",
+      "kind": "walk",
+      "yaw_deg": 12.857142857142854,
+      "cam_to_world": [
+        [
+          0.9749675047036398,
+          -0.015709635665688903,
+          -0.22179179839468266,
+          -3.0115499926657387e-11
+        ],
+        [
+          0.22233514618544317,
+          0.07938119905021539,
+          0.9717333602802811,
+          0.4848925542231154
+        ],
+        [
+          0.0023405218962579966,
+          -0.996720552444458,
+          0.08088689297437668,
+          0.18115230040449953
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.016568396226415094
+    },
+    {
+      "name": "walk_06",
+      "kind": "walk",
+      "yaw_deg": 21.42857142857143,
+      "cam_to_world": [
+        [
+          0.9309405891806626,
+          -0.027365325813225,
+          -0.36414390939173336,
+          -3.613859991198887e-11
+        ],
+        [
+          0.36516321265059704,
+          0.07615317694314955,
+          0.9278235492644381,
+          0.5818710650677386
+        ],
+        [
+          0.0023405218962579966,
+          -0.996720552444458,
+          0.08088689297437668,
+          0.1890223787629492
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.0377063679245283
+    },
+    {
+      "name": "walk_07",
+      "kind": "walk",
+      "yaw_deg": 30.0,
+      "cam_to_world": [
+        [
+          0.8661179992284053,
+          -0.03840971980193331,
+          -0.4983616471826693,
+          -4.216169989732035e-11
+        ],
+        [
+          0.4998341363591811,
+          0.07122401870251056,
+          0.8631876933402902,
+          0.6788495759123616
+        ],
+        [
+          0.0023405218962579966,
+          -0.996720552444458,
+          0.08088689297437668,
+          0.19689245712139886
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.08838443396226416
+    }
+  ],
+  "elapsed_seconds": 12.424
+}

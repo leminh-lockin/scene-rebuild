@@ -1,0 +1,1507 @@
+{
+  "version": 1,
+  "blend": "outputs/livingroom.blend",
+  "scene": "production/scenes/livingroom",
+  "match": "iou",
+  "camera": "SourceCamera",
+  "median_depth_m": 1.8161773681640625,
+  "pivot": [
+    -3.6386803642478587e-09,
+    1.7757868050011894,
+    0.1744804223387746
+  ],
+  "outdoor": false,
+  "removed": [],
+  "settings": {
+    "threads": 6,
+    "render_samples": 32,
+    "evaluated_triangles": 1141705,
+    "ray_resolution": [
+      320,
+      213
+    ],
+    "render_resolution": [
+      480,
+      320
+    ],
+    "alpha_cutouts": {
+      "rule": "Alpha < 0.5 passes through for constant or directly UV-mapped Principled alpha. Other transparency graphs are treated as opaque.",
+      "supported_materials": [],
+      "unsupported_materials": []
+    }
+  },
+  "survival": 0.06521739130434782,
+  "outline": 0.07951834876062566,
+  "outline_large": 0.221878591150788,
+  "depth_order": 0.98725,
+  "depth_order_pairs": {
+    "total": 20000,
+    "correct": 19745
+  },
+  "colour": 1.0579724311828613,
+  "holes": 0.09912656494522691,
+  "closed": 0.0,
+  "closed_failures": {
+    "sofa_orange": [
+      "no matched mesh"
+    ],
+    "remote": [
+      "no matched mesh"
+    ],
+    "sofa_red": [
+      "object_001: mesh is not watertight",
+      "object_001 / source_baked: image-driven emission",
+      "object_001__generated_1: mesh is not watertight"
+    ],
+    "box_green": [
+      "no matched mesh"
+    ],
+    "armchair_left": [
+      "no matched mesh"
+    ],
+    "armchair_right": [
+      "no matched mesh"
+    ],
+    "side_table": [
+      "no matched mesh"
+    ],
+    "chair_white": [
+      "no matched mesh"
+    ],
+    "stool": [
+      "no matched mesh"
+    ],
+    "tube": [
+      "no matched mesh"
+    ],
+    "books_left": [
+      "no matched mesh"
+    ],
+    "pen": [
+      "no matched mesh"
+    ],
+    "books_right": [
+      "no matched mesh"
+    ],
+    "books_low_left": [
+      "no matched mesh"
+    ],
+    "books_low_right": [
+      "no matched mesh"
+    ],
+    "coffee_table": [
+      "no matched mesh"
+    ],
+    "rug": [
+      "no matched mesh"
+    ],
+    "mat": [
+      "no matched mesh"
+    ],
+    "fan": [
+      "no matched mesh"
+    ],
+    "stereo": [
+      "no matched mesh"
+    ],
+    "stand_left": [
+      "no matched mesh"
+    ],
+    "print": [
+      "no matched mesh"
+    ],
+    "tv": [
+      "no matched mesh"
+    ],
+    "bottle": [
+      "no matched mesh"
+    ],
+    "flowers": [
+      "no matched mesh"
+    ],
+    "speaker_l": [
+      "no matched mesh"
+    ],
+    "speaker_r": [
+      "no matched mesh"
+    ],
+    "speaker_c": [
+      "no matched mesh"
+    ],
+    "player": [
+      "no matched mesh"
+    ],
+    "receiver": [
+      "no matched mesh"
+    ],
+    "stand_tv": [
+      "no matched mesh"
+    ],
+    "subwoofer": [
+      "no matched mesh"
+    ],
+    "box_red": [
+      "no matched mesh"
+    ],
+    "photo_1": [
+      "no matched mesh"
+    ],
+    "photo_2": [
+      "no matched mesh"
+    ],
+    "photo_3": [
+      "no matched mesh"
+    ],
+    "photo_4": [
+      "no matched mesh"
+    ],
+    "wall_clock": [
+      "object_006: mesh is not watertight",
+      "object_006 / source_baked: image-driven emission",
+      "object_006__generated_1: mesh is not watertight"
+    ],
+    "bulb": [
+      "no matched mesh"
+    ],
+    "curtain_left": [
+      "object_004: mesh is not watertight",
+      "object_004 / source_baked: image-driven emission",
+      "object_004__inferred_1: mesh is not watertight",
+      "object_004__inferred_1 / object_004_hidden: image-driven emission",
+      "object_004__inferred_2: mesh is not watertight",
+      "object_004__inferred_2 / object_004_hidden: image-driven emission"
+    ],
+    "curtain_center": [
+      "no matched mesh"
+    ],
+    "curtain_right": [
+      "no matched mesh"
+    ],
+    "outlet_left": [
+      "no matched mesh"
+    ],
+    "outlet_right": [
+      "no matched mesh"
+    ],
+    "cord_tv": [
+      "no matched mesh"
+    ],
+    "cord_power": [
+      "no matched mesh"
+    ]
+  },
+  "architecture": {
+    "listed": 8,
+    "surviving": 2,
+    "survival": 0.25,
+    "mesh_groups": [
+      "ground_01",
+      "wall_01",
+      "wall_02",
+      "background"
+    ]
+  },
+  "objects": [
+    {
+      "id": "sofa_orange",
+      "name": "orange leather sofa",
+      "kind": "furniture",
+      "area": 0.12478359741784037,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 0.597180962562561,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "remote",
+      "name": "black TV remote",
+      "kind": "prop",
+      "area": 0.0004254694835680751,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 1.6930592060089111,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "sofa_red",
+      "name": "red leather sofa",
+      "kind": "furniture",
+      "area": 0.06701602846244131,
+      "matched_object": "object_001",
+      "survives": true,
+      "outline_iou": 0.9724571676425938,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 1.0736110210418701,
+      "closed": false,
+      "closed_failures": [
+        "object_001: mesh is not watertight",
+        "object_001 / source_baked: image-driven emission",
+        "object_001__generated_1: mesh is not watertight"
+      ]
+    },
+    {
+      "id": "box_green",
+      "name": "green tissue box on armchair",
+      "kind": "prop",
+      "area": 0.0005575117370892019,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 2.361605167388916,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "armchair_left",
+      "name": "brown leather armchair on left",
+      "kind": "furniture",
+      "area": 0.024778095657276997,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 1.4195257425308228,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "armchair_right",
+      "name": "brown leather armchair on right",
+      "kind": "furniture",
+      "area": 0.019032423708920186,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 1.2382732629776,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "side_table",
+      "name": "low wooden table between armchairs",
+      "kind": "furniture",
+      "area": 0.0016477772887323943,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 10.954545021057129,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "chair_white",
+      "name": "white slatted chair with metal frame",
+      "kind": "furniture",
+      "area": 0.003554137323943662,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 2.2078793048858643,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "stool",
+      "name": "square wooden footstool",
+      "kind": "furniture",
+      "area": 0.006851525821596244,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 2.484175205230713,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "tube",
+      "name": "small tube beside books",
+      "kind": "prop",
+      "area": 0.00026041666666666666,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 1.9619990587234497,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "books_left",
+      "name": "books stacked on left of coffee table",
+      "kind": "prop",
+      "area": 0.0013369278169014084,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 3.669429302215576,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "pen",
+      "name": "red pen on table",
+      "kind": "prop",
+      "area": 8.802816901408451e-05,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 3.48042631149292,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "books_right",
+      "name": "books stacked on right of coffee table",
+      "kind": "prop",
+      "area": 0.0013781910211267605,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 3.3720662593841553,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "books_low_left",
+      "name": "magazines on lower shelf",
+      "kind": "prop",
+      "area": 0.001383692781690141,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 4.019258499145508,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "books_low_right",
+      "name": "books on lower shelf",
+      "kind": "prop",
+      "area": 0.0010352479460093897,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 3.6077632904052734,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "coffee_table",
+      "name": "two-tier glass coffee table with gold and red legs",
+      "kind": "furniture",
+      "area": 0.008146273474178404,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 4.107641696929932,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "rug",
+      "name": "brown and black patterned rug",
+      "kind": "flat",
+      "area": 0.012930971244131456,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 4.274075984954834,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "mat",
+      "name": "striped mat beside rug",
+      "kind": "flat",
+      "area": 0.004603139671361502,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 0.9862127900123596,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "fan",
+      "name": "black pedestal fan",
+      "kind": "prop",
+      "area": 0.005064370598591549,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 3.2349424362182617,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "stereo",
+      "name": "black portable stereo",
+      "kind": "prop",
+      "area": 0.0008225132042253521,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 2.8802826404571533,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "stand_left",
+      "name": "black metal audio rack with glass shelves",
+      "kind": "furniture",
+      "area": 0.002257555751173709,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 3.414670944213867,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "print",
+      "name": "large print behind audio rack",
+      "kind": "flat",
+      "area": 0.0012984154929577465,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 3.373682975769043,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "tv",
+      "name": "wall-mounted flat screen TV",
+      "kind": "prop",
+      "area": 0.01086506015258216,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 1.9958124160766602,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "bottle",
+      "name": "red and white bottle",
+      "kind": "prop",
+      "area": 0.0003337734741784038,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 5.563317775726318,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "flowers",
+      "name": "vase of orange flowers",
+      "kind": "plant",
+      "area": 0.0008105927230046948,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 3.6053061485290527,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "speaker_l",
+      "name": "left silver speaker",
+      "kind": "prop",
+      "area": 0.00046123092723004695,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 2.7891666889190674,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "speaker_r",
+      "name": "right silver speaker",
+      "kind": "prop",
+      "area": 0.0004593970070422535,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 1.4377639293670654,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "speaker_c",
+      "name": "horizontal centre speaker",
+      "kind": "prop",
+      "area": 0.00036495011737089204,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 1.4372165203094482,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "player",
+      "name": "silver disc player",
+      "kind": "prop",
+      "area": 0.0007225645539906103,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 2.5203301906585693,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "receiver",
+      "name": "black media receiver",
+      "kind": "prop",
+      "area": 0.0006611282276995305,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 8.30773639678955,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "stand_tv",
+      "name": "glass TV stand with gold pillars",
+      "kind": "furniture",
+      "area": 0.007707049589201878,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 6.809423923492432,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "subwoofer",
+      "name": "silver subwoofer",
+      "kind": "prop",
+      "area": 0.0029792033450704225,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 2.1816365718841553,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "box_red",
+      "name": "red and white box on floor",
+      "kind": "prop",
+      "area": 0.0011507849178403755,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 4.844942569732666,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "photo_1",
+      "name": "framed portrait left of TV stand",
+      "kind": "flat",
+      "area": 0.0011984668427230047,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 1.8174206018447876,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "photo_2",
+      "name": "framed portrait behind books",
+      "kind": "flat",
+      "area": 0.00034752787558685447,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 1.4281350374221802,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "photo_3",
+      "name": "framed portrait by red sofa",
+      "kind": "flat",
+      "area": 0.0008280149647887324,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 2.4914023876190186,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "photo_4",
+      "name": "framed portrait by door",
+      "kind": "flat",
+      "area": 0.0009646420187793427,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 3.7850453853607178,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "wall_clock",
+      "name": "square wall clock",
+      "kind": "prop",
+      "area": 0.0018045774647887324,
+      "matched_object": "object_006",
+      "survives": true,
+      "outline_iou": 0.9658119658119658,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 4.664888858795166,
+      "closed": false,
+      "closed_failures": [
+        "object_006: mesh is not watertight",
+        "object_006 / source_baked: image-driven emission",
+        "object_006__generated_1: mesh is not watertight"
+      ]
+    },
+    {
+      "id": "bulb",
+      "name": "hanging ceiling bulb and cord",
+      "kind": "prop",
+      "area": 0.000701474471830986,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 0.9414423704147339,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "curtain_left",
+      "name": "tied gold curtain on left",
+      "kind": "furniture",
+      "area": 0.02745286825117371,
+      "matched_object": "object_004",
+      "survives": true,
+      "outline_iou": 0.5007849293563579,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 1.4366999864578247,
+      "closed": false,
+      "closed_failures": [
+        "object_004: mesh is not watertight",
+        "object_004 / source_baked: image-driven emission",
+        "object_004__inferred_1: mesh is not watertight",
+        "object_004__inferred_1 / object_004_hidden: image-driven emission",
+        "object_004__inferred_2: mesh is not watertight",
+        "object_004__inferred_2 / object_004_hidden: image-driven emission"
+      ]
+    },
+    {
+      "id": "curtain_center",
+      "name": "tied gold curtain in middle",
+      "kind": "furniture",
+      "area": 0.024712074530516433,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 1.4412919282913208,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "curtain_right",
+      "name": "tied gold curtain on right",
+      "kind": "furniture",
+      "area": 0.013443551936619719,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 1.1540114879608154,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "window_left",
+      "name": "left louvered window and frame",
+      "kind": "architecture",
+      "area": 0.034883912852112675,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 2.0938925743103027,
+      "closed": null,
+      "closed_failures": []
+    },
+    {
+      "id": "window_center",
+      "name": "middle louvered window and frame",
+      "kind": "architecture",
+      "area": 0.01646768632629108,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 1.842690110206604,
+      "closed": null,
+      "closed_failures": []
+    },
+    {
+      "id": "window_right",
+      "name": "right louvered window and frame",
+      "kind": "architecture",
+      "area": 0.01138956132629108,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 1.8602478504180908,
+      "closed": null,
+      "closed_failures": []
+    },
+    {
+      "id": "door_frame",
+      "name": "dark wood door and frame at right edge",
+      "kind": "architecture",
+      "area": 0.008703785211267606,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 1.3954968452453613,
+      "closed": null,
+      "closed_failures": []
+    },
+    {
+      "id": "outlet_left",
+      "name": "wall outlet behind audio rack",
+      "kind": "prop",
+      "area": 0.0001668867370892019,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 4.970990180969238,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "outlet_right",
+      "name": "wall outlet beside TV",
+      "kind": "prop",
+      "area": 0.0003080985915492958,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 0.8400928974151611,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "cord_tv",
+      "name": "cables hanging from TV",
+      "kind": "prop",
+      "area": 0.00041996772300469484,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 1.7157421112060547,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "cord_power",
+      "name": "power lead to wall outlet",
+      "kind": "prop",
+      "area": 0.0002796728286384977,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 2.3803153038024902,
+      "closed": false,
+      "closed_failures": [
+        "no matched mesh"
+      ]
+    },
+    {
+      "id": "ceiling",
+      "name": "panelled ceiling",
+      "kind": "architecture",
+      "area": 0.009220033744131455,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 0.17368881404399872,
+      "closed": null,
+      "closed_failures": []
+    },
+    {
+      "id": "wall_left",
+      "name": "window wall with skirting",
+      "kind": "architecture",
+      "area": 0.07446174442488263,
+      "matched_object": null,
+      "survives": false,
+      "outline_iou": 0.0,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 0.9311942458152771,
+      "closed": null,
+      "closed_failures": []
+    },
+    {
+      "id": "wall_tv",
+      "name": "TV wall with skirting",
+      "kind": "architecture",
+      "area": 0.21277508802816902,
+      "matched_object": "wall_01",
+      "survives": true,
+      "outline_iou": 0.9566660030526246,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 0.39545267820358276,
+      "closed": null,
+      "closed_failures": []
+    },
+    {
+      "id": "floor",
+      "name": "grey tiled floor",
+      "kind": "architecture",
+      "area": 0.24058098591549296,
+      "matched_object": "ground_01",
+      "survives": true,
+      "outline_iou": 0.898270767210244,
+      "unoccluded_iou": null,
+      "colour_delta_e76": 0.626275897026062,
+      "closed": null,
+      "closed_failures": []
+    }
+  ],
+  "views": [
+    {
+      "name": "yaw_+00",
+      "kind": "orbit",
+      "yaw_deg": 0,
+      "cam_to_world": [
+        [
+          0.9997227787971497,
+          -0.023546818643808365,
+          -2.003482935108991e-09,
+          0.0
+        ],
+        [
+          -0.004938327707350254,
+          -0.20966577529907227,
+          0.9777606725692749,
+          0.0
+        ],
+        [
+          -0.023023148998618126,
+          -0.9774896502494812,
+          -0.20972390472888947,
+          0.5553762316703796
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.004328051643192488
+    },
+    {
+      "name": "yaw_-15",
+      "kind": "orbit",
+      "yaw_deg": -15,
+      "cam_to_world": [
+        [
+          0.9643799179080205,
+          -0.077009976008585,
+          0.25306308167796226,
+          -0.4596074453000491
+        ],
+        [
+          -0.26351735324672537,
+          -0.19642722213370178,
+          0.9444442860829716,
+          0.06050846712543123
+        ],
+        [
+          -0.023023148998618126,
+          -0.9774896502494812,
+          -0.20972390472888947,
+          0.5553762316703796
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.02356220657276995
+    },
+    {
+      "name": "yaw_+15",
+      "kind": "orbit",
+      "yaw_deg": 15,
+      "cam_to_world": [
+        [
+          0.96693618443126,
+          0.03152101549858613,
+          -0.25306308554839413,
+          0.459607445052079
+        ],
+        [
+          0.25397723670430833,
+          -0.20861595236688724,
+          0.9444442850458925,
+          0.060508469008950794
+        ],
+        [
+          -0.023023148998618126,
+          -0.9774896502494812,
+          -0.20972390472888947,
+          0.5553762316703796
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.0383656103286385
+    },
+    {
+      "name": "yaw_-30",
+      "kind": "orbit",
+      "yaw_deg": -30,
+      "cam_to_world": [
+        [
+          0.8633161593266275,
+          -0.1252250307733792,
+          0.48888033454957025,
+          -0.8878934029880853
+        ],
+        [
+          -0.5041381066453526,
+          -0.16980247839125226,
+          0.8467655822680922,
+          0.2379103183456157
+        ],
+        [
+          -0.023023148998618126,
+          -0.9774896502494812,
+          -0.20972390472888947,
+          0.5553762316703796
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.05416666666666667
+    },
+    {
+      "name": "yaw_+30",
+      "kind": "orbit",
+      "yaw_deg": 30,
+      "cam_to_world": [
+        [
+          0.8682544870339778,
+          0.08444074452569303,
+          -0.48888033801970454,
+          0.8878934020131038
+        ],
+        [
+          0.4955846721517969,
+          -0.19334929703506062,
+          0.8467655802646092,
+          0.23791032198429618
+        ],
+        [
+          -0.023023148998618126,
+          -0.9774896502494812,
+          -0.20972390472888947,
+          0.5553762316703796
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.054914906103286386
+    },
+    {
+      "name": "yaw_-45",
+      "kind": "orbit",
+      "yaw_deg": -45,
+      "cam_to_world": [
+        [
+          0.7034188311845346,
+          -0.16490620663511565,
+          0.6913812005345774,
+          -1.255670892823679
+        ],
+        [
+          -0.7104026812037121,
+          -0.1316059763583022,
+          0.6913812033679302,
+          0.5201159106703193
+        ],
+        [
+          -0.023023148998618126,
+          -0.9774896502494812,
+          -0.20972390472888947,
+          0.5553762316703796
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.15159917840375586
+    },
+    {
+      "name": "yaw_+45",
+      "kind": "orbit",
+      "yaw_deg": 45,
+      "cam_to_world": [
+        [
+          0.7104026812037121,
+          0.1316059763583022,
+          -0.6913812033679301,
+          1.2556708906921894
+        ],
+        [
+          0.7034188311845344,
+          -0.16490620663511565,
+          0.6913812005345775,
+          0.5201159158161905
+        ],
+        [
+          -0.023023148998618126,
+          -0.9774896502494812,
+          -0.20972390472888947,
+          0.5553762316703796
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.09881161971830986
+    },
+    {
+      "name": "walk_00",
+      "kind": "walk",
+      "yaw_deg": -30.0,
+      "cam_to_world": [
+        [
+          0.8633161593266275,
+          -0.1252250307733792,
+          0.48888033454957025,
+          0.0
+        ],
+        [
+          -0.5041381066453526,
+          -0.16980247839125226,
+          0.8467655822680922,
+          0.0
+        ],
+        [
+          -0.023023148998618126,
+          -0.9774896502494812,
+          -0.20972390472888947,
+          0.5553762316703796
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.24553990610328638
+    },
+    {
+      "name": "walk_01",
+      "kind": "walk",
+      "yaw_deg": -21.42857142857143,
+      "cam_to_world": [
+        [
+          0.928811517000643,
+          -0.09851862446194459,
+          0.3572160838366446,
+          -2.3391516627307664e-10
+        ],
+        [
+          -0.3698367037131443,
+          -0.18656974737114213,
+          0.9101717432833938,
+          0.11415772317864789
+        ],
+        [
+          -0.023023148998618126,
+          -0.9774896502494812,
+          -0.20972390472888947,
+          0.5308900724990622
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.06399647887323943
+    },
+    {
+      "name": "walk_02",
+      "kind": "walk",
+      "yaw_deg": -12.857142857142858,
+      "cam_to_world": [
+        [
+          0.9735587601996943,
+          -0.06961147487715644,
+          0.21757221609261773,
+          -4.678303325461533e-10
+        ],
+        [
+          -0.2272737599567403,
+          -0.1991693564919877,
+          0.9532461715672758,
+          0.22831544635729578
+        ],
+        [
+          -0.023023148998618126,
+          -0.9774896502494812,
+          -0.20972390472888947,
+          0.5064039133277447
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.01716549295774648
+    },
+    {
+      "name": "walk_03",
+      "kind": "walk",
+      "yaw_deg": -4.285714285714285,
+      "cam_to_world": [
+        [
+          0.9965583094533079,
+          -0.039149319973112176,
+          0.07306814456834623,
+          -7.017454988192299e-10
+        ],
+        [
+          -0.0796338959614858,
+          -0.2073198513062566,
+          0.9750266555702259,
+          0.34247316953594364
+        ],
+        [
+          -0.023023148998618126,
+          -0.9774896502494812,
+          -0.20972390472888947,
+          0.48191775415642724
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.039231220657276994
+    },
+    {
+      "name": "walk_04",
+      "kind": "walk",
+      "yaw_deg": 4.285714285714285,
+      "cam_to_world": [
+        [
+          0.9972963928367693,
+          -0.00781263395317244,
+          -0.07306814856410782,
+          -9.356606650923066e-10
+        ],
+        [
+          0.06978485767849639,
+          -0.2108391632280853,
+          0.975026655270785,
+          0.45663089271459156
+        ],
+        [
+          -0.023023148998618126,
+          -0.9774896502494812,
+          -0.20972390472888947,
+          0.45743159498510977
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.0726819248826291
+    },
+    {
+      "name": "walk_05",
+      "kind": "walk",
+      "yaw_deg": 12.857142857142854,
+      "cam_to_world": [
+        [
+          0.9757565227869381,
+          0.023698573399292176,
+          -0.21757221999912052,
+          -1.169575831365383e-09
+        ],
+        [
+          0.21764473291394695,
+          -0.20964867664462808,
+          0.9532461706756419,
+          0.5707886158932394
+        ],
+        [
+          -0.023023148998618126,
+          -0.9774896502494812,
+          -0.20972390472888947,
+          0.4329454358137923
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.13107394366197184
+    },
+    {
+      "name": "walk_06",
+      "kind": "walk",
+      "yaw_deg": 21.42857142857143,
+      "cam_to_world": [
+        [
+          0.9324198644071635,
+          0.05468039378273034,
+          -0.35721608756662393,
+          -1.4034909976384597e-09
+        ],
+        [
+          0.3606427844631949,
+          -0.20377498505893948,
+          0.9101717418194848,
+          0.6849463390718873
+        ],
+        [
+          -0.023023148998618126,
+          -0.9774896502494812,
+          -0.20972390472888947,
+          0.40845927664247483
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.2144806338028169
+    },
+    {
+      "name": "walk_07",
+      "kind": "walk",
+      "yaw_deg": 30.0,
+      "cam_to_world": [
+        [
+          0.8682544870339778,
+          0.08444074452569303,
+          -0.48888033801970454,
+          -1.6374061639115364e-09
+        ],
+        [
+          0.4955846721517969,
+          -0.19334929703506062,
+          0.8467655802646092,
+          0.7991040622505352
+        ],
+        [
+          -0.023023148998618126,
+          -0.9774896502494812,
+          -0.20972390472888947,
+          0.38397311747115737
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "architecture_pullback": null,
+      "holes": 0.2769806338028169
+    }
+  ],
+  "elapsed_seconds": 13.805
+}

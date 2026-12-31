@@ -1,0 +1,372 @@
+{
+  "photo": "../../../inputs/bedroom.jpg",
+  "width": 1280,
+  "height": 853,
+  "removed": [],
+  "objects": [
+    {
+      "id": "footboard",
+      "name": "wooden footboard at foot of bed",
+      "kind": "furniture",
+      "bbox": [
+        1082,
+        635,
+        1280,
+        853
+      ],
+      "mask": "masks/footboard.png",
+      "area": 0.019701604630715124,
+      "asset": "footboard"
+    },
+    {
+      "id": "duvet_left",
+      "name": "white duvet on near side",
+      "kind": "furniture",
+      "bbox": [
+        199,
+        619,
+        1118,
+        853
+      ],
+      "mask": "masks/duvet_left.png",
+      "area": 0.14325359026963658,
+      "asset": "duvet"
+    },
+    {
+      "id": "duvet_right",
+      "name": "white duvet on far side",
+      "kind": "furniture",
+      "bbox": [
+        549,
+        530,
+        1245,
+        808
+      ],
+      "mask": "masks/duvet_right.png",
+      "area": 0.08141669109026964,
+      "asset": "duvet"
+    },
+    {
+      "id": "pillow_lace",
+      "name": "small lace-trimmed cushion",
+      "kind": "furniture",
+      "bbox": [
+        338,
+        522,
+        469,
+        611
+      ],
+      "mask": "masks/pillow_lace.png",
+      "area": 0.007101773153575615,
+      "asset": "pillow_lace"
+    },
+    {
+      "id": "pillow_left",
+      "name": "white pillow on near side",
+      "kind": "furniture",
+      "bbox": [
+        51,
+        585,
+        449,
+        789
+      ],
+      "mask": "masks/pillow_left.png",
+      "area": 0.02986701348182884,
+      "asset": "pillow"
+    },
+    {
+      "id": "pillow_right",
+      "name": "white pillow on far side",
+      "kind": "furniture",
+      "bbox": [
+        447,
+        497,
+        720,
+        619
+      ],
+      "mask": "masks/pillow_right.png",
+      "area": 0.015257730070339976,
+      "asset": "pillow"
+    },
+    {
+      "id": "mattress",
+      "name": "bed mattress and fitted white sheet",
+      "kind": "furniture",
+      "bbox": [
+        14,
+        581,
+        1228,
+        853
+      ],
+      "mask": "masks/mattress.png",
+      "area": 0.02371959261430246,
+      "asset": "mattress"
+    },
+    {
+      "id": "bed_frame",
+      "name": "wooden bed frame with double panel headboard",
+      "kind": "furniture",
+      "bbox": [
+        0,
+        402,
+        636,
+        701
+      ],
+      "mask": "masks/bed_frame.png",
+      "area": 0.07902623094958969,
+      "asset": "bed_frame"
+    },
+    {
+      "id": "bedside_lamp",
+      "name": "bedside lamp with fluted brown shade",
+      "kind": "prop",
+      "bbox": [
+        686,
+        438,
+        737,
+        503
+      ],
+      "mask": "masks/bedside_lamp.png",
+      "area": 0.001918779308323564,
+      "asset": "bedside_lamp"
+    },
+    {
+      "id": "doily",
+      "name": "white doily on nightstand",
+      "kind": "flat",
+      "bbox": [
+        673,
+        492,
+        730,
+        507
+      ],
+      "mask": "masks/doily.png",
+      "area": 0.00031781213364595547,
+      "asset": "doily"
+    },
+    {
+      "id": "bedside_table",
+      "name": "wooden bedside table",
+      "kind": "furniture",
+      "bbox": [
+        647,
+        482,
+        827,
+        532
+      ],
+      "mask": "masks/bedside_table.png",
+      "area": 0.00451348182883939,
+      "asset": "nightstand"
+    },
+    {
+      "id": "table_left",
+      "name": "edge of second bedside table",
+      "kind": "furniture",
+      "bbox": [
+        0,
+        695,
+        27,
+        853
+      ],
+      "mask": "masks/table_left.png",
+      "area": 0.0024912075029308325,
+      "asset": "nightstand"
+    },
+    {
+      "id": "chair",
+      "name": "wooden chair in front of dresser",
+      "kind": "furniture",
+      "bbox": [
+        1053,
+        446,
+        1253,
+        658
+      ],
+      "mask": "masks/chair.png",
+      "area": 0.010927425263774913,
+      "asset": "chair"
+    },
+    {
+      "id": "jug",
+      "name": "glazed brown jug with handle",
+      "kind": "prop",
+      "bbox": [
+        855,
+        327,
+        906,
+        407
+      ],
+      "mask": "masks/jug.png",
+      "area": 0.0028740474794841735,
+      "asset": "jug"
+    },
+    {
+      "id": "jug_mat",
+      "name": "small mat under jug",
+      "kind": "flat",
+      "bbox": [
+        853,
+        399,
+        904,
+        408
+      ],
+      "mask": "masks/jug_mat.png",
+      "area": 0.00014379396248534584,
+      "asset": "jug_mat"
+    },
+    {
+      "id": "glass_dish",
+      "name": "small lidded glass dish",
+      "kind": "prop",
+      "bbox": [
+        987,
+        401,
+        1020,
+        424
+      ],
+      "mask": "masks/glass_dish.png",
+      "area": 0.0004561107854630715,
+      "asset": "glass_dish"
+    },
+    {
+      "id": "runner",
+      "name": "white cloth on dresser",
+      "kind": "flat",
+      "bbox": [
+        890,
+        404,
+        1107,
+        439
+      ],
+      "mask": "masks/runner.png",
+      "area": 0.0027476553341148884,
+      "asset": "runner"
+    },
+    {
+      "id": "dresser",
+      "name": "wooden dresser with drawers",
+      "kind": "furniture",
+      "bbox": [
+        802,
+        401,
+        1134,
+        588
+      ],
+      "mask": "masks/dresser.png",
+      "area": 0.03543101553341149,
+      "asset": "dresser"
+    },
+    {
+      "id": "mirror",
+      "name": "rectangular wood-framed mirror",
+      "kind": "prop",
+      "bbox": [
+        910,
+        148,
+        1108,
+        377
+      ],
+      "mask": "masks/mirror.png",
+      "area": 0.03777201787807737,
+      "asset": "mirror"
+    },
+    {
+      "id": "painting",
+      "name": "religious painting in gilt frame",
+      "kind": "flat",
+      "bbox": [
+        99,
+        63,
+        581,
+        340
+      ],
+      "mask": "masks/painting.png",
+      "area": 0.10244541324736225,
+      "asset": "painting"
+    },
+    {
+      "id": "curtain",
+      "name": "patterned curtain and pelmet",
+      "kind": "furniture",
+      "bbox": [
+        1123,
+        19,
+        1280,
+        444
+      ],
+      "mask": "masks/curtain.png",
+      "area": 0.024996336459554513,
+      "asset": "curtain"
+    },
+    {
+      "id": "window",
+      "name": "bright window with sheer drape",
+      "kind": "architecture",
+      "bbox": [
+        1194,
+        37,
+        1280,
+        448
+      ],
+      "mask": "masks/window.png",
+      "area": 0.03125457942555686,
+      "asset": "window"
+    },
+    {
+      "id": "ceiling",
+      "name": "white bedroom ceiling",
+      "kind": "architecture",
+      "bbox": [
+        456,
+        0,
+        1280,
+        74
+      ],
+      "mask": "masks/ceiling.png",
+      "area": 0.03312206916764361,
+      "asset": "ceiling"
+    },
+    {
+      "id": "wall_bed",
+      "name": "plastered wall behind bed",
+      "kind": "architecture",
+      "bbox": [
+        0,
+        0,
+        852,
+        502
+      ],
+      "mask": "masks/wall_bed.png",
+      "area": 0.23220618405627197,
+      "asset": "wall_bed"
+    },
+    {
+      "id": "wall_window",
+      "name": "window wall behind dresser",
+      "kind": "architecture",
+      "bbox": [
+        852,
+        39,
+        1280,
+        639
+      ],
+      "mask": "masks/wall_window.png",
+      "area": 0.0699928560961313,
+      "asset": "wall_window"
+    },
+    {
+      "id": "floor",
+      "name": "floor beside chair",
+      "kind": "architecture",
+      "bbox": [
+        1245,
+        639,
+        1273,
+        667
+      ],
+      "mask": "masks/floor.png",
+      "area": 0.0004039053341148886,
+      "asset": "floor"
+    }
+  ]
+}

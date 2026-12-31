@@ -1,0 +1,716 @@
+{
+  "photo": "../../../inputs/oldtown.jpg",
+  "width": 1280,
+  "height": 850,
+  "removed": [
+    {
+      "name": "person seated at left",
+      "why": "people are removed on purpose"
+    },
+    {
+      "name": "pedestrian in a green jacket",
+      "why": "people are removed on purpose"
+    },
+    {
+      "name": "pedestrian in a blue jacket",
+      "why": "people are removed on purpose"
+    },
+    {
+      "name": "pedestrian in red trousers",
+      "why": "people are removed on purpose"
+    },
+    {
+      "name": "pedestrian with a backpack",
+      "why": "people are removed on purpose"
+    },
+    {
+      "name": "group outside the distant shops",
+      "why": "people are removed on purpose"
+    },
+    {
+      "name": "two people under the striped awning",
+      "why": "people are removed on purpose"
+    },
+    {
+      "name": "people beside the gate",
+      "why": "people are removed on purpose"
+    },
+    {
+      "name": "pedestrian in centre of distant street",
+      "why": "people are removed on purpose"
+    },
+    {
+      "name": "people near the half-timbered house",
+      "why": "people are removed on purpose"
+    },
+    {
+      "name": "distant people through the archway",
+      "why": "people are removed on purpose"
+    },
+    {
+      "name": "partly hidden pedestrian by shops",
+      "why": "people are removed on purpose"
+    }
+  ],
+  "objects": [
+    {
+      "id": "planter_1",
+      "name": "smallest wooden planter with shrub",
+      "kind": "plant",
+      "bbox": [
+        511,
+        633,
+        585,
+        729
+      ],
+      "mask": "masks/planter_1.png",
+      "area": 0.005503676470588235,
+      "asset": "boxwood_planter"
+    },
+    {
+      "id": "planter_2",
+      "name": "second wooden planter with shrub",
+      "kind": "plant",
+      "bbox": [
+        597,
+        644,
+        696,
+        767
+      ],
+      "mask": "masks/planter_2.png",
+      "area": 0.009243566176470588,
+      "asset": "boxwood_planter"
+    },
+    {
+      "id": "planter_3",
+      "name": "foreground wooden planter with shrub",
+      "kind": "plant",
+      "bbox": [
+        758,
+        666,
+        903,
+        841
+      ],
+      "mask": "masks/planter_3.png",
+      "area": 0.019302389705882352,
+      "asset": "boxwood_planter"
+    },
+    {
+      "id": "planter_4",
+      "name": "right wooden planter with shrub",
+      "kind": "plant",
+      "bbox": [
+        979,
+        649,
+        1125,
+        831
+      ],
+      "mask": "masks/planter_4.png",
+      "area": 0.01982720588235294,
+      "asset": "boxwood_planter"
+    },
+    {
+      "id": "planter_left",
+      "name": "flower planter at left edge",
+      "kind": "plant",
+      "bbox": [
+        0,
+        585,
+        35,
+        664
+      ],
+      "mask": "masks/planter_left.png",
+      "area": 0.0018354779411764706,
+      "asset": "planter_left"
+    },
+    {
+      "id": "bicycle",
+      "name": "parked bicycle with yellow wheel sign",
+      "kind": "prop",
+      "bbox": [
+        455,
+        586,
+        496,
+        660
+      ],
+      "mask": "masks/bicycle.png",
+      "area": 0.00215625,
+      "asset": "bicycle"
+    },
+    {
+      "id": "cars",
+      "name": "parked cars visible through arch",
+      "kind": "prop",
+      "bbox": [
+        139,
+        549,
+        181,
+        568
+      ],
+      "mask": "masks/cars.png",
+      "area": 0.00031801470588235293,
+      "asset": "cars"
+    },
+    {
+      "id": "cafe_far",
+      "name": "distant cafe furniture below white awning",
+      "kind": "furniture",
+      "bbox": [
+        270,
+        587,
+        297,
+        616
+      ],
+      "mask": "masks/cafe_far.png",
+      "area": 0.0005588235294117647,
+      "asset": "cafe_far"
+    },
+    {
+      "id": "chairs_near",
+      "name": "near set of folded black iron cafe chairs and table",
+      "kind": "furniture",
+      "bbox": [
+        876,
+        659,
+        999,
+        821
+      ],
+      "mask": "masks/chairs_near.png",
+      "area": 0.006952205882352941,
+      "asset": "cafe_set"
+    },
+    {
+      "id": "chairs_mid",
+      "name": "middle set of black iron cafe chairs and table",
+      "kind": "furniture",
+      "bbox": [
+        692,
+        639,
+        867,
+        780
+      ],
+      "mask": "masks/chairs_mid.png",
+      "area": 0.006979779411764706,
+      "asset": "cafe_set"
+    },
+    {
+      "id": "chairs_far",
+      "name": "far set of black iron cafe chairs and table",
+      "kind": "furniture",
+      "bbox": [
+        584,
+        627,
+        750,
+        735
+      ],
+      "mask": "masks/chairs_far.png",
+      "area": 0.003188419117647059,
+      "asset": "cafe_set"
+    },
+    {
+      "id": "sunflowers",
+      "name": "row of flowers in shop window",
+      "kind": "plant",
+      "bbox": [
+        986,
+        624,
+        1060,
+        658
+      ],
+      "mask": "masks/sunflowers.png",
+      "area": 0.001640625,
+      "asset": "sunflowers"
+    },
+    {
+      "id": "rack_right",
+      "name": "souvenir display by arched window",
+      "kind": "prop",
+      "bbox": [
+        774,
+        551,
+        823,
+        651
+      ],
+      "mask": "masks/rack_right.png",
+      "area": 0.002275735294117647,
+      "asset": "rack_right"
+    },
+    {
+      "id": "rack_center",
+      "name": "hanging shop display",
+      "kind": "prop",
+      "bbox": [
+        735,
+        554,
+        766,
+        639
+      ],
+      "mask": "masks/rack_center.png",
+      "area": 0.00153125,
+      "asset": "rack_center"
+    },
+    {
+      "id": "rack_left",
+      "name": "shop display at corner of yellow house",
+      "kind": "prop",
+      "bbox": [
+        642,
+        556,
+        698,
+        633
+      ],
+      "mask": "masks/rack_left.png",
+      "area": 0.002119485294117647,
+      "asset": "rack_left"
+    },
+    {
+      "id": "awning_near",
+      "name": "red and white striped awning at right",
+      "kind": "furniture",
+      "bbox": [
+        954,
+        317,
+        1280,
+        461
+      ],
+      "mask": "masks/awning_near.png",
+      "area": 0.016900735294117647,
+      "asset": "awning_striped"
+    },
+    {
+      "id": "awning_mid",
+      "name": "red and white striped awning on yellow house",
+      "kind": "furniture",
+      "bbox": [
+        444,
+        464,
+        672,
+        533
+      ],
+      "mask": "masks/awning_mid.png",
+      "area": 0.007136948529411765,
+      "asset": "awning_striped"
+    },
+    {
+      "id": "awning_far",
+      "name": "white shop awning in distance",
+      "kind": "furniture",
+      "bbox": [
+        269,
+        542,
+        329,
+        575
+      ],
+      "mask": "masks/awning_far.png",
+      "area": 0.0006047794117647058,
+      "asset": "awning_far"
+    },
+    {
+      "id": "lamp_near",
+      "name": "lit wall lantern at right edge",
+      "kind": "prop",
+      "bbox": [
+        1235,
+        363,
+        1280,
+        428
+      ],
+      "mask": "masks/lamp_near.png",
+      "area": 0.0016102941176470587,
+      "asset": "lamp_near"
+    },
+    {
+      "id": "lamp_main",
+      "name": "iron wall lantern on scrolling bracket",
+      "kind": "prop",
+      "bbox": [
+        785,
+        239,
+        894,
+        381
+      ],
+      "mask": "masks/lamp_main.png",
+      "area": 0.002530330882352941,
+      "asset": "wall_lantern"
+    },
+    {
+      "id": "lamp_gate",
+      "name": "small lamp by half-timbered house",
+      "kind": "prop",
+      "bbox": [
+        258,
+        544,
+        266,
+        559
+      ],
+      "mask": "masks/lamp_gate.png",
+      "area": 9.00735294117647e-05,
+      "asset": "lamp_gate"
+    },
+    {
+      "id": "lamp_left",
+      "name": "lantern beside tower",
+      "kind": "prop",
+      "bbox": [
+        101,
+        444,
+        135,
+        469
+      ],
+      "mask": "masks/lamp_left.png",
+      "area": 0.0003511029411764706,
+      "asset": "wall_lantern"
+    },
+    {
+      "id": "lamps_far",
+      "name": "pair of wall lanterns down street",
+      "kind": "prop",
+      "bbox": [
+        377,
+        481,
+        425,
+        513
+      ],
+      "mask": "masks/lamps_far.png",
+      "area": 0.0007683823529411765,
+      "asset": "lamps_far"
+    },
+    {
+      "id": "sculpture",
+      "name": "carved wall figure above arches",
+      "kind": "prop",
+      "bbox": [
+        732,
+        414,
+        762,
+        482
+      ],
+      "mask": "masks/sculpture.png",
+      "area": 0.001426470588235294,
+      "asset": "sculpture"
+    },
+    {
+      "id": "sign_near",
+      "name": "ornamental shop sign above near awning",
+      "kind": "flat",
+      "bbox": [
+        934,
+        364,
+        1010,
+        444
+      ],
+      "mask": "masks/sign_near.png",
+      "area": 0.0033152573529411766,
+      "asset": "sign_near"
+    },
+    {
+      "id": "sign_red",
+      "name": "red shop sign above doorway",
+      "kind": "flat",
+      "bbox": [
+        820,
+        414,
+        880,
+        447
+      ],
+      "mask": "masks/sign_red.png",
+      "area": 0.0014393382352941176,
+      "asset": "sign_red"
+    },
+    {
+      "id": "sign_yellow",
+      "name": "yellow hanging shop sign and bracket",
+      "kind": "flat",
+      "bbox": [
+        559,
+        408,
+        624,
+        469
+      ],
+      "mask": "masks/sign_yellow.png",
+      "area": 0.0015606617647058822,
+      "asset": "sign_yellow"
+    },
+    {
+      "id": "plaque",
+      "name": "narrow plaque on yellow facade",
+      "kind": "flat",
+      "bbox": [
+        635,
+        414,
+        649,
+        467
+      ],
+      "mask": "masks/plaque.png",
+      "area": 0.0006066176470588236,
+      "asset": "plaque"
+    },
+    {
+      "id": "sign_gray",
+      "name": "brown sign on grey house",
+      "kind": "flat",
+      "bbox": [
+        453,
+        489,
+        479,
+        511
+      ],
+      "mask": "masks/sign_gray.png",
+      "area": 0.0003713235294117647,
+      "asset": "sign_gray"
+    },
+    {
+      "id": "sign_black",
+      "name": "black hanging sign in distance",
+      "kind": "flat",
+      "bbox": [
+        288,
+        525,
+        310,
+        545
+      ],
+      "mask": "masks/sign_black.png",
+      "area": 0.0003602941176470588,
+      "asset": "sign_black"
+    },
+    {
+      "id": "sign_gilt",
+      "name": "gilded wrought iron trade sign",
+      "kind": "prop",
+      "bbox": [
+        314,
+        480,
+        378,
+        534
+      ],
+      "mask": "masks/sign_gilt.png",
+      "area": 0.0016957720588235295,
+      "asset": "sign_gilt"
+    },
+    {
+      "id": "sign_crown",
+      "name": "small gold hanging sign",
+      "kind": "prop",
+      "bbox": [
+        271,
+        453,
+        296,
+        503
+      ],
+      "mask": "masks/sign_crown.png",
+      "area": 0.0006259191176470588,
+      "asset": "sign_crown"
+    },
+    {
+      "id": "road_sign",
+      "name": "no-stopping sign on left",
+      "kind": "flat",
+      "bbox": [
+        74,
+        512,
+        94,
+        536
+      ],
+      "mask": "masks/road_sign.png",
+      "area": 0.0002858455882352941,
+      "asset": "road_sign"
+    },
+    {
+      "id": "sign_gate",
+      "name": "small oval sign beside tower",
+      "kind": "flat",
+      "bbox": [
+        115,
+        497,
+        129,
+        514
+      ],
+      "mask": "masks/sign_gate.png",
+      "area": 0.00013419117647058823,
+      "asset": "sign_gate"
+    },
+    {
+      "id": "tower_clock",
+      "name": "clock on gate tower",
+      "kind": "flat",
+      "bbox": [
+        146,
+        419,
+        177,
+        444
+      ],
+      "mask": "masks/tower_clock.png",
+      "area": 0.0006341911764705882,
+      "asset": "tower_clock"
+    },
+    {
+      "id": "flowers_high",
+      "name": "red window boxes on top storey",
+      "kind": "plant",
+      "bbox": [
+        347,
+        317,
+        436,
+        358
+      ],
+      "mask": "masks/flowers_high.png",
+      "area": 0.0006727941176470589,
+      "asset": "window_boxes"
+    },
+    {
+      "id": "flowers_row",
+      "name": "row of red window boxes on upper windows",
+      "kind": "plant",
+      "bbox": [
+        337,
+        395,
+        376,
+        423
+      ],
+      "mask": "masks/flowers_row.png",
+      "area": 0.0003115808823529412,
+      "asset": "window_boxes"
+    },
+    {
+      "id": "flowers_mid",
+      "name": "red window boxes over lanterns",
+      "kind": "plant",
+      "bbox": [
+        368,
+        444,
+        422,
+        467
+      ],
+      "mask": "masks/flowers_mid.png",
+      "area": 0.0003235294117647059,
+      "asset": "window_boxes"
+    },
+    {
+      "id": "flowers_low",
+      "name": "red window boxes at street level",
+      "kind": "plant",
+      "bbox": [
+        362,
+        566,
+        426,
+        595
+      ],
+      "mask": "masks/flowers_low.png",
+      "area": 0.0006314338235294118,
+      "asset": "window_boxes"
+    },
+    {
+      "id": "gate_tower",
+      "name": "stone gate tower with arch and red roof",
+      "kind": "architecture",
+      "bbox": [
+        117,
+        280,
+        206,
+        574
+      ],
+      "mask": "masks/gate_tower.png",
+      "area": 0.013763786764705882,
+      "asset": "gate_tower"
+    },
+    {
+      "id": "house_peach",
+      "name": "peach townhouse with arched shop windows",
+      "kind": "architecture",
+      "bbox": [
+        672,
+        0,
+        1280,
+        788
+      ],
+      "mask": "masks/house_peach.png",
+      "area": 0.3394742647058824,
+      "asset": "house_peach"
+    },
+    {
+      "id": "house_yellow",
+      "name": "yellow gabled house with tiled roof and shopfront",
+      "kind": "architecture",
+      "bbox": [
+        496,
+        0,
+        725,
+        659
+      ],
+      "mask": "masks/house_yellow.png",
+      "area": 0.09316727941176471,
+      "asset": "house_yellow"
+    },
+    {
+      "id": "house_gray",
+      "name": "grey gabled house with red tiled roof",
+      "kind": "architecture",
+      "bbox": [
+        426,
+        201,
+        512,
+        627
+      ],
+      "mask": "masks/house_gray.png",
+      "area": 0.024339154411764707,
+      "asset": "house_gray"
+    },
+    {
+      "id": "house_left",
+      "name": "ochre house on left side of street",
+      "kind": "architecture",
+      "bbox": [
+        0,
+        135,
+        120,
+        616
+      ],
+      "mask": "masks/house_left.png",
+      "area": 0.042822610294117644,
+      "asset": "house_left"
+    },
+    {
+      "id": "houses_far",
+      "name": "distant row of houses and half-timbered gable",
+      "kind": "architecture",
+      "bbox": [
+        142,
+        191,
+        452,
+        624
+      ],
+      "mask": "masks/houses_far.png",
+      "area": 0.046957720588235295,
+      "asset": "houses_far"
+    },
+    {
+      "id": "sky",
+      "name": "overcast sky",
+      "kind": "flat",
+      "bbox": [
+        0,
+        0,
+        548,
+        449
+      ],
+      "mask": "masks/sky.png",
+      "area": 0.13660753676470588,
+      "asset": "sky"
+    },
+    {
+      "id": "ground",
+      "name": "cobblestone street and stone pavements",
+      "kind": "architecture",
+      "bbox": [
+        0,
+        559,
+        1280,
+        850
+      ],
+      "mask": "masks/ground.png",
+      "area": 0.1530110294117647,
+      "asset": "ground"
+    }
+  ],
+  "outdoor": true
+}
