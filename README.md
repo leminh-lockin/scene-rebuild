@@ -89,9 +89,11 @@ export BLENDER=/path/to/blender-5.3.1-linux-x64/blender
 
 For the other scenes, run `scripts/fetch_materials.py` without names. It gets all the textures (about 520 MB).
 
-**To start from a new photo** you also need the vision models, which are not included. See [`docs/PRODUCTION.md`](docs/PRODUCTION.md) and [`docs/LICENSES.md`](docs/LICENSES.md). This part was not checked in the clean install.
+**To start from a new photo** you also need the vision models, which are not included. See [`docs/PRODUCTION.md`](docs/PRODUCTION.md) and [`docs/LICENSES.md`](docs/LICENSES.md). This part was not checked in a clean copy.
 
 Run the tests with `.venv/bin/python -m pytest`.
+
+**What was checked:** in a clean copy, the textures downloaded, the living room was built, and the tests passed (333 passed, 4 skipped). The tests used a Python environment that already had the same package versions. A full install from zero found all the packages, but the download was too slow to finish.
 
 ## Folders
 
